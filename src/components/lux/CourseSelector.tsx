@@ -6,7 +6,8 @@ import { cn } from "@/lib/utils";
 
 export function CourseSelector() {
   const [selected, setSelected] = useState<number | null>(null);
-  const match = selected !== null ? getCourse(courseSelectorOptions[selected].slug) : null;
+  const option = selected !== null ? courseSelectorOptions[selected] : undefined;
+  const match = option ? getCourse(option.slug) : undefined;
 
   return (
     <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
@@ -36,13 +37,11 @@ export function CourseSelector() {
       </div>
 
       <div className="border border-border bg-card p-7 lg:sticky lg:top-28 lg:self-start">
-        {match ? (
+        {match && option ? (
           <>
             <span className="eyebrow">Curso recomendado</span>
             <h3 className="mt-3 text-2xl leading-tight">{match.title}</h3>
-            <p className="mt-3 text-sm text-muted-foreground">
-              {courseSelectorOptions[selected!].note}
-            </p>
+            <p className="mt-3 text-sm text-muted-foreground">{option.note}</p>
             <dl className="mt-6 space-y-3 border-t border-border pt-6 text-sm">
               <div className="flex justify-between gap-4">
                 <dt className="text-muted-foreground">Modalidade</dt>
