@@ -1,0 +1,43 @@
+import { cn } from "@/lib/utils";
+
+/**
+ * Placeholder premium para fotos/vídeos reais da LuxBar.
+ * As imagens definitivas serão inseridas depois — basta trocar o conteúdo
+ * deste componente por <img src=... alt=... loading="lazy" />.
+ */
+export function MediaPlaceholder({
+  ratio = "16 / 9",
+  label,
+  caption,
+  className,
+  dark,
+}: {
+  ratio?: string;
+  label: string;
+  caption?: string;
+  className?: string;
+  dark?: boolean;
+}) {
+  return (
+    <figure
+      role="img"
+      aria-label={label}
+      style={{ aspectRatio: ratio }}
+      className={cn(
+        "placeholder-media flex w-full flex-col justify-end rounded-xs p-4 sm:p-6",
+        dark && "bg-ink/90",
+        className,
+      )}
+    >
+      <figcaption
+        className={cn(
+          "font-display text-[0.66rem] font-semibold uppercase tracking-[0.2em]",
+          dark ? "text-bone/70" : "text-ink/45",
+        )}
+      >
+        {label}
+        {caption ? <span className="mt-1 block normal-case tracking-normal">{caption}</span> : null}
+      </figcaption>
+    </figure>
+  );
+}
