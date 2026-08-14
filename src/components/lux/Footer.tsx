@@ -1,9 +1,10 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { courses } from "@/data/courses";
-import { site, whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
+import { site, whatsappLink, whatsappMessageForPath, trackEvent } from "@/data/site";
 
 export function Footer() {
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
   return (
     <footer className="bg-ink text-bone">
       <div className="container-lux grid gap-12 py-16 md:grid-cols-4 md:py-20">
@@ -74,7 +75,7 @@ export function Footer() {
           <ul className="mt-5 space-y-4 text-bone/75">
             <li>
               <a
-                href={whatsappLink(whatsappMessages.general)}
+                href={whatsappLink(whatsappMessageForPath(pathname))}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackEvent("whatsapp_click", { origin: "footer" })}
