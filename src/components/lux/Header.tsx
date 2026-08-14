@@ -20,6 +20,7 @@ const nav = [
 
 export function Header() {
   const [open, setOpen] = useState(false);
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
