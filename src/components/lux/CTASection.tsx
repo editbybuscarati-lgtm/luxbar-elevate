@@ -1,12 +1,12 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { LuxButton } from "./Button";
-import { whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
+import { whatsappLink, whatsappMessageForPath, trackEvent } from "@/data/site";
 
 export function CTASection({
   title = "Escolha seu curso e dê o próximo passo.",
   text = "Fale com a equipe da LuxBar para confirmar datas, vagas e a formação mais adequada ao seu objetivo.",
   primaryLabel = "Ver todos os cursos",
-  whatsappMessage = whatsappMessages.general,
+  whatsappMessage,
   origin = "cta_section",
 }: {
   title?: string;
@@ -15,6 +15,8 @@ export function CTASection({
   whatsappMessage?: string;
   origin?: string;
 }) {
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const waText = whatsappMessage ?? whatsappMessageForPath(pathname);
   return (
     <section className="bg-ink text-bone">
       <div className="container-lux section-y">
@@ -29,7 +31,7 @@ export function CTASection({
             </LuxButton>
             <LuxButton asChild variant="onDark" size="lg">
               <a
-                href={whatsappLink(whatsappMessage)}
+                href={whatsappLink(waText)}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackEvent("whatsapp_click", { origin })}
