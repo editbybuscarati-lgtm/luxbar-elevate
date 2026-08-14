@@ -59,7 +59,7 @@ function Index() {
               </LuxButton>
               <LuxButton asChild variant="outline" size="lg">
                 <a
-                  href={whatsappLink(whatsappMessages.general)}
+                  href={whatsappLink(whatsappMessages.home)}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("whatsapp_click", { origin: "hero" })}

@@ -54,7 +54,7 @@ function Page() {
                 <div>
                   <p className="font-display text-sm uppercase tracking-[0.14em]">WhatsApp</p>
                   <a
-                    href={whatsappLink(whatsappMessages.general)}
+                    href={whatsappLink(whatsappMessages.contact)}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => trackEvent("whatsapp_click", { origin: "contato" })}

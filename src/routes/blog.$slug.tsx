@@ -2,6 +2,7 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { BlogCard } from "@/components/lux/BlogCard";
 import { CTASection } from "@/components/lux/CTASection";
+import { whatsappMessages } from "@/data/site";
 import { MediaPlaceholder } from "@/components/lux/Media";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { blogPosts } from "@/data/content";
@@ -89,7 +90,7 @@ function Page() {
         </div>
       </Section>
 
-      <CTASection origin="blog_post" />
+      <CTASection origin="blog_post" whatsappMessage={whatsappMessages.blogPost(post.title)} />
     </>
   );
 }
