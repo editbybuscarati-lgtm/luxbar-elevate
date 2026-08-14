@@ -1,4 +1,5 @@
-import { whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
+import { useRouterState } from "@tanstack/react-router";
+import { whatsappLink, whatsappMessageForPath, trackEvent } from "@/data/site";
 
 function WhatsAppIcon({ className }: { className?: string }) {
   return (
@@ -9,18 +10,20 @@ function WhatsAppIcon({ className }: { className?: string }) {
 }
 
 export function WhatsAppButton({
-  message = whatsappMessages.general,
+  message,
   origin = "floating",
 }: {
   message?: string;
   origin?: string;
 }) {
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const text = message ?? whatsappMessageForPath(pathname);
   return (
     <a
-      href={whatsappLink(message)}
+      href={whatsappLink(text)}
       target="_blank"
       rel="noopener noreferrer"
-      onClick={() => trackEvent("whatsapp_click", { origin })}
+      onClick={() => trackEvent("whatsapp_click", { origin, path: pathname })}
       aria-label="Falar com a LuxBar pelo WhatsApp"
       className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3.5 font-display text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-white shadow-lg transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2"
     >
