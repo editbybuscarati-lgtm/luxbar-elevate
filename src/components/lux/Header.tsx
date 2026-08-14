@@ -1,9 +1,9 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { Menu, X, ChevronDown, MessageCircle } from "lucide-react";
 import { useEffect, useState } from "react";
 import { LuxButton } from "./Button";
 import { courses } from "@/data/courses";
-import { site, whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
+import { site, whatsappLink, whatsappMessageForPath, trackEvent } from "@/data/site";
 import { cn } from "@/lib/utils";
 import logoAsset from "@/assets/luxbar-logo.png.asset.json";
 
@@ -142,7 +142,7 @@ export function Header() {
               </LuxButton>
               <LuxButton asChild variant="outline" size="lg">
                 <a
-                  href={whatsappLink(whatsappMessages.general)}
+                  href={whatsappLink(whatsappMessageForPath(pathname))}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("whatsapp_click", { origin: "menu_mobile" })}
