@@ -49,7 +49,7 @@ export function UpcomingClasses({
           </dl>
           <LuxButton asChild size="md" className="mt-6 w-full">
             <a
-              href={whatsappLink(whatsappMessages.course(courseName))}
+              href={whatsappLink(whatsappMessages.courseClass(courseName, c.dates))}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackEvent("enroll_click", { course: courseName, origin: "turmas" })}
