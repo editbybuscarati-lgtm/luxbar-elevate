@@ -4,8 +4,8 @@ export const site = {
   instagram: "@luxbaroficial",
   instagramUrl: "https://instagram.com/luxbaroficial",
   email: "contato@luxbar.com.br",
-  phoneDisplay: "(11) 91360-3811",
-  phoneE164: "5511913603811",
+  phoneDisplay: "(11) 96351-0952",
+  phoneE164: "5511963510952",
   address: {
     street: "Rua Martim Soares, 135",
     district: "Tatuapé",
@@ -16,11 +16,44 @@ export const site = {
 
 export const whatsappMessages = {
   general: "Olá! Gostaria de falar com a equipe da LuxBar.",
-  events: "Olá! Gostaria de solicitar um orçamento para meu evento.",
-  consulting: "Olá! Gostaria de saber mais sobre a consultoria da LuxBar.",
+  home: "Olá! Vim pelo site da LuxBar e gostaria de saber mais sobre os cursos de bartender.",
+  about:
+    "Olá! Conheci a LuxBar pelo site e gostaria de saber mais sobre a escola e a estrutura de vocês.",
+  courses:
+    "Olá! Estou vendo a página de cursos da LuxBar e gostaria de ajuda para escolher o curso ideal para mim.",
+  events: "Olá! Gostaria de solicitar um orçamento de bar/bartenders para meu evento.",
+  consulting:
+    "Olá! Gostaria de saber mais sobre a consultoria da LuxBar para o meu negócio (carta de drinks, equipe e operação).",
+  testimonials:
+    "Olá! Vi os depoimentos dos alunos no site da LuxBar e gostaria de saber como começar.",
+  contact: "Olá! Gostaria de falar com o atendimento da LuxBar.",
+  blog: "Olá! Estava lendo o blog da LuxBar e gostaria de saber mais sobre os cursos.",
+  blogPost: (title: string) =>
+    `Olá! Li o artigo "${title}" no blog da LuxBar e gostaria de saber mais sobre os cursos.`,
   course: (courseName: string) =>
-    `Olá! Gostaria de saber mais sobre o curso ${courseName} da LuxBar.`,
+    `Olá! Gostaria de saber mais sobre o curso ${courseName} da LuxBar (valores, datas e forma de pagamento).`,
+  courseClass: (courseName: string, date: string) =>
+    `Olá! Quero garantir minha vaga no curso ${courseName} — turma de ${date}. Pode me passar os detalhes?`,
 };
+
+/** Mensagem contextual do WhatsApp a partir da rota atual. */
+export function whatsappMessageForPath(pathname: string) {
+  const p = pathname.replace(/\/+$/, "") || "/";
+  if (p === "/") return whatsappMessages.home;
+  if (p.startsWith("/a-luxbar")) return whatsappMessages.about;
+  if (p === "/cursos") return whatsappMessages.courses;
+  if (p.startsWith("/cursos/")) {
+    const slug = p.split("/")[2] ?? "";
+    const name = slug.replace(/-/g, " ");
+    return whatsappMessages.course(name);
+  }
+  if (p.startsWith("/consultoria")) return whatsappMessages.consulting;
+  if (p.startsWith("/eventos")) return whatsappMessages.events;
+  if (p.startsWith("/depoimentos")) return whatsappMessages.testimonials;
+  if (p.startsWith("/contato")) return whatsappMessages.contact;
+  if (p.startsWith("/blog")) return whatsappMessages.blog;
+  return whatsappMessages.general;
+}
 
 export function whatsappLink(message: string = whatsappMessages.general) {
   return `https://wa.me/${site.phoneE164}?text=${encodeURIComponent(message)}`;
