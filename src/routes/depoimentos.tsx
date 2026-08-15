@@ -40,8 +40,7 @@ function Page() {
             Quem passou pela LuxBar conta como foi.
           </h1>
           <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">
-            Avaliações do Google e depoimentos enviados por alunos. Os textos oficiais serão
-            inseridos a partir dos materiais fornecidos pela escola.
+            Avaliações reais publicadas por alunos no perfil do Google da LuxBar — nota média 4,7.
           </p>
         </div>
       </section>

@@ -69,51 +69,86 @@ export const methodology = [
 ];
 
 /**
- * PLACEHOLDERS — substituir pelos depoimentos e avaliações reais
- * (Google Reviews e materiais do cliente). Não inventar textos finais.
+ * Avaliações reais publicadas no perfil do Google da LuxBar - Cursos e Eventos.
+ * Transcritas dos prints enviados pela escola. Não editar os textos.
  */
 export const testimonials = [
   {
-    name: "[NOME DO ALUNO]",
-    course: "Bartender Profissional Iniciante",
+    name: "Alex Marques",
+    course: "há 1 ano",
     rating: 5,
     source: "Google",
-    text: "[DEPOIMENTO OFICIAL A INSERIR — avaliação real coletada no perfil da LuxBar.]",
+    text: "Esse lugar une o simples e o sofisticado; O tradicional e o tecnológico; O simples e o especial e por fim o descontraído e o formal. Podem haver cursos muito bons e até mais baratos, mas melhor que esse, desconheço. Agradeço imensamente ao Steeven e seu vasto conhecimento de simplicidade no repassar tudo e ao Rodrigo, melhor bar back tá pra existir. A experiência com ambos, não se trata de 15 dias, mas do Antes de Lux Bar e depois de Lux Bar.",
   },
   {
-    name: "[NOME DO ALUNO]",
-    course: "Coquetelaria e Mixologia",
+    name: "Adriani Stevanin",
+    course: "há 9 meses",
     rating: 5,
     source: "Google",
-    text: "[DEPOIMENTO OFICIAL A INSERIR — avaliação real coletada no perfil da LuxBar.]",
+    text: "Passando por aqui para agradecer pelo curso maravilhoso que meu filho e eu tivemos! Foram 10 dias sensacionais, com aulas dinâmicas, conteúdo de altíssima qualidade e, acima de tudo, um apoio incrível do Steven — sempre atencioso e cheio de carinho. Super indico a LuxBar! Parabéns pelo excelente trabalho!",
   },
   {
-    name: "[NOME DO ALUNO]",
-    course: "Bartender Intensivo",
+    name: "Eduardo Santos",
+    course: "há 8 meses",
     rating: 5,
     source: "Google",
-    text: "[DEPOIMENTO OFICIAL A INSERIR — avaliação real coletada no perfil da LuxBar.]",
+    text: "Excelente curso com aulas didáticas e práticas. O professor explica com praticidade e técnicas que são de fácil aprendizado. Super indico!",
   },
   {
-    name: "[NOME DO ALUNO]",
-    course: "Working Flair",
-    rating: 5,
-    source: "Depoimento",
-    text: "[DEPOIMENTO OFICIAL A INSERIR — material enviado pelo aluno.]",
-  },
-  {
-    name: "[NOME DO ALUNO]",
-    course: "Bartender Profissional Online",
-    rating: 5,
-    source: "Depoimento",
-    text: "[DEPOIMENTO OFICIAL A INSERIR — material enviado pelo aluno.]",
-  },
-  {
-    name: "[NOME DO ALUNO]",
-    course: "Coquetelaria e Mixologia",
+    name: "Felippinho da Fiel",
+    course: "há 1 mês",
     rating: 5,
     source: "Google",
-    text: "[DEPOIMENTO OFICIAL A INSERIR — avaliação real coletada no perfil da LuxBar.]",
+    text: "Curso sensacional, o professor é muito atencioso e sempre traz o olhar profissional para todos os temas. Materiais de primeira, cuidado e atenção com todos os alunos. Aulas práticas que você realmente entende os assuntos.",
+  },
+  {
+    name: "Cintia Gonçales",
+    course: "há 1 ano",
+    rating: 5,
+    source: "Google",
+    text: "Eu participei de cursos da Luxbar e adorei! Metodologia atual, professores super capacitados e ambiente acolhedor. Eu super indico. De 100, dou nota 1000.",
+  },
+  {
+    name: "Jean Paulo Almeida",
+    course: "há 8 meses",
+    rating: 5,
+    source: "Google",
+    text: "Simplesmente um ótimo curso e instrutor! Sintonia total, conteúdo, práticas, material didático disponível, bate papo e muita, mais muitaaaa mão na massa rs. Parabéns Steeven! Bons drinks galera!",
+  },
+  {
+    name: "Eduardo Moratori Romeiro",
+    course: "há 1 ano",
+    rating: 5,
+    source: "Google",
+    text: "Curso completo e de altíssimo nível! Todos os materiais utilizados são de qualidade, os professores são profissionais da área, e tem um método de ensino muito bom, e conheci grandes profissionais que também somaram nesse aprendizado, compartilhando suas experiências.",
+  },
+  {
+    name: "Rodrigo. br",
+    course: "há 1 ano",
+    rating: 5,
+    source: "Google",
+    text: "Um curso completo abrangente e muito esclarecedor! O Steeven e a equipe são muito atenciosos e simpáticos e sempre dispostos a ajudar! Recomendo muito desde iniciantes a profissionais, tanto para hobby como para interessados a trabalhar na área!",
+  },
+  {
+    name: "Agnaldo Bovi",
+    course: "há 1 ano",
+    rating: 5,
+    source: "Google",
+    text: "Foi um excelente curso, as aulas são bem explicativas, tanto na base teórica quanto na prática, não somente aprende a produzir os drinks e degusta, eu me divirto na aula interage com os colegas. Parabéns! Show de bola as aulas",
+  },
+  {
+    name: "Ian Monserrath",
+    course: "há 1 ano",
+    rating: 5,
+    source: "Google",
+    text: "Exelente o conteúdo do curso, fiz o intensivo e gostei bastante do professor e das tecnicas ensinadas.",
+  },
+  {
+    name: "cibely izobel",
+    course: "há 1 ano",
+    rating: 5,
+    source: "Google",
+    text: "Eu entrei por curso só na intenção de ter um certificado pensando que não ia aprender nada além do que eu já sabia, porém eu estava enganada, aprendi muita coisa, eles explicam certinho se deixar duvidas, tem a parte teórica e parte prática que te ajudar a aprender melhor.. eu super recomendo.. ótima equipe",
   },
 ];
 
