@@ -41,3 +41,29 @@ export function MediaPlaceholder({
     </figure>
   );
 }
+
+/** Foto real da LuxBar, com o mesmo enquadramento dos placeholders. */
+export function LuxImage({
+  src,
+  alt,
+  ratio = "16 / 9",
+  className,
+  priority,
+}: {
+  src: string;
+  alt: string;
+  ratio?: string;
+  className?: string;
+  priority?: boolean;
+}) {
+  return (
+    <img
+      src={src}
+      alt={alt}
+      style={{ aspectRatio: ratio }}
+      loading={priority ? "eager" : "lazy"}
+      decoding="async"
+      className={cn("w-full rounded-xs object-cover", className)}
+    />
+  );
+}

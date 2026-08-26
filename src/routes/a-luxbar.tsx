@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { CTASection } from "@/components/lux/CTASection";
-import { MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage, MediaPlaceholder } from "@/components/lux/Media";
+import { photos, structurePhotos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { differentials, methodology } from "@/data/content";
 import { site } from "@/data/site";
@@ -48,7 +49,7 @@ function Page() {
 
       <Section>
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-16">
-          <MediaPlaceholder ratio="4 / 3" label="Foto real — fachada e espaço da escola" />
+          <LuxImage src={photos.instructor.src} alt={photos.instructor.alt} ratio="4 / 3" />
           <div>
             <SectionHeader eyebrow="História" title="Uma escola nascida da operação" />
             <div className="mt-6 space-y-4 leading-relaxed text-muted-foreground">
@@ -132,14 +133,12 @@ function Page() {
         <SectionHeader
           eyebrow="Estrutura"
           title="O espaço"
-          text="As imagens abaixo serão substituídas por fotos reais da escola."
+          text="Fotos reais da escola, das turmas e das aulas práticas."
         />
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {["Sala de aula", "Bancada de bar", "Estação de trabalho", "Utensílios", "Adega e insumos", "Fachada"].map(
-            (l) => (
-              <MediaPlaceholder key={l} ratio="4 / 3" label={l} />
-            ),
-          )}
+          {structurePhotos.map((p) => (
+            <LuxImage key={p.src} src={p.src} alt={p.alt} ratio="4 / 3" />
+          ))}
         </div>
       </Section>
 
