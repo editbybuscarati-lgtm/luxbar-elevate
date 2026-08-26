@@ -6,7 +6,8 @@ import { CourseGrid } from "@/components/lux/CourseCard";
 import { CourseSelector } from "@/components/lux/CourseSelector";
 import { Faq } from "@/components/lux/Faq";
 import { InstagramGrid } from "@/components/lux/InstagramGrid";
-import { MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage, MediaPlaceholder } from "@/components/lux/Media";
+import { galleryPhotos, photos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { TestimonialGrid } from "@/components/lux/Testimonials";
 import { courses } from "@/data/courses";
@@ -72,10 +73,11 @@ function Index() {
               Aulas presenciais no Tatuapé e formação online. Turmas reduzidas.
             </p>
           </div>
-          <MediaPlaceholder
+          <LuxImage
+            src={photos.turmaAgosto.src}
+            alt={photos.turmaAgosto.alt}
             ratio="4 / 5"
-            label="Vídeo ou foto real da LuxBar"
-            caption="Área reservada para material audiovisual da escola (16:9 ou 4:5)."
+            priority
             className="lg:aspect-[4/5]"
           />
         </div>
@@ -96,7 +98,7 @@ function Index() {
       {/* 03 — A LUXBAR */}
       <Section>
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-16">
-          <MediaPlaceholder ratio="4 / 3" label="Foto real — estrutura e aulas da LuxBar" />
+          <LuxImage src={photos.balcao1.src} alt={photos.balcao1.alt} ratio="4 / 3" />
           <div>
             <SectionHeader
               eyebrow="A LuxBar"
@@ -164,14 +166,12 @@ function Index() {
         <SectionHeader
           eyebrow="Experiência prática"
           title="Aula prática em todos os encontros"
-          text="As fotos abaixo serão substituídas por registros reais das turmas, aulas e drinks da LuxBar."
+          text="Registros reais das turmas, aulas e drinks da LuxBar."
         />
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {["Aula prática", "Bancada e utensílios", "Drinks preparados em aula", "Turma em atividade"].map(
-            (label) => (
-              <MediaPlaceholder key={label} ratio="4 / 5" label={label} />
-            ),
-          )}
+          {galleryPhotos.map((p) => (
+            <LuxImage key={p.src} src={p.src} alt={p.alt} ratio="4 / 5" />
+          ))}
         </div>
       </Section>
 

@@ -3,7 +3,8 @@ import { Check } from "lucide-react";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { LuxButton } from "@/components/lux/Button";
 import { CTASection } from "@/components/lux/CTASection";
-import { MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage, MediaPlaceholder } from "@/components/lux/Media";
+import { photos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { consultingSteps } from "@/data/content";
 import { whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
@@ -69,7 +70,7 @@ function Page() {
                 </a>
               </LuxButton>
             </div>
-            <MediaPlaceholder ratio="4 / 3" label="Foto real — consultoria em operação" />
+            <LuxImage src={photos.instructor.src} alt={photos.instructor.alt} ratio="4 / 3" />
           </div>
         </div>
       </section>

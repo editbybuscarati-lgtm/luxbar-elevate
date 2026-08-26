@@ -3,7 +3,8 @@ import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { LuxButton } from "@/components/lux/Button";
 import { CTASection } from "@/components/lux/CTASection";
 import { EventQuoteForm } from "@/components/lux/Forms";
-import { MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage, MediaPlaceholder } from "@/components/lux/Media";
+import { photos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { eventTypes } from "@/data/content";
 import { whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
@@ -59,7 +60,7 @@ function Page() {
                 </a>
               </LuxButton>
             </div>
-            <MediaPlaceholder ratio="4 / 3" label="Foto real — bar montado em evento" />
+            <LuxImage src={photos.balcao2.src} alt={photos.balcao2.alt} ratio="4 / 3" />
           </div>
         </div>
       </section>
