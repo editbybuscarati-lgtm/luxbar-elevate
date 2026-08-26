@@ -67,3 +67,45 @@ export function LuxImage({
     />
   );
 }
+
+/** Vídeo real da LuxBar (Cloudinary), com controles e poster. */
+export function LuxVideo({
+  src,
+  poster,
+  title,
+  description,
+  ratio = "16 / 9",
+  className,
+}: {
+  src: string;
+  poster?: string;
+  title: string;
+  description?: string;
+  ratio?: string;
+  className?: string;
+}) {
+  return (
+    <figure className={cn("flex flex-col", className)}>
+      <video
+        src={src}
+        poster={poster}
+        controls
+        playsInline
+        muted
+        loop
+        preload="none"
+        aria-label={title}
+        style={{ aspectRatio: ratio }}
+        className="w-full rounded-xs bg-ink object-cover"
+      />
+      <figcaption className="mt-3">
+        <span className="font-display text-sm font-semibold">{title}</span>
+        {description ? (
+          <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
+            {description}
+          </span>
+        ) : null}
+      </figcaption>
+    </figure>
+  );
+}
