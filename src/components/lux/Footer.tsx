@@ -108,7 +108,19 @@ export function Footer() {
 
       <div className="border-t border-bone/10">
         <div className="container-lux flex flex-col gap-4 py-6 text-xs text-bone/50 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} LuxBar — O Espaço do Bartender. Todos os direitos reservados.</p>
+          <p>
+            © {new Date().getFullYear()} LuxBar — O Espaço do Bartender. Todos os direitos reservados.
+            {" · "}
+            Desenvolvido por{" "}
+            <a
+              href="https://dev-caiobuscarati.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-colors hover:text-copper-soft"
+            >
+              Caio Buscarati
+            </a>
+          </p>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             <Link to="/politica-de-privacidade" className="hover:text-copper-soft">
               Política de Privacidade
