@@ -6,7 +6,8 @@ import { CourseGrid } from "@/components/lux/CourseCard";
 import { CourseSelector } from "@/components/lux/CourseSelector";
 import { Faq } from "@/components/lux/Faq";
 import { InstagramGrid } from "@/components/lux/InstagramGrid";
-import { LuxImage, MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage, LuxVideo, MediaPlaceholder } from "@/components/lux/Media";
+import { homeVideos } from "@/data/videos";
 import { galleryPhotos, photos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { TestimonialGrid } from "@/components/lux/Testimonials";
@@ -171,6 +172,18 @@ function Index() {
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {galleryPhotos.map((p) => (
             <LuxImage key={p.src} src={p.src} alt={p.alt} ratio="4 / 5" />
+          ))}
+        </div>
+        <div className="mt-12 grid gap-8 md:grid-cols-3">
+          {homeVideos.map((v) => (
+            <LuxVideo
+              key={v.src}
+              src={v.src}
+              poster={v.poster}
+              title={v.title}
+              description={v.description}
+              ratio="9 / 16"
+            />
           ))}
         </div>
       </Section>
