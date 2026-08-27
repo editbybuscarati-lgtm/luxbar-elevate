@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { CTASection } from "@/components/lux/CTASection";
-import { LuxImage, MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage, LuxVideo, MediaPlaceholder } from "@/components/lux/Media";
 import { photos, structurePhotos } from "@/data/photos";
+import { practiceVideos } from "@/data/videos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { differentials, methodology } from "@/data/content";
 import { site } from "@/data/site";
