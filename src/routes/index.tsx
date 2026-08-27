@@ -182,7 +182,7 @@ function Index() {
               poster={v.poster}
               title={v.title}
               description={v.description}
-              ratio="9 / 16"
+              ratio="16 / 9"
             />
           ))}
         </div>

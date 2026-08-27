@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { CTASection } from "@/components/lux/CTASection";
-import { LuxImage, MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage, LuxVideo, MediaPlaceholder } from "@/components/lux/Media";
 import { photos, structurePhotos } from "@/data/photos";
+import { practiceVideos } from "@/data/videos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { differentials, methodology } from "@/data/content";
 import { site } from "@/data/site";
@@ -138,6 +139,25 @@ function Page() {
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {structurePhotos.map((p) => (
             <LuxImage key={p.src} src={p.src} alt={p.alt} ratio="4 / 3" />
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="muted">
+        <SectionHeader
+          eyebrow="Vídeos"
+          title="A escola em movimento"
+          text="Bastidores reais das aulas práticas no bar-escola."
+        />
+        <div className="mt-12 grid gap-8 md:grid-cols-3">
+          {practiceVideos.map((v) => (
+            <LuxVideo
+              key={v.src}
+              src={v.src}
+              poster={v.poster}
+              title={v.title}
+              description={v.description}
+            />
           ))}
         </div>
       </Section>
