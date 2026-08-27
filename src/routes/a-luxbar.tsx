@@ -143,6 +143,25 @@ function Page() {
       </Section>
 
       <Section tone="muted">
+        <SectionHeader
+          eyebrow="Vídeos"
+          title="A escola em movimento"
+          text="Bastidores reais das aulas práticas no bar-escola."
+        />
+        <div className="mt-12 grid gap-8 md:grid-cols-3">
+          {practiceVideos.map((v) => (
+            <LuxVideo
+              key={v.src}
+              src={v.src}
+              poster={v.poster}
+              title={v.title}
+              description={v.description}
+            />
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="muted">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
             <SectionHeader eyebrow="Localização" title="Onde estamos" />
