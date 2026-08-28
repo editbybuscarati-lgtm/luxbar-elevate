@@ -7,8 +7,20 @@ import turmaJulho4 from "@/assets/20260731_120843.jpg.asset.json";
 import turmaAgosto from "@/assets/20260731_221540.jpg.asset.json";
 import balcao1 from "@/assets/20260814_224900.jpg.asset.json";
 import balcao2 from "@/assets/20260814_224919.jpg.asset.json";
+import cursoIniciante from "@/assets/curso-iniciante.jpg.asset.json";
+import cursoIntensivo from "@/assets/curso-intensivo.jpg.asset.json";
+import cursoMixologia from "@/assets/curso-mixologia.jpg.asset.json";
+import cursoFlair from "@/assets/curso-flair.jpg.asset.json";
+import cursoOnline from "@/assets/curso-online.jpg.asset.json";
+import eventoCasamento from "@/assets/evento-casamento.jpg.asset.json";
+import eventoCorporativo from "@/assets/evento-corporativo.jpg.asset.json";
+import eventoBarMontado from "@/assets/evento-bar-montado.jpg.asset.json";
+import eventoDrinks from "@/assets/evento-drinks-autorais.jpg.asset.json";
+import consultoriaCarta from "@/assets/consultoria-carta.jpg.asset.json";
+import consultoriaTreinamento from "@/assets/consultoria-treinamento.jpg.asset.json";
 
 export type LuxPhoto = { src: string; alt: string };
+
 
 export const photos = {
   instructor: {
