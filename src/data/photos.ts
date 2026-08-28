@@ -61,6 +61,64 @@ export const photos = {
   },
 } satisfies Record<string, LuxPhoto>;
 
+/**
+ * Imagens ilustrativas (banco de imagens) usadas em cursos, eventos e consultoria.
+ * Podem ser substituídas por fotos reais assim que a LuxBar enviar o material.
+ */
+export const stockPhotos = {
+  cursoIniciante: {
+    src: cursoIniciante.url,
+    alt: "Bartender iniciante preparando um coquetel na coqueteleira atrás do balcão",
+  },
+  cursoIntensivo: {
+    src: cursoIntensivo.url,
+    alt: "Bartender servindo coquetéis clássicos em ritmo acelerado de serviço",
+  },
+  cursoMixologia: {
+    src: cursoMixologia.url,
+    alt: "Bartender finalizando um coquetel de mixologia molecular com espuma e defumação",
+  },
+  cursoFlair: {
+    src: cursoFlair.url,
+    alt: "Bartender executando movimentos de working flair com garrafas atrás do bar",
+  },
+  cursoOnline: {
+    src: cursoOnline.url,
+    alt: "Aluno assistindo à aula online de bartender com utensílios de bar sobre a bancada",
+  },
+  eventoCasamento: {
+    src: eventoCasamento.url,
+    alt: "Bar de casamento à noite com bartender servindo drinks autorais aos convidados",
+  },
+  eventoCorporativo: {
+    src: eventoCorporativo.url,
+    alt: "Bartenders servindo coquetéis em evento corporativo de networking",
+  },
+  eventoBarMontado: {
+    src: eventoBarMontado.url,
+    alt: "Estrutura de bar montada para evento, com garrafas, cristaleria, gelo e frutas",
+  },
+  eventoDrinks: {
+    src: eventoDrinks.url,
+    alt: "Três coquetéis autorais finalizados sobre o balcão de um bar",
+  },
+  consultoriaCarta: {
+    src: consultoriaCarta.url,
+    alt: "Carta de drinks impressa sobre o balcão ao lado de um coquetel finalizado",
+  },
+  consultoriaTreinamento: {
+    src: consultoriaTreinamento.url,
+    alt: "Consultor treinando a equipe de bar de um restaurante atrás do balcão",
+  },
+} satisfies Record<string, LuxPhoto>;
+
+export const eventGalleryPhotos: LuxPhoto[] = [
+  stockPhotos.eventoCasamento,
+  stockPhotos.eventoCorporativo,
+  stockPhotos.eventoBarMontado,
+  stockPhotos.eventoDrinks,
+];
+
 export const galleryPhotos: LuxPhoto[] = [
   photos.balcao1,
   photos.turmaJulho1,
