@@ -6,9 +6,9 @@ import { CourseGrid } from "@/components/lux/CourseCard";
 import { CourseSelector } from "@/components/lux/CourseSelector";
 import { Faq } from "@/components/lux/Faq";
 import { InstagramGrid } from "@/components/lux/InstagramGrid";
-import { LuxImage, LuxVideo, MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage, LuxVideo } from "@/components/lux/Media";
 import { homeVideos } from "@/data/videos";
-import { galleryPhotos, photos } from "@/data/photos";
+import { galleryPhotos, photos, stockPhotos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { TestimonialGrid } from "@/components/lux/Testimonials";
 import { courses } from "@/data/courses";
@@ -253,6 +253,7 @@ function Index() {
               text: "Casamentos, debutantes, aniversários, corporativos e bodas, com carta desenvolvida a partir do perfil do evento.",
               to: "/eventos",
               cta: "Ver serviço de eventos",
+              photo: stockPhotos.eventoCasamento,
             },
             {
               eyebrow: "Consultoria",
@@ -260,10 +261,11 @@ function Index() {
               text: "Briefing, criação da carta, indicação de materiais, custos, precificação e treinamento presencial da equipe.",
               to: "/consultoria",
               cta: "Ver consultoria",
+              photo: stockPhotos.consultoriaTreinamento,
             },
           ].map((b) => (
             <article key={b.to} className="flex flex-col border border-border bg-card">
-              <MediaPlaceholder ratio="16 / 9" label={`Foto real — ${b.eyebrow}`} className="rounded-none" />
+              <LuxImage src={b.photo.src} alt={b.photo.alt} ratio="16 / 9" className="rounded-none" />
               <div className="flex flex-1 flex-col p-8">
                 <span className="eyebrow">{b.eyebrow}</span>
                 <h3 className="mt-3 text-2xl leading-tight">{b.title}</h3>

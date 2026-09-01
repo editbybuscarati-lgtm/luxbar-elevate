@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { CTASection } from "@/components/lux/CTASection";
-import { LuxImage, LuxVideo, MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage, LuxVideo } from "@/components/lux/Media";
+import { GoogleMap } from "@/components/lux/GoogleMap";
 import { photos, structurePhotos } from "@/data/photos";
 import { practiceVideos } from "@/data/videos";
 import { Section, SectionHeader } from "@/components/lux/Section";
@@ -176,7 +177,7 @@ function Page() {
               {site.email}
             </address>
           </div>
-          <MediaPlaceholder ratio="16 / 9" label="Mapa / foto de localização" />
+          <GoogleMap ratio="16 / 9" />
         </div>
       </Section>
 
