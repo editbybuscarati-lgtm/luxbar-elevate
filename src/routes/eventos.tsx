@@ -3,7 +3,7 @@ import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { LuxButton } from "@/components/lux/Button";
 import { CTASection } from "@/components/lux/CTASection";
 import { EventQuoteForm } from "@/components/lux/Forms";
-import { LuxImage, MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage } from "@/components/lux/Media";
 import { photos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { eventTypes } from "@/data/content";
@@ -102,11 +102,11 @@ function Page() {
         <SectionHeader
           eyebrow="Galeria"
           title="Eventos atendidos"
-          text="Espaço reservado para fotos reais de eventos realizados pela LuxBar."
+          text="Imagens ilustrativas dos formatos de bar e serviço que a LuxBar monta em cada evento."
         />
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {["Casamento", "Evento corporativo", "Bar montado", "Drinks autorais"].map((l) => (
-            <MediaPlaceholder key={l} ratio="4 / 5" label={l} />
+          {eventGalleryPhotos.map((p) => (
+            <LuxImage key={p.src} src={p.src} alt={p.alt} ratio="4 / 5" />
           ))}
         </div>
       </Section>
