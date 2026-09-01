@@ -1,4 +1,5 @@
 import { Link, useRouterState } from "@tanstack/react-router";
+import { GoogleMap } from "./GoogleMap";
 import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { courses } from "@/data/courses";
 import { site, whatsappLink, whatsappMessageForPath, trackEvent } from "@/data/site";
