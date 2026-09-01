@@ -4,7 +4,7 @@ import { LuxButton } from "@/components/lux/Button";
 import { CTASection } from "@/components/lux/CTASection";
 import { EventQuoteForm } from "@/components/lux/Forms";
 import { LuxImage } from "@/components/lux/Media";
-import { photos } from "@/data/photos";
+import { eventGalleryPhotos, photos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { eventTypes } from "@/data/content";
 import { whatsappLink, whatsappMessages, trackEvent } from "@/data/site";

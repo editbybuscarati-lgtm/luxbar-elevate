@@ -4,7 +4,7 @@ import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { LuxButton } from "@/components/lux/Button";
 import { CTASection } from "@/components/lux/CTASection";
 import { LuxImage } from "@/components/lux/Media";
-import { photos } from "@/data/photos";
+import { photos, stockPhotos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { consultingSteps } from "@/data/content";
 import { whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
