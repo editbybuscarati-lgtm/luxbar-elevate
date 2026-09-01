@@ -1,16 +1,18 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Clock, MapPin } from "lucide-react";
 import type { Course } from "@/data/courses";
-import { MediaPlaceholder } from "./Media";
+import { LuxImage } from "./Media";
 
 export function CourseCard({ course }: { course: Course }) {
   return (
     <article className="group flex h-full flex-col border border-border bg-card transition-colors hover:border-ink/40">
-      <MediaPlaceholder
+      <LuxImage
+        src={course.image.src}
+        alt={course.image.alt}
         ratio="4 / 3"
-        label={`Foto real — ${course.title}`}
         className="rounded-none"
       />
+
       <div className="flex flex-1 flex-col p-6">
         <span className="eyebrow">{course.modality}</span>
         <h3 className="mt-3 text-xl leading-tight">{course.title}</h3>

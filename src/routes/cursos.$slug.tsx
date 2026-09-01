@@ -4,7 +4,7 @@ import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { LuxButton } from "@/components/lux/Button";
 import { CTASection } from "@/components/lux/CTASection";
 import { Faq } from "@/components/lux/Faq";
-import { MediaPlaceholder } from "@/components/lux/Media";
+import { LuxImage } from "@/components/lux/Media";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { TestimonialGrid } from "@/components/lux/Testimonials";
 import { UpcomingClasses } from "@/components/lux/UpcomingClasses";
@@ -118,7 +118,7 @@ function Page() {
                 </LuxButton>
               </div>
             </div>
-            <MediaPlaceholder ratio="4 / 3" label={`Foto real — ${course.title}`} />
+            <LuxImage src={course.image.src} alt={course.image.alt} ratio="4 / 3" />
           </div>
         </div>
       </section>

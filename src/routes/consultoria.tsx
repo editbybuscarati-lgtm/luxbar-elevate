@@ -3,8 +3,8 @@ import { Check } from "lucide-react";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { LuxButton } from "@/components/lux/Button";
 import { CTASection } from "@/components/lux/CTASection";
-import { LuxImage, MediaPlaceholder } from "@/components/lux/Media";
-import { photos } from "@/data/photos";
+import { LuxImage } from "@/components/lux/Media";
+import { photos, stockPhotos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { consultingSteps } from "@/data/content";
 import { whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
@@ -113,10 +113,10 @@ function Page() {
                 e padrão de serviço antes do primeiro dia.
               </p>
             </div>
-            <MediaPlaceholder
+            <LuxImage
+              src={stockPhotos.consultoriaCarta.src}
+              alt={stockPhotos.consultoriaCarta.alt}
               ratio="16 / 9"
-              dark
-              label="Foto real — carta de drinks desenvolvida"
               className="mt-10"
             />
           </div>

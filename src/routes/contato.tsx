@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Mail, MapPin, Phone, Instagram } from "lucide-react";
 import { Breadcrumbs, breadcrumbJsonLd } from "@/components/lux/Breadcrumb";
 import { ContactForm } from "@/components/lux/Forms";
-import { MediaPlaceholder } from "@/components/lux/Media";
+import { GoogleMap } from "@/components/lux/GoogleMap";
 import { Section } from "@/components/lux/Section";
 import { site, whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
 
@@ -102,7 +102,7 @@ function Page() {
                 </div>
               </li>
             </ul>
-            <MediaPlaceholder ratio="4 / 3" label="Mapa / localização no Tatuapé" className="mt-10" />
+            <GoogleMap ratio="4 / 3" className="mt-10" />
           </div>
           <div className="border border-border bg-card p-7 sm:p-9">
             <h2 className="font-display text-2xl">Envie uma mensagem</h2>

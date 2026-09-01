@@ -1,4 +1,5 @@
 import { Link, useRouterState } from "@tanstack/react-router";
+import { GoogleMap } from "./GoogleMap";
 import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { courses } from "@/data/courses";
 import { site, whatsappLink, whatsappMessageForPath, trackEvent } from "@/data/site";
@@ -105,6 +106,20 @@ export function Footer() {
           </ul>
         </div>
       </div>
+
+      <div className="border-t border-bone/10">
+        <div className="container-lux py-10">
+          <h3 className="font-display text-[0.7rem] font-semibold uppercase tracking-[0.2em] text-bone/50">
+            Onde estamos
+          </h3>
+          <GoogleMap
+            ratio="21 / 9"
+            className="mt-5 border-bone/15 bg-ink"
+            title="Mapa da LuxBar — Rua Martim Soares, 135, Tatuapé, São Paulo"
+          />
+        </div>
+      </div>
+
 
       <div className="border-t border-bone/10">
         <div className="container-lux flex flex-col gap-4 py-6 text-xs text-bone/50 sm:flex-row sm:items-center sm:justify-between">
