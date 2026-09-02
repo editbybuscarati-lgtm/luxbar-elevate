@@ -14,7 +14,6 @@ import { TestimonialGrid } from "@/components/lux/Testimonials";
 import { courses } from "@/data/courses";
 import {
   authorityStats,
-  caseCategories,
   differentials,
   homeFaq,
   methodology,
