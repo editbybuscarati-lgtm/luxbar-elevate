@@ -14,7 +14,6 @@ import { TestimonialGrid } from "@/components/lux/Testimonials";
 import { courses } from "@/data/courses";
 import {
   authorityStats,
-  caseCategories,
   differentials,
   homeFaq,
   methodology,
@@ -217,25 +216,7 @@ function Index() {
         </LuxButton>
       </Section>
 
-      {/* 10 — HISTÓRIAS */}
-      <Section tone="muted">
-        <SectionHeader
-          eyebrow="Resultados"
-          title="Histórias de quem passou pela LuxBar"
-          text="Casos reais de alunos serão publicados aqui após validação com a escola."
-        />
-        <div className="mt-12 grid gap-6 md:grid-cols-3">
-          {caseCategories.slice(0, 3).map((c) => (
-            <article key={c.category} className="border border-border bg-card p-6">
-              <span className="eyebrow">{c.category}</span>
-              <h3 className="mt-3 text-lg">{c.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{c.text}</p>
-            </article>
-          ))}
-        </div>
-      </Section>
-
-      {/* 11 — INSTAGRAM */}
+      {/* 10 — INSTAGRAM */}
       <Section>
         <SectionHeader eyebrow="@luxbaroficial" title="O dia a dia da escola no Instagram" />
         <div className="mt-12">

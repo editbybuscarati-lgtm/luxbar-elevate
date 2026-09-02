@@ -62,53 +62,53 @@ export const photos = {
 } satisfies Record<string, LuxPhoto>;
 
 /**
- * Imagens ilustrativas (banco de imagens) usadas em cursos, eventos e consultoria.
- * Podem ser substituídas por fotos reais assim que a LuxBar enviar o material.
+ * Imagens ilustrativas de banco de imagens (Pexels) usadas em cursos, eventos
+ * e consultoria. Podem ser substituídas por fotos reais da LuxBar a qualquer momento.
  */
 export const stockPhotos = {
   cursoIniciante: {
     src: cursoIniciante.url,
-    alt: "Bartender iniciante preparando um coquetel na coqueteleira atrás do balcão",
+    alt: "Bartender jovem preparando um coquetel com a coqueteleira em um bar elegante",
   },
   cursoIntensivo: {
     src: cursoIntensivo.url,
-    alt: "Bartender servindo coquetéis clássicos em ritmo acelerado de serviço",
+    alt: "Bartender preparando vários drinks em um bar movimentado",
   },
   cursoMixologia: {
     src: cursoMixologia.url,
-    alt: "Bartender finalizando um coquetel de mixologia molecular com espuma e defumação",
+    alt: "Bartender de colete misturando um coquetel em um ambiente sofisticado",
   },
   cursoFlair: {
     src: cursoFlair.url,
-    alt: "Bartender executando movimentos de working flair com garrafas atrás do bar",
+    alt: "Bartender demonstrando técnica de despejo com garrafa e coqueteleira",
   },
   cursoOnline: {
     src: cursoOnline.url,
-    alt: "Aluno assistindo à aula online de bartender com utensílios de bar sobre a bancada",
+    alt: "Bancada com ingredientes e utensílios organizados para o preparo de coquetéis",
   },
   eventoCasamento: {
     src: eventoCasamento.url,
-    alt: "Bar de casamento à noite com bartender servindo drinks autorais aos convidados",
+    alt: "Bar decorado em recepção de casamento com iluminação ambiente e folhagens",
   },
   eventoCorporativo: {
     src: eventoCorporativo.url,
-    alt: "Bartenders servindo coquetéis em evento corporativo de networking",
+    alt: "Convidados confraternizando durante um evento social com serviço de bebidas",
   },
   eventoBarMontado: {
     src: eventoBarMontado.url,
-    alt: "Estrutura de bar montada para evento, com garrafas, cristaleria, gelo e frutas",
+    alt: "Estrutura de bar montada ao ar livre com garrafas e copos de cristal",
   },
   eventoDrinks: {
     src: eventoDrinks.url,
-    alt: "Três coquetéis autorais finalizados sobre o balcão de um bar",
+    alt: "Coquetéis coloridos com guarnições frescas dispostos sobre o balcão",
   },
   consultoriaCarta: {
     src: consultoriaCarta.url,
-    alt: "Carta de drinks impressa sobre o balcão ao lado de um coquetel finalizado",
+    alt: "Cardápio de bebidas aberto sobre a mesa de um bar",
   },
   consultoriaTreinamento: {
     src: consultoriaTreinamento.url,
-    alt: "Consultor treinando a equipe de bar de um restaurante atrás do balcão",
+    alt: "Bartender preparando um coquetel em um bar, demonstrando técnica de mixologia",
   },
 } satisfies Record<string, LuxPhoto>;
 

@@ -4,7 +4,7 @@ import { CTASection } from "@/components/lux/CTASection";
 import { MediaPlaceholder } from "@/components/lux/Media";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { TestimonialGrid } from "@/components/lux/Testimonials";
-import { caseCategories } from "@/data/content";
+
 
 const title = "Depoimentos de Alunos | LuxBar — O Espaço do Bartender";
 const description =
@@ -58,19 +58,6 @@ function Page() {
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {["Depoimento em vídeo 01", "Depoimento em vídeo 02", "Depoimento em vídeo 03"].map((l) => (
             <MediaPlaceholder key={l} ratio="9 / 16" label={l} />
-          ))}
-        </div>
-      </Section>
-
-      <Section>
-        <SectionHeader eyebrow="Resultados" title="Histórias de alunos" />
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {caseCategories.map((c) => (
-            <article key={c.category} className="border border-border bg-card p-6">
-              <span className="eyebrow">{c.category}</span>
-              <h2 className="mt-3 text-lg">{c.title}</h2>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{c.text}</p>
-            </article>
           ))}
         </div>
       </Section>
