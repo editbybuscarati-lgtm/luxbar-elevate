@@ -4,7 +4,7 @@ import { CTASection } from "@/components/lux/CTASection";
 import { MediaPlaceholder } from "@/components/lux/Media";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { TestimonialGrid } from "@/components/lux/Testimonials";
-import { caseCategories } from "@/data/content";
+
 
 const title = "Depoimentos de Alunos | LuxBar — O Espaço do Bartender";
 const description =
