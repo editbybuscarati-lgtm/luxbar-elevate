@@ -77,8 +77,9 @@ export const homeVideos: LuxVideo[] = [
   videos.molecular,
 ];
 
+// Página "A LuxBar": pessoas executando técnicas e preparando os drinks.
 export const practiceVideos: LuxVideo[] = [
-  videos.margarita,
-  videos.mojito,
   videos.reel,
+  videos.flambe,
+  videos.molecular,
 ];
