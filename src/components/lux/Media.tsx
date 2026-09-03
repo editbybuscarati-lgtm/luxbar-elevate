@@ -74,7 +74,7 @@ export function LuxVideo({
   poster,
   title,
   description,
-  ratio = "16 / 9",
+  ratio,
   className,
 }: {
   src: string;
@@ -95,9 +95,10 @@ export function LuxVideo({
         loop
         preload="none"
         aria-label={title}
-        style={{ aspectRatio: ratio }}
-        className="w-full rounded-xs bg-ink object-cover"
+        style={ratio ? { aspectRatio: ratio } : undefined}
+        className="h-auto w-full rounded-xs bg-ink object-contain"
       />
+
       <figcaption className="mt-3">
         <span className="font-display text-sm font-semibold">{title}</span>
         {description ? (
