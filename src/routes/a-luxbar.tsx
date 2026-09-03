@@ -150,7 +150,7 @@ function Page() {
           title="A escola em movimento"
           text="Bastidores reais das aulas práticas no bar-escola."
         />
-        <div className="mt-12 grid gap-8 md:grid-cols-3">
+        <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {practiceVideos.map((v) => (
             <LuxVideo
               key={v.src}
@@ -158,9 +158,11 @@ function Page() {
               poster={v.poster}
               title={v.title}
               description={v.description}
+              ratio={v.ratio}
             />
           ))}
         </div>
+
       </Section>
 
       <Section tone="muted">

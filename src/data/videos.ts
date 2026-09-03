@@ -16,11 +16,14 @@ export type LuxVideo = {
   poster: string;
   title: string;
   description: string;
+  /** Proporção original do vídeo (largura / altura). */
+  ratio: string;
 };
 
 export const videos = {
   reel: {
     src: video014.url,
+    ratio: "720 / 1280",
     poster: poster014.url,
     title: "Drinks autorais da LuxBar",
     description:
@@ -28,6 +31,7 @@ export const videos = {
   },
   espressoMartini: {
     src: video004.url,
+    ratio: "720 / 1280",
     poster: poster004.url,
     title: "Finalização de um Espresso Martini",
     description:
@@ -35,6 +39,7 @@ export const videos = {
   },
   margarita: {
     src: video019.url,
+    ratio: "720 / 1280",
     poster: poster019.url,
     title: "Frozen Margarita com borda de sal",
     description:
@@ -42,6 +47,7 @@ export const videos = {
   },
   flambe: {
     src: video063.url,
+    ratio: "478 / 850",
     poster: poster063.url,
     title: "Técnica de flambar as raspas de laranja",
     description:
@@ -49,6 +55,7 @@ export const videos = {
   },
   molecular: {
     src: video117.url,
+    ratio: "480 / 848",
     poster: poster117.url,
     title: "Mixologia molecular: esferificação",
     description:
@@ -56,20 +63,22 @@ export const videos = {
   },
   mojito: {
     src: video257.url,
+    ratio: "1 / 1",
     poster: poster257.url,
     title: "Mojito finalizado no balcão",
     description: "Drink pronto para o serviço, com o padrão de apresentação da casa.",
   },
 } satisfies Record<string, LuxVideo>;
 
+// Prioridade: alunos e instrutores executando técnicas e coquetéis.
 export const homeVideos: LuxVideo[] = [
-  videos.reel,
   videos.espressoMartini,
-  videos.margarita,
+  videos.flambe,
+  videos.molecular,
 ];
 
 export const practiceVideos: LuxVideo[] = [
-  videos.molecular,
-  videos.flambe,
+  videos.margarita,
   videos.mojito,
+  videos.reel,
 ];
