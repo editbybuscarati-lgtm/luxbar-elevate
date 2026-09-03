@@ -173,7 +173,7 @@ function Index() {
             <LuxImage key={p.src} src={p.src} alt={p.alt} ratio="4 / 5" />
           ))}
         </div>
-        <div className="mt-12 grid gap-8 md:grid-cols-3">
+        <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {homeVideos.map((v) => (
             <LuxVideo
               key={v.src}
@@ -181,10 +181,11 @@ function Index() {
               poster={v.poster}
               title={v.title}
               description={v.description}
-              ratio="16 / 9"
+              ratio={v.ratio}
             />
           ))}
         </div>
+
       </Section>
 
       {/* 08 — METODOLOGIA */}
