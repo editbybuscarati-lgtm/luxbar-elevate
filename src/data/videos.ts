@@ -1,3 +1,16 @@
+import video004 from "@/assets/video-004.mp4.asset.json";
+import poster004 from "@/assets/video-004-poster.jpg.asset.json";
+import video014 from "@/assets/video-014.mp4.asset.json";
+import poster014 from "@/assets/video-014-poster.jpg.asset.json";
+import video019 from "@/assets/video-019.mp4.asset.json";
+import poster019 from "@/assets/video-019-poster.jpg.asset.json";
+import video063 from "@/assets/video-063.mp4.asset.json";
+import poster063 from "@/assets/video-063-poster.jpg.asset.json";
+import video117 from "@/assets/video-117.mp4.asset.json";
+import poster117 from "@/assets/video-117-poster.jpg.asset.json";
+import video257 from "@/assets/video-257.mp4.asset.json";
+import poster257 from "@/assets/video-257-poster.jpg.asset.json";
+
 export type LuxVideo = {
   src: string;
   poster: string;
@@ -5,48 +18,58 @@ export type LuxVideo = {
   description: string;
 };
 
-const cdn = (id: string) => ({
-  src: `https://res.cloudinary.com/kogd4h0i/video/upload/${id}.mp4`,
-  poster: `https://res.cloudinary.com/kogd4h0i/video/upload/so_2/${id}.jpg`,
-});
-
 export const videos = {
-  coador: {
-    ...cdn("v1787768163/VID_20260529_103605"),
-    title: "Técnica de coar e finalizar o drink",
-    description: "Aula prática: preparo, coagem e finalização de um clássico na bancada da LuxBar.",
+  reel: {
+    src: video014.url,
+    poster: poster014.url,
+    title: "Drinks autorais da LuxBar",
+    description:
+      "Mojito, Basil Smash, Whisky Sour e Pisco Sour preparados na bancada do bar-escola.",
   },
-  finalizacao: {
-    ...cdn("v1787768157/VID_20260529_103141"),
-    title: "Finalização e apresentação em taça",
-    description: "Aluno finalizando o drink com garnish, direto do balcão do bar-escola.",
+  espressoMartini: {
+    src: video004.url,
+    poster: poster004.url,
+    title: "Finalização de um Espresso Martini",
+    description:
+      "Close da finalização: espuma perfeita e o toque final de cacau sobre a taça.",
   },
-  servico: {
-    ...cdn("v1787768155/VID_20260529_104528"),
-    title: "Serviço e apresentação do coquetel",
-    description: "Postura de bar, serviço e apresentação do coquetel pronto para o cliente.",
+  margarita: {
+    src: video019.url,
+    poster: poster019.url,
+    title: "Frozen Margarita com borda de sal",
+    description:
+      "Textura, borda de sal e apresentação — detalhes que separam o amador do profissional.",
   },
-  brinde: {
-    ...cdn("v1787768140/VID_20260529_202110"),
-    title: "Turma brindando os próprios drinks",
-    description: "Alunas brindando os coquetéis que prepararam durante a aula prática.",
+  flambe: {
+    src: video063.url,
+    poster: poster063.url,
+    title: "Técnica de flambar as raspas de laranja",
+    description:
+      "Instrutor demonstrando o flambado do óleo da casca de laranja sobre o coquetel.",
   },
-  aulaPratica: {
-    ...cdn("v1787768149/VID_20260527_194127"),
-    title: "Aula prática com a turma",
-    description: "Turma em atividade nas bancadas durante o módulo prático.",
+  molecular: {
+    src: video117.url,
+    poster: poster117.url,
+    title: "Mixologia molecular: esferificação",
+    description:
+      "Aula de esferificação — uma das técnicas avançadas do módulo de coquetelaria e mixologia.",
   },
-  turmaBancada: {
-    ...cdn("v1787768142/VID_20260609_192235"),
-    title: "Bancadas em operação",
-    description: "Alunos operando as estações de bar em ritmo real de serviço.",
+  mojito: {
+    src: video257.url,
+    poster: poster257.url,
+    title: "Mojito finalizado no balcão",
+    description: "Drink pronto para o serviço, com o padrão de apresentação da casa.",
   },
 } satisfies Record<string, LuxVideo>;
 
-export const homeVideos: LuxVideo[] = [videos.coador, videos.brinde, videos.finalizacao];
+export const homeVideos: LuxVideo[] = [
+  videos.reel,
+  videos.espressoMartini,
+  videos.margarita,
+];
 
 export const practiceVideos: LuxVideo[] = [
-  videos.aulaPratica,
-  videos.servico,
-  videos.turmaBancada,
+  videos.molecular,
+  videos.flambe,
+  videos.mojito,
 ];
