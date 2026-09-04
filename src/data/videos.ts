@@ -67,7 +67,7 @@ export const videos = {
     src: video301.url,
     ratio: "480 / 864",
     poster: poster301.url,
-    title: "Aluna preparando um coquetel batido no mixing glass",
+    title: "Aluna preparando um coquetel clássico",
     description:
       "Do stir ao coado na taça: execução completa de um clássico durante a aula prática.",
   },
