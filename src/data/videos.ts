@@ -10,6 +10,8 @@ import video117 from "@/assets/video-117.mp4.asset.json";
 import poster117 from "@/assets/video-117-poster.jpg.asset.json";
 import video257 from "@/assets/video-257.mp4.asset.json";
 import poster257 from "@/assets/video-257-poster.jpg.asset.json";
+import video301 from "@/assets/video-301.mp4.asset.json";
+import poster301 from "@/assets/video-301-poster.jpg.asset.json";
 
 export type LuxVideo = {
   src: string;
@@ -61,6 +63,14 @@ export const videos = {
     description:
       "Aula de esferificação — uma das técnicas avançadas do módulo de coquetelaria e mixologia.",
   },
+  stirred: {
+    src: video301.url,
+    ratio: "480 / 864",
+    poster: poster301.url,
+    title: "Aluna preparando um coquetel batido no mixing glass",
+    description:
+      "Do stir ao coado na taça: execução completa de um clássico durante a aula prática.",
+  },
   mojito: {
     src: video257.url,
     ratio: "1 / 1",
@@ -73,13 +83,13 @@ export const videos = {
 // Prioridade: alunos e instrutores executando técnicas e coquetéis.
 export const homeVideos: LuxVideo[] = [
   videos.espressoMartini,
-  videos.flambe,
-  videos.molecular,
+  videos.margarita,
+  videos.mojito,
 ];
 
 // Página "A LuxBar": pessoas executando técnicas e preparando os drinks.
 export const practiceVideos: LuxVideo[] = [
-  videos.reel,
+  videos.stirred,
   videos.flambe,
   videos.molecular,
 ];
