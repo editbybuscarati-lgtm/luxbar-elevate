@@ -1,13 +1,11 @@
 import { stockPhotos, type LuxPhoto } from "./photos";
 
-export type UpcomingClass = {
-  dates: string;
+export type Availability = {
   period: string;
   hours: string;
   seats: string;
   location: string;
-  status: "aberta" | "ultimas-vagas" | "a-definir";
-};
+} | null;
 
 export type CourseModule = {
   label: string;
@@ -31,7 +29,7 @@ export type Course = {
   howItWorks: string[];
   includedItems: string[];
   certification: string;
-  upcomingClasses: UpcomingClass[];
+  availability: Availability;
   price: string;
   paymentOptions: string[];
   faq: { q: string; a: string }[];
@@ -65,7 +63,7 @@ const commonFaq = [
   },
   {
     q: "As turmas são grandes?",
-    a: "Não. As turmas são exclusivas, com até 15 alunos, para garantir prática e acompanhamento individual.",
+    a: "Não. As turmas são exclusivas, com até 10 alunos, para garantir prática e acompanhamento individual.",
   },
   {
     q: "Vocês indicam para trabalhos após o curso?",
@@ -89,14 +87,14 @@ export const courses: Course[] = [
     title: "Bartender Profissional Iniciante",
     subtitle: "A porta de entrada para quem quer iniciar a carreira",
     modality: "Presencial",
-    duration: "15 horas — 5 dias corridos",
+    duration: "15 horas — 5 dias úteis",
     location: "Tatuapé — São Paulo/SP",
     shortDescription:
-      "15 horas em 5 dias corridos, manhã ou noite, com teoria e prática para atuar em bares, restaurantes, hotéis, cruzeiros e eventos.",
+      "15 horas em 5 dias úteis, manhã ou noite, com teoria e prática para atuar em bares, restaurantes, hotéis, cruzeiros e eventos.",
     mainBenefit: "Capacitação técnica completa para atuar como bartender em 5 dias",
     description: [
       "O curso Iniciante de Bartender Profissional é a porta de entrada para quem deseja iniciar uma carreira nesta área. O objetivo é capacitar tecnicamente o aluno para executar todas as funções de um bartender profissional, tanto em restaurantes como em bares, hotéis, cruzeiros e eventos — inclusive para quem pretende trabalhar fora do país.",
-      "São 15 horas ministradas em cinco dias corridos, no período da manhã ou da noite. A programação inclui teoria — da história da coquetelaria à abertura e fechamento do bar — e prática, da degustação de bebidas puras ao preparo dos coquetéis com técnicas clássicas e modernas.",
+      "São 15 horas ministradas em cinco dias úteis, no período da manhã ou da noite. A programação inclui teoria — da história da coquetelaria à abertura e fechamento do bar — e prática, da degustação de bebidas puras ao preparo dos coquetéis com técnicas clássicas e modernas.",
     ],
     targetAudience: [
       {
@@ -184,24 +182,20 @@ export const courses: Course[] = [
       },
     ],
     howItWorks: [
-      "Turma exclusiva com até 15 alunos e acompanhamento próximo do professor",
-      "Cinco dias corridos, de 2ª a 6ª feira, no período da manhã ou da noite",
+      "Turma exclusiva com até 10 alunos e acompanhamento próximo do professor",
+      "Cinco dias úteis, de 2ª a 6ª feira, no período da manhã ou da noite",
       `Aulas presenciais na ${ADDRESS}`,
       "Teoria aplicada seguida de prática em bancada em todos os encontros",
     ],
     includedItems: commonIncluded,
     certification:
       "Certificado de conclusão emitido pela LuxBar, em português/inglês, entregue no último dia de aula.",
-    upcomingClasses: [
-      {
-        dates: "23 a 27 de fevereiro de 2026",
-        period: "2ª a 6ª feira",
-        hours: "Manhã: 09h às 12h ou Noite: 19h às 22h",
-        seats: "Até 15 alunos",
-        location: "Tatuapé — São Paulo/SP",
-        status: "aberta",
-      },
-    ],
+    availability: {
+      period: "2ª a 6ª feira — 5 dias úteis",
+      hours: "Manhã: 09h às 12h ou Noite: 19h às 22h",
+      seats: "Turma de até 10 alunos",
+      location: "Tatuapé — São Paulo/SP",
+    },
     price: priceCta,
     paymentOptions,
     faq: commonFaq,
@@ -279,22 +273,18 @@ export const courses: Course[] = [
     ],
     howItWorks: [
       "Sábado, das 09h às 18h, com 1 hora de intervalo",
-      "Turma exclusiva com até 15 alunos",
+      "Turma exclusiva com até 10 alunos",
       `Aulas presenciais na ${ADDRESS}`,
       "Formato também disponível para grupos fechados, com data pré-agendada",
     ],
     includedItems: commonIncluded,
     certification: "Certificado de conclusão emitido pela LuxBar em português/inglês.",
-    upcomingClasses: [
-      {
-        dates: "25 de abril de 2026",
-        period: "Sábado",
-        hours: "09h às 18h (1 hora de intervalo)",
-        seats: "Até 15 alunos",
-        location: "Tatuapé — São Paulo/SP",
-        status: "aberta",
-      },
-    ],
+    availability: {
+      period: "Sábado",
+      hours: "09h às 18h (1 hora de intervalo)",
+      seats: "Turma de até 10 alunos",
+      location: "Tatuapé — São Paulo/SP",
+    },
     price: priceCta,
     paymentOptions,
     faq: commonFaq,
@@ -458,30 +448,18 @@ export const courses: Course[] = [
     howItWorks: [
       "10 dias úteis, de 2ª a 6ª feira, ao longo de duas semanas",
       "40 horas no total, no período da manhã ou da noite",
-      "Turmas exclusivas com até 15 alunos e prática em todas as aulas",
+      "Turmas exclusivas com até 10 alunos e prática em todas as aulas",
       "Projeto final com criação de coquetéis autorais",
     ],
     includedItems: commonIncluded,
     certification:
       "Certificado de conclusão emitido pela LuxBar, em português/inglês, entregue no último dia de aula.",
-    upcomingClasses: [
-      {
-        dates: "02 a 13 de março de 2026",
-        period: "2ª a 6ª feira (duas semanas)",
-        hours: "Manhã: 09h às 13h",
-        seats: "Até 15 alunos",
-        location: "Tatuapé — São Paulo/SP",
-        status: "aberta",
-      },
-      {
-        dates: "30 de março a 10 de abril de 2026",
-        period: "2ª a 6ª feira (duas semanas)",
-        hours: "Noite: 19h às 23h",
-        seats: "Até 15 alunos",
-        location: "Tatuapé — São Paulo/SP",
-        status: "aberta",
-      },
-    ],
+    availability: {
+      period: "10 dias úteis, de 2ª a 6ª feira",
+      hours: "Manhã: 09h às 13h ou Noite: 19h às 23h",
+      seats: "Turma de até 10 alunos",
+      location: "Tatuapé — São Paulo/SP",
+    },
     price: priceCta,
     paymentOptions,
     faq: commonFaq,
@@ -572,16 +550,12 @@ export const courses: Course[] = [
       "Participação no grupo de WhatsApp de alunos",
     ],
     certification: "Certificado de conclusão emitido pela LuxBar.",
-    upcomingClasses: [
-      {
-        dates: "Agenda particular",
-        period: "A combinar",
-        hours: "12 horas",
-        seats: "Aula individual",
-        location: "Tatuapé — São Paulo/SP",
-        status: "aberta",
-      },
-    ],
+    availability: {
+      period: "Aula particular, com agenda combinada",
+      hours: "12 horas de treinamento prático",
+      seats: "Aula individual",
+      location: "Tatuapé — São Paulo/SP",
+    },
     price: priceCta,
     paymentOptions,
     faq: commonFaq,
@@ -698,16 +672,7 @@ export const courses: Course[] = [
       "Certificado de conclusão",
     ],
     certification: "Certificado de conclusão emitido pela LuxBar ao final do curso online.",
-    upcomingClasses: [
-      {
-        dates: "Inscrições abertas",
-        period: "Online",
-        hours: "No seu ritmo",
-        seats: "Sem limite de vagas",
-        location: "Online",
-        status: "aberta",
-      },
-    ],
+    availability: null,
     price: priceCta,
     paymentOptions: [
       "Compra e pagamento pela plataforma Hotmart",
@@ -732,7 +697,7 @@ export const courseSelectorOptions: { goal: string; slug: string; note: string }
   {
     goal: "Quero começar do zero",
     slug: "bartender-profissional-iniciante",
-    note: "Formação de entrada, presencial, 15 horas em 5 dias corridos.",
+    note: "Formação de entrada, presencial, 15 horas em 5 dias úteis.",
   },
   {
     goal: "Quero uma formação intensiva",
