@@ -4,8 +4,9 @@ export const site = {
   instagram: "@luxbaroficial",
   instagramUrl: "https://instagram.com/luxbaroficial",
   email: "contato@luxbar.com.br",
-  phoneDisplay: "(11) 96351-0952",
-  phoneE164: "5511963510952",
+  phoneDisplay: "(11) 91360-3811",
+  phoneE164: "5511913603811",
+  blogUrl: "https://blog.luxbar.com.br/",
   address: {
     street: "Rua Martim Soares, 135",
     district: "Tatuapé",
@@ -24,17 +25,30 @@ export const whatsappMessages = {
   events: "Olá! Gostaria de solicitar um orçamento de bar/bartenders para meu evento.",
   consulting:
     "Olá! Gostaria de saber mais sobre a consultoria da LuxBar para o meu negócio (carta de drinks, equipe e operação).",
-  testimonials:
-    "Olá! Vi os depoimentos dos alunos no site da LuxBar e gostaria de saber como começar.",
   contact: "Olá! Gostaria de falar com o atendimento da LuxBar.",
-  blog: "Olá! Estava lendo o blog da LuxBar e gostaria de saber mais sobre os cursos.",
-  blogPost: (title: string) =>
-    `Olá! Li o artigo "${title}" no blog da LuxBar e gostaria de saber mais sobre os cursos.`,
   course: (courseName: string) =>
     `Olá! Gostaria de saber mais sobre o curso ${courseName} da LuxBar (valores, datas e forma de pagamento).`,
-  courseClass: (courseName: string, date: string) =>
-    `Olá! Quero garantir minha vaga no curso ${courseName} — turma de ${date}. Pode me passar os detalhes?`,
+  courseAvailability: (courseName: string) =>
+    `Olá! Quero consultar a disponibilidade das próximas turmas do curso ${courseName} da LuxBar.`,
 };
+
+/** Mensagem inicial exclusiva de cada curso, para identificar a origem do contato. */
+export const courseWhatsappMessages: Record<string, string> = {
+  "bartender-intensivo":
+    "Olá! Vim pela página do curso Bartender Intensivo (8 horas, sábado) e quero saber valores e próximas datas.",
+  "bartender-profissional-iniciante":
+    "Olá! Vim pela página do curso Bartender Profissional Iniciante (15 horas, 5 dias úteis) e quero saber valores e próximas turmas.",
+  "coquetelaria-e-mixologia":
+    "Olá! Vim pela página do curso de Coquetelaria e Mixologia (40 horas) e quero saber valores e próximas turmas.",
+  "bartender-profissional-online":
+    "Olá! Vim pela página do Curso Bartender Profissional Online e tenho dúvidas antes de comprar.",
+  "working-flair":
+    "Olá! Vim pela página do curso Working Flair e quero saber valores e disponibilidade de agenda.",
+};
+
+export function courseWhatsappMessage(slug: string, courseName: string) {
+  return courseWhatsappMessages[slug] ?? whatsappMessages.course(courseName);
+}
 
 /** Mensagem contextual do WhatsApp a partir da rota atual. */
 export function whatsappMessageForPath(pathname: string) {
