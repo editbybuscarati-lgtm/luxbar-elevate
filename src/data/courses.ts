@@ -1,4 +1,4 @@
-import { stockPhotos, type LuxPhoto } from "./photos";
+import { photos, stockPhotos, type LuxPhoto } from "./photos";
 
 export type Availability = {
   period: string;
@@ -55,7 +55,7 @@ const commonFaq = [
   },
   {
     q: "Preciso ter experiência anterior?",
-    a: "Não. Os cursos de entrada da LuxBar são estruturados para quem está começando do zero, com fundamentos teóricos e prática desde a primeira aula.",
+    a: "Não. Os cursos de entrada da LuxBar são estruturados para quem está começando do zero, unindo conhecimento técnico e prática em bancada.",
   },
   {
     q: "O que vou aprender?",
@@ -82,6 +82,95 @@ const paymentOptions = [
 ];
 
 export const courses: Course[] = [
+  {
+    slug: "bartender-intensivo",
+    title: "Bartender Intensivo",
+    subtitle: "Formação concentrada em um único sábado",
+    modality: "Presencial",
+    duration: "8 horas — 1 sábado",
+    location: "Tatuapé — São Paulo/SP",
+    shortDescription:
+      "Curso intensivo aos sábados, das 09h às 18h, para quem quer iniciar rápido na área de eventos, bares, hotéis e cruzeiros.",
+    mainBenefit: "O essencial da profissão em um único dia de imersão",
+    description: [
+      "O curso Intensivo de Bartender Profissional é ideal para quem deseja iniciar uma carreira rápida na área de eventos, bares, hotéis e cruzeiros, e também para entusiastas da coquetelaria.",
+      "Também é uma ótima opção para grupos de amigos que querem uma experiência exclusiva, com data e hora pré-agendadas, unindo lazer, descontração e conhecimento regado a bons drinks.",
+      "São 8 horas de curso, ministradas intensivamente aos sábados, das 09h às 18h, com 1 hora de intervalo. A programação inclui teoria — da história da coquetelaria à abertura e fechamento do bar — e prática, com degustação de bebidas puras e preparo de coquetéis com técnicas clássicas e modernas.",
+    ],
+    targetAudience: [
+      {
+        title: "Iniciantes com pouco tempo",
+        text: "Para quem quer entrar no mercado com uma formação rápida, prática e em um único dia.",
+      },
+      {
+        title: "Entusiastas da coquetelaria",
+        text: "Para quem quer uma imersão consistente em drinks sem cursar uma formação longa.",
+      },
+      {
+        title: "Grupos de amigos",
+        text: "Experiência exclusiva, com data e horário pré-agendados, para grupos fechados.",
+      },
+    ],
+    learningOutcomes: [
+      "As atribuições do bartender e a hierarquia da brigada de bar",
+      "Coquetéis clássicos e modernos mais preparados da atualidade",
+      "Equipamentos de bar, copos e taças",
+      "Técnicas de preparo, dosagem e mise en place",
+      "Abertura e fechamento do bar",
+      "Degustação de bebidas puras e análise sensorial",
+    ],
+    contentModules: [
+      {
+        label: "Manhã",
+        title: "Teoria aplicada",
+        topics: [
+          "Apresentação da turma e início do curso",
+          "O bartender: principais atribuições e áreas de atuação",
+          "Hierarquia da brigada de bar: chefe de bar, bartender e barback",
+          "Coquetéis clássicos e modernos mais preparados da atualidade",
+          "Equipamentos de bar, copos e taças",
+        ],
+      },
+      {
+        label: "Tarde",
+        title: "Prática em bancada",
+        topics: [
+          "Mise en place e dosagem",
+          "Técnicas de preparo: batidos, mexidos e montados",
+          "Preparo de coquetéis clássicos e contemporâneos",
+          "Abertura e fechamento do bar",
+        ],
+      },
+      {
+        label: "Encerramento",
+        title: "Degustação e certificado",
+        topics: [
+          "Degustação de bebidas puras",
+          "Degustação dos coquetéis preparados e análise sensorial",
+          "Entrega dos certificados",
+        ],
+      },
+    ],
+    howItWorks: [
+      "Sábado, das 09h às 18h, com 1 hora de intervalo",
+      "Turma exclusiva com até 10 alunos",
+      `Aulas presenciais na ${ADDRESS}`,
+      "Formato também disponível para grupos fechados, com data pré-agendada",
+    ],
+    includedItems: commonIncluded,
+    certification: "Certificado de conclusão emitido pela LuxBar em português/inglês.",
+    availability: {
+      period: "Sábado",
+      hours: "09h às 18h (1 hora de intervalo)",
+      seats: "Turma de até 10 alunos",
+      location: "Tatuapé — São Paulo/SP",
+    },
+    price: priceCta,
+    paymentOptions,
+    faq: commonFaq,
+    image: stockPhotos.cursoIntensivo,
+    imageRatio: "16 / 9",
+  },
   {
     slug: "bartender-profissional-iniciante",
     title: "Bartender Profissional Iniciante",
@@ -185,7 +274,7 @@ export const courses: Course[] = [
       "Turma exclusiva com até 10 alunos e acompanhamento próximo do professor",
       "Cinco dias úteis, de 2ª a 6ª feira, no período da manhã ou da noite",
       `Aulas presenciais na ${ADDRESS}`,
-      "Teoria aplicada seguida de prática em bancada em todos os encontros",
+      "Conhecimento técnico e prática em bancada ao longo da formação",
     ],
     includedItems: commonIncluded,
     certification:
@@ -203,98 +292,9 @@ export const courses: Course[] = [
     imageRatio: "16 / 9",
   },
   {
-    slug: "bartender-intensivo",
-    title: "Bartender Intensivo",
-    subtitle: "Formação concentrada em um único sábado",
-    modality: "Presencial",
-    duration: "8 horas — 1 sábado",
-    location: "Tatuapé — São Paulo/SP",
-    shortDescription:
-      "Curso intensivo aos sábados, das 09h às 18h, para quem quer iniciar rápido na área de eventos, bares, hotéis e cruzeiros.",
-    mainBenefit: "O essencial da profissão em um único dia de imersão",
-    description: [
-      "O curso Intensivo de Bartender Profissional é ideal para quem deseja iniciar uma carreira rápida na área de eventos, bares, hotéis e cruzeiros, e também para entusiastas da coquetelaria.",
-      "Também é uma ótima opção para grupos de amigos que querem uma experiência exclusiva, com data e hora pré-agendadas, unindo lazer, descontração e conhecimento regado a bons drinks.",
-      "São 8 horas de curso, ministradas intensivamente aos sábados, das 09h às 18h, com 1 hora de intervalo. A programação inclui teoria — da história da coquetelaria à abertura e fechamento do bar — e prática, com degustação de bebidas puras e preparo de coquetéis com técnicas clássicas e modernas.",
-    ],
-    targetAudience: [
-      {
-        title: "Iniciantes com pouco tempo",
-        text: "Para quem quer entrar no mercado com uma formação rápida, prática e em um único dia.",
-      },
-      {
-        title: "Entusiastas da coquetelaria",
-        text: "Para quem quer uma imersão consistente em drinks sem cursar uma formação longa.",
-      },
-      {
-        title: "Grupos de amigos",
-        text: "Experiência exclusiva, com data e horário pré-agendados, para grupos fechados.",
-      },
-    ],
-    learningOutcomes: [
-      "As atribuições do bartender e a hierarquia da brigada de bar",
-      "Coquetéis clássicos e modernos mais preparados da atualidade",
-      "Equipamentos de bar, copos e taças",
-      "Técnicas de preparo, dosagem e mise en place",
-      "Abertura e fechamento do bar",
-      "Degustação de bebidas puras e análise sensorial",
-    ],
-    contentModules: [
-      {
-        label: "Manhã",
-        title: "Teoria aplicada",
-        topics: [
-          "Apresentação da turma e início do curso",
-          "O bartender: principais atribuições e áreas de atuação",
-          "Hierarquia da brigada de bar: chefe de bar, bartender e barback",
-          "Coquetéis clássicos e modernos mais preparados da atualidade",
-          "Equipamentos de bar, copos e taças",
-        ],
-      },
-      {
-        label: "Tarde",
-        title: "Prática em bancada",
-        topics: [
-          "Mise en place e dosagem",
-          "Técnicas de preparo: batidos, mexidos e montados",
-          "Preparo de coquetéis clássicos e contemporâneos",
-          "Abertura e fechamento do bar",
-        ],
-      },
-      {
-        label: "Encerramento",
-        title: "Degustação e certificado",
-        topics: [
-          "Degustação de bebidas puras",
-          "Degustação dos coquetéis preparados e análise sensorial",
-          "Entrega dos certificados",
-        ],
-      },
-    ],
-    howItWorks: [
-      "Sábado, das 09h às 18h, com 1 hora de intervalo",
-      "Turma exclusiva com até 10 alunos",
-      `Aulas presenciais na ${ADDRESS}`,
-      "Formato também disponível para grupos fechados, com data pré-agendada",
-    ],
-    includedItems: commonIncluded,
-    certification: "Certificado de conclusão emitido pela LuxBar em português/inglês.",
-    availability: {
-      period: "Sábado",
-      hours: "09h às 18h (1 hora de intervalo)",
-      seats: "Turma de até 10 alunos",
-      location: "Tatuapé — São Paulo/SP",
-    },
-    price: priceCta,
-    paymentOptions,
-    faq: commonFaq,
-    image: stockPhotos.cursoIntensivo,
-    imageRatio: "16 / 9",
-  },
-  {
     slug: "coquetelaria-e-mixologia",
     title: "Coquetelaria e Mixologia",
-    subtitle: "Formação de Bartender — a mais completa do mercado",
+    subtitle: "Formação de Bartender — a mais completa da LuxBar",
     modality: "Presencial",
     duration: "40 horas — 10 dias úteis",
     location: "Tatuapé — São Paulo/SP",
@@ -302,7 +302,7 @@ export const courses: Course[] = [
       "40 horas em 10 dias úteis: operação de bar, licores e bitters artesanais, mixologia molecular, criação de carta e precificação.",
     mainBenefit: "Da operação de bar à criação autoral e ao empreendimento",
     description: [
-      "O curso de Coquetelaria e Mixologia — Formação de Bartender é o mais completo do mercado. É direcionado tanto para quem deseja iniciar uma carreira como bartender quanto para quem quer se aperfeiçoar ou empreender nesse segmento.",
+      "O curso de Coquetelaria e Mixologia — Formação de Bartender é a formação mais completa da LuxBar. É direcionado tanto para quem deseja iniciar uma carreira como bartender quanto para quem quer se aperfeiçoar ou empreender nesse segmento.",
       "Com carga horária de 40 horas, é ministrado ao longo de dez dias úteis, no período da manhã ou da noite. A programação inclui a parte teórica, com tudo relacionado à profissão, e a prática de como aplicar a mixologia no dia a dia do bar.",
       "O curso ensina ainda a criar suas próprias bebidas — licores, xaropes e bitters —, a desenvolver a própria carta de drinks com precificação, e a dominar as principais técnicas de mixologia molecular.",
     ],
@@ -448,7 +448,7 @@ export const courses: Course[] = [
     howItWorks: [
       "10 dias úteis, de 2ª a 6ª feira, ao longo de duas semanas",
       "40 horas no total, no período da manhã ou da noite",
-      "Turmas exclusivas com até 10 alunos e prática em todas as aulas",
+      "Turmas exclusivas com até 10 alunos, unindo teoria e prática em bancada",
       "Projeto final com criação de coquetéis autorais",
     ],
     includedItems: commonIncluded,
@@ -464,102 +464,6 @@ export const courses: Course[] = [
     paymentOptions,
     faq: commonFaq,
     image: stockPhotos.cursoMixologia,
-    imageRatio: "16 / 9",
-  },
-  {
-    slug: "working-flair",
-    title: "Working Flair",
-    subtitle: "Curso prático de floreio, arremesso e equilíbrio",
-    modality: "Presencial / Particular",
-    duration: "12 horas",
-    location: "Tatuapé — São Paulo/SP",
-    shortDescription:
-      "Curso prático e particular de 12 horas: floreio, arremesso, equilíbrio, free pour e formas elegantes de servir.",
-    mainBenefit: "Flair funcional aplicado ao serviço real de bar",
-    description: [
-      "O curso prático de Working Flair tem como objetivo capacitar tecnicamente o aluno para atuar como bartender free style em eventos ou restaurantes e empregar todos os movimentos de working flair durante o preparo dos coquetéis.",
-      "O aluno aprende as principais técnicas de floreio, arremesso e equilíbrio utilizando garrafas cheias, coqueteleiras e todos os demais utensílios do bar. São 12 horas ministradas no formato particular, sob disponibilidade de agenda.",
-      "Todos os movimentos do aluno podem ser gravados com o próprio celular para que ele continue treinando em casa após a conclusão do curso.",
-    ],
-    targetAudience: [
-      {
-        title: "Bartenders em atuação",
-        text: "Para quem quer agregar performance, aumentar as vendas e se diferenciar no serviço.",
-      },
-      {
-        title: "Alunos formados",
-        text: "Para quem concluiu uma formação e quer especialização prática em flair.",
-      },
-      {
-        title: "Bartenders free style",
-        text: "Para quem quer atuar em eventos e restaurantes com performance atrás do balcão.",
-      },
-    ],
-    learningOutcomes: [
-      "Dosagem, contagem com o dosador e free pour",
-      "Manuseio dos dosadores e bicos dosadores",
-      "Cortes e formas elegantes e simples de servir",
-      "Flair funcional para destacar-se e aumentar as vendas",
-      "Postura, condução, floreio, contato, arremessos e equilíbrio",
-      "Como encaixar os movimentos de flair na produção dos coquetéis",
-    ],
-    contentModules: [
-      {
-        label: "Módulo 01",
-        title: "Dosagem e serviço",
-        topics: [
-          "Dosagem e contagem com o dosador",
-          "Free pour: dosagem livre",
-          "Manuseio dos dosadores e bicos dosadores",
-          "Cortes e servidas",
-          "Formas elegantes e simples de servir em qualquer lugar",
-        ],
-      },
-      {
-        label: "Módulo 02",
-        title: "Técnicas de working flair",
-        topics: [
-          "Flair funcional: destaque-se e aumente as vendas",
-          "Postura",
-          "Condução e floreio",
-          "Contato",
-          "Arremessos e equilíbrio",
-        ],
-      },
-      {
-        label: "Módulo 03",
-        title: "Flair aplicado ao coquetel",
-        topics: [
-          "Processo de produção de coquetéis: batidos, mexidos e montados",
-          "Como encaixar os movimentos de flair na produção dos coquetéis",
-          "Gravação dos movimentos para treino em casa",
-        ],
-      },
-    ],
-    howItWorks: [
-      "Formato particular, com agenda combinada diretamente com a escola",
-      "12 horas de treinamento prático",
-      `Aulas presenciais na ${ADDRESS}`,
-      "Foco em execução segura e aplicável ao dia a dia do bar",
-    ],
-    includedItems: [
-      "Garrafas, coqueteleiras e utensílios utilizados no treinamento",
-      "Acompanhamento individual do professor",
-      "Gravação dos movimentos para treino posterior",
-      "Certificado de conclusão",
-      "Participação no grupo de WhatsApp de alunos",
-    ],
-    certification: "Certificado de conclusão emitido pela LuxBar.",
-    availability: {
-      period: "Aula particular, com agenda combinada",
-      hours: "12 horas de treinamento prático",
-      seats: "Aula individual",
-      location: "Tatuapé — São Paulo/SP",
-    },
-    price: priceCta,
-    paymentOptions,
-    faq: commonFaq,
-    image: stockPhotos.cursoFlair,
     imageRatio: "16 / 9",
   },
   {
@@ -684,7 +588,103 @@ export const courses: Course[] = [
       note: "A compra do curso online é concluída na plataforma Hotmart, com acesso imediato às aulas.",
       url: "https://hotmart.com/pt-br/marketplace/produtos/cursoonlinedebartenderprofissional/M28226768C",
     },
-    image: stockPhotos.cursoOnline,
+    image: photos.instructor,
+    imageRatio: "16 / 9",
+  },
+  {
+    slug: "working-flair",
+    title: "Working Flair",
+    subtitle: "Curso prático de floreio, arremesso e equilíbrio",
+    modality: "Presencial / Particular",
+    duration: "12 horas",
+    location: "Tatuapé — São Paulo/SP",
+    shortDescription:
+      "Curso prático e particular de 12 horas: floreio, arremesso, equilíbrio, free pour e formas elegantes de servir.",
+    mainBenefit: "Flair funcional aplicado ao serviço real de bar",
+    description: [
+      "O curso prático de Working Flair tem como objetivo capacitar tecnicamente o aluno para atuar como bartender free style em eventos ou restaurantes e empregar todos os movimentos de working flair durante o preparo dos coquetéis.",
+      "O aluno aprende as principais técnicas de floreio, arremesso e equilíbrio utilizando garrafas cheias, coqueteleiras e todos os demais utensílios do bar. São 12 horas ministradas no formato particular, sob disponibilidade de agenda.",
+      "Todos os movimentos do aluno podem ser gravados com o próprio celular para que ele continue treinando em casa após a conclusão do curso.",
+    ],
+    targetAudience: [
+      {
+        title: "Bartenders em atuação",
+        text: "Para quem quer agregar performance, aumentar as vendas e se diferenciar no serviço.",
+      },
+      {
+        title: "Alunos formados",
+        text: "Para quem concluiu uma formação e quer especialização prática em flair.",
+      },
+      {
+        title: "Bartenders free style",
+        text: "Para quem quer atuar em eventos e restaurantes com performance atrás do balcão.",
+      },
+    ],
+    learningOutcomes: [
+      "Dosagem, contagem com o dosador e free pour",
+      "Manuseio dos dosadores e bicos dosadores",
+      "Cortes e formas elegantes e simples de servir",
+      "Flair funcional para destacar-se e aumentar as vendas",
+      "Postura, condução, floreio, contato, arremessos e equilíbrio",
+      "Como encaixar os movimentos de flair na produção dos coquetéis",
+    ],
+    contentModules: [
+      {
+        label: "Módulo 01",
+        title: "Dosagem e serviço",
+        topics: [
+          "Dosagem e contagem com o dosador",
+          "Free pour: dosagem livre",
+          "Manuseio dos dosadores e bicos dosadores",
+          "Cortes e servidas",
+          "Formas elegantes e simples de servir em qualquer lugar",
+        ],
+      },
+      {
+        label: "Módulo 02",
+        title: "Técnicas de working flair",
+        topics: [
+          "Flair funcional: destaque-se e aumente as vendas",
+          "Postura",
+          "Condução e floreio",
+          "Contato",
+          "Arremessos e equilíbrio",
+        ],
+      },
+      {
+        label: "Módulo 03",
+        title: "Flair aplicado ao coquetel",
+        topics: [
+          "Processo de produção de coquetéis: batidos, mexidos e montados",
+          "Como encaixar os movimentos de flair na produção dos coquetéis",
+          "Gravação dos movimentos para treino em casa",
+        ],
+      },
+    ],
+    howItWorks: [
+      "Formato particular, com agenda combinada diretamente com a escola",
+      "12 horas de treinamento prático",
+      `Aulas presenciais na ${ADDRESS}`,
+      "Foco em execução segura e aplicável ao dia a dia do bar",
+    ],
+    includedItems: [
+      "Garrafas, coqueteleiras e utensílios utilizados no treinamento",
+      "Acompanhamento individual do professor",
+      "Gravação dos movimentos para treino posterior",
+      "Certificado de conclusão",
+      "Participação no grupo de WhatsApp de alunos",
+    ],
+    certification: "Certificado de conclusão emitido pela LuxBar.",
+    availability: {
+      period: "Aula particular, com agenda combinada",
+      hours: "12 horas de treinamento prático",
+      seats: "Aula individual",
+      location: "Tatuapé — São Paulo/SP",
+    },
+    price: priceCta,
+    paymentOptions,
+    faq: commonFaq,
+    image: stockPhotos.cursoFlair,
     imageRatio: "16 / 9",
   },
 ];
