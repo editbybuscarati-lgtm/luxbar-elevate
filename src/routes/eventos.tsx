@@ -102,7 +102,7 @@ function Page() {
         <SectionHeader
           eyebrow="Galeria"
           title="Eventos atendidos"
-          text="Imagens ilustrativas dos formatos de bar e serviço que a LuxBar monta em cada evento."
+          text="Registros reais da equipe da LuxBar em serviço e dos formatos de bar montados em cada evento."
         />
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {eventGalleryPhotos.map((p) => (

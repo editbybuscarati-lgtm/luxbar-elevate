@@ -112,11 +112,12 @@ export const stockPhotos = {
   },
 } satisfies Record<string, LuxPhoto>;
 
+/** Fotos reais da LuxBar primeiro; as ilustrativas completam a galeria. */
 export const eventGalleryPhotos: LuxPhoto[] = [
-  stockPhotos.eventoCasamento,
-  stockPhotos.eventoCorporativo,
+  photos.balcao2,
+  photos.instructor,
+  photos.balcao1,
   stockPhotos.eventoBarMontado,
-  stockPhotos.eventoDrinks,
 ];
 
 export const galleryPhotos: LuxPhoto[] = [
