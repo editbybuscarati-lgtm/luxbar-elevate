@@ -6,12 +6,12 @@ import { GoogleMap } from "@/components/lux/GoogleMap";
 import { photos, structurePhotos } from "@/data/photos";
 import { practiceVideos } from "@/data/videos";
 import { Section, SectionHeader } from "@/components/lux/Section";
-import { differentials, methodology } from "@/data/content";
+import { aboutStory, differentials, methodology } from "@/data/content";
 import { site } from "@/data/site";
 
 const title = "A LuxBar — Escola de Bartender no Tatuapé, São Paulo";
 const description =
-  "Conheça a LuxBar — O Espaço do Bartender: metodologia prática, estrutura completa e mais de 15 anos de experiência na formação de profissionais de bar.";
+  "Conheça a LuxBar — O Espaço do Bartender: teoria e prática, estrutura completa e mais de 20 anos de experiência profissional na formação de bartenders.";
 
 export const Route = createFileRoute("/a-luxbar")({
   head: () => ({
@@ -50,25 +50,16 @@ function Page() {
       </section>
 
       <Section>
-        <div className="grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-16">
-          <LuxImage src={photos.instructor.src} alt={photos.instructor.alt} ratio="4 / 3" />
+        <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+          <div className="lg:sticky lg:top-28 lg:self-start">
+            <LuxImage src={photos.instructor.src} alt={photos.instructor.alt} ratio="4 / 3" />
+          </div>
           <div>
-            <SectionHeader eyebrow="História" title="Uma escola nascida da operação" />
+            <SectionHeader eyebrow="História" title={aboutStory.title} />
             <div className="mt-6 space-y-4 leading-relaxed text-muted-foreground">
-              <p>
-                A LuxBar surgiu da vivência diária em bares, restaurantes e eventos. Mais de 15 anos
-                de estrada mostraram uma lacuna clara: muita gente aprendia receitas, mas poucas
-                pessoas aprendiam a profissão.
-              </p>
-              <p>
-                A escola foi estruturada para preencher essa lacuna, unindo fundamento técnico,
-                prática constante em bancada e leitura de mercado — do primeiro drink à
-                organização de uma estação de trabalho em serviço real.
-              </p>
-              <p>
-                [HISTÓRIA OFICIAL A COMPLETAR — texto institucional definitivo será fornecido pela
-                LuxBar.]
-              </p>
+              {aboutStory.paragraphs.map((p) => (
+                <p key={p.slice(0, 32)}>{p}</p>
+              ))}
             </div>
           </div>
         </div>
@@ -91,7 +82,7 @@ function Page() {
             },
             {
               t: "Valores",
-              d: "Prática acima da teoria decorada, respeito ao ofício, honestidade sobre o mercado e evolução contínua.",
+              d: "Teoria e prática aplicadas à realidade do bar, respeito ao ofício, honestidade sobre o mercado e evolução contínua.",
             },
           ].map((v) => (
             <div key={v.t} className="bg-secondary p-8">
