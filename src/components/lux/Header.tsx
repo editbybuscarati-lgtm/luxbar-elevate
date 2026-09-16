@@ -13,8 +13,6 @@ const nav = [
   { label: "Cursos", to: "/cursos", children: true },
   { label: "Consultoria", to: "/consultoria" },
   { label: "Eventos", to: "/eventos" },
-  { label: "Depoimentos", to: "/depoimentos" },
-  { label: "Blog", to: "/blog" },
   { label: "Contato", to: "/contato" },
 ] as const;
 
@@ -87,6 +85,14 @@ export function Header() {
               ) : null}
             </div>
           ))}
+          <a
+            href={site.blogUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="py-2 text-sm font-medium text-ink-soft transition-colors hover:text-accent"
+          >
+            Blog
+          </a>
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
@@ -135,6 +141,15 @@ export function Header() {
                 ) : null}
               </div>
             ))}
+            <a
+              href={site.blogUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setOpen(false)}
+              className="block border-b border-border py-4 font-display text-lg"
+            >
+              Blog
+            </a>
             <div className="mt-6 flex flex-col gap-3 pb-10">
               <LuxButton asChild size="lg">
                 <Link to="/cursos" onClick={() => setOpen(false)}>

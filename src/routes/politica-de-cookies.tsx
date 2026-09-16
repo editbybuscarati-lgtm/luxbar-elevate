@@ -24,7 +24,8 @@ const sections = [
   { t: 'Cookies utilizados', d: 'Utilizamos cookies necessários ao funcionamento do site e cookies de análise e publicidade (Google Analytics, Google Ads e Meta Pixel), quando ativos.' },
   { t: 'Finalidades', d: 'Medir audiência, entender a origem das visitas e mensurar campanhas de divulgação dos cursos e serviços.' },
   { t: 'Gerenciamento', d: 'O usuário pode bloquear ou excluir cookies nas configurações do navegador. O bloqueio de alguns cookies pode afetar funcionalidades do site.' },
-  { t: 'Atualizações', d: '[TEXTO JURÍDICO DEFINITIVO A VALIDAR] — esta política poderá ser revisada periodicamente.' },
+  { t: 'Consentimento', d: 'Ao continuar navegando no site, o usuário concorda com o uso de cookies conforme descrito nesta política. É possível revogar essa escolha a qualquer momento apagando os cookies no navegador.' },
+  { t: 'Atualizações', d: 'Esta política poderá ser revisada periodicamente. A versão vigente é sempre a publicada nesta página. Última atualização: setembro de 2026.' },
 ];
 
 function Page() {

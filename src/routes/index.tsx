@@ -106,7 +106,7 @@ function Index() {
               text="A LuxBar nasceu com o propósito de formar profissionais preparados para a realidade do mercado de bartender, unindo conhecimento, prática e experiência."
             />
             <p className="mt-5 max-w-3xl leading-relaxed text-muted-foreground">
-              Com mais de 15 anos de experiência, a escola desenvolveu uma metodologia voltada para
+              Com mais de 20 anos de experiência profissional, a escola desenvolveu uma metodologia voltada para
               quem deseja entrar no mercado, aperfeiçoar suas técnicas ou aprofundar seus
               conhecimentos em coquetelaria e mixologia.
             </p>
@@ -164,8 +164,8 @@ function Index() {
       {/* 07 — EXPERIÊNCIA PRÁTICA */}
       <Section>
         <SectionHeader
-          eyebrow="Experiência prática"
-          title="Aula prática em todos os encontros"
+          eyebrow="Teoria e prática"
+          title="Conhecimento técnico e prática em bancada"
           text="Registros reais das turmas, aulas e drinks da LuxBar."
         />
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -207,14 +207,11 @@ function Index() {
         <SectionHeader
           eyebrow="Prova social"
           title="Quem aprende com a LuxBar, recomenda."
-          text="Avaliações do Google e depoimentos de alunos. Os textos oficiais serão inseridos a partir dos materiais da escola."
+          text="Avaliações reais publicadas por alunos no perfil do Google da LuxBar."
         />
         <div className="mt-12">
           <TestimonialGrid limit={3} />
         </div>
-        <LuxButton asChild variant="outline" className="mt-10">
-          <Link to="/depoimentos">Ver todos os depoimentos</Link>
-        </LuxButton>
       </Section>
 
       {/* 10 — INSTAGRAM */}

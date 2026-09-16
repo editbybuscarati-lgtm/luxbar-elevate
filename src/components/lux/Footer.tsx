@@ -14,8 +14,8 @@ export function Footer() {
             Lux<span className="text-copper-soft">Bar</span>
           </span>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-bone/60">
-            Escola de bartender, coquetelaria e mixologia. Formação prática com mais de 15 anos de
-            experiência, no Tatuapé, em São Paulo.
+            Escola de bartender, coquetelaria e mixologia. Formação com teoria e prática e mais de
+            20 anos de experiência profissional, no Tatuapé, em São Paulo.
           </p>
           <a
             href={site.instagramUrl}
@@ -56,8 +56,6 @@ export function Footer() {
               { to: "/a-luxbar", label: "A LuxBar" },
               { to: "/consultoria", label: "Consultoria" },
               { to: "/eventos", label: "Eventos" },
-              { to: "/depoimentos", label: "Depoimentos" },
-              { to: "/blog", label: "Blog" },
               { to: "/contato", label: "Contato" },
             ].map((l) => (
               <li key={l.to}>
@@ -66,6 +64,16 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <a
+                href={site.blogUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-bone/75 transition-colors hover:text-copper-soft"
+              >
+                Blog
+              </a>
+            </li>
           </ul>
         </nav>
 

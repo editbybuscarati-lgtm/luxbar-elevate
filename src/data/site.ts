@@ -58,14 +58,11 @@ export function whatsappMessageForPath(pathname: string) {
   if (p === "/cursos") return whatsappMessages.courses;
   if (p.startsWith("/cursos/")) {
     const slug = p.split("/")[2] ?? "";
-    const name = slug.replace(/-/g, " ");
-    return whatsappMessages.course(name);
+    return courseWhatsappMessage(slug, slug.replace(/-/g, " "));
   }
   if (p.startsWith("/consultoria")) return whatsappMessages.consulting;
   if (p.startsWith("/eventos")) return whatsappMessages.events;
-  if (p.startsWith("/depoimentos")) return whatsappMessages.testimonials;
   if (p.startsWith("/contato")) return whatsappMessages.contact;
-  if (p.startsWith("/blog")) return whatsappMessages.blog;
   return whatsappMessages.general;
 }
 

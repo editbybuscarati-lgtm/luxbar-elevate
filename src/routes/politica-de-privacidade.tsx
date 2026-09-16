@@ -25,7 +25,9 @@ const sections = [
   { t: 'Compartilhamento', d: 'Não vendemos dados pessoais. O compartilhamento ocorre apenas com prestadores necessários à operação do site e do atendimento.' },
   { t: 'Direitos do titular (LGPD)', d: 'O titular pode solicitar confirmação, acesso, correção, portabilidade ou exclusão dos seus dados a qualquer momento pelos canais de contato.' },
   { t: 'Contato', d: 'Solicitações relacionadas a dados pessoais podem ser enviadas para os canais informados na página de contato.' },
-  { t: 'Atualizações', d: '[TEXTO JURÍDICO DEFINITIVO A VALIDAR] — esta política poderá ser revisada e a data da última atualização será indicada nesta página.' },
+  { t: 'Cookies e ferramentas de análise', d: 'O site utiliza cookies e ferramentas de análise de audiência para entender a origem das visitas e melhorar a navegação. O uso de cookies está detalhado na Política de Cookies.' },
+  { t: 'Segurança e retenção', d: 'Adotamos medidas técnicas e organizacionais para proteger os dados coletados, que são mantidos apenas pelo tempo necessário ao atendimento da solicitação ou ao cumprimento de obrigações legais.' },
+  { t: 'Atualizações', d: 'Esta política poderá ser revisada a qualquer momento. A versão vigente é sempre a publicada nesta página. Última atualização: setembro de 2026.' },
 ];
 
 function Page() {
