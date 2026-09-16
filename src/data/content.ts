@@ -1,7 +1,7 @@
 export const differentials = [
   {
-    title: "Experiência prática",
-    text: "Aulas com aplicação prática das técnicas em bancada, do primeiro ao último encontro.",
+    title: "Teoria e prática",
+    text: "Conhecimento técnico e prática em bancada aplicados à realidade do bar.",
   },
   {
     title: "Estrutura",
@@ -34,10 +34,10 @@ export const differentials = [
 ];
 
 export const authorityStats = [
-  { value: "+15", label: "anos de experiência" },
-  { value: "Prática", label: "em todas as aulas" },
+  { value: "+20", label: "anos de experiência profissional" },
+  { value: "Teoria + prática", label: "formação completa em bancada" },
   { value: "PT / EN", label: "certificação conforme o curso" },
-  { value: "Turmas", label: "reduzidas e exclusivas" },
+  { value: "Até 10", label: "alunos por turma" },
 ];
 
 export const methodology = [
@@ -152,34 +152,6 @@ export const testimonials = [
   },
 ];
 
-export const caseCategories = [
-  {
-    category: "Primeiro emprego",
-    title: "[HISTÓRIA A CONFIRMAR]",
-    text: "Espaço reservado para o caso de um aluno que conseguiu a primeira vaga após a formação. Conteúdo será fornecido pela LuxBar.",
-  },
-  {
-    category: "Evolução profissional",
-    title: "[HISTÓRIA A CONFIRMAR]",
-    text: "Espaço reservado para o caso de um profissional que se especializou e evoluiu na carreira.",
-  },
-  {
-    category: "Empreendedorismo",
-    title: "[HISTÓRIA A CONFIRMAR]",
-    text: "Espaço reservado para o caso de um aluno que abriu o próprio bar ou negócio de coquetelaria.",
-  },
-  {
-    category: "Formação",
-    title: "[HISTÓRIA A CONFIRMAR]",
-    text: "Espaço reservado para o caso de um aluno que concluiu a formação completa em coquetelaria e mixologia.",
-  },
-  {
-    category: "Experiência internacional",
-    title: "[HISTÓRIA A CONFIRMAR]",
-    text: "Espaço reservado para o caso de um aluno que buscou oportunidades fora do Brasil.",
-  },
-];
-
 export const homeFaq = [
   {
     q: "Preciso de experiência para fazer um curso na LuxBar?",
@@ -249,99 +221,6 @@ export const eventTypes = [
   { title: "Outros eventos", text: "Confraternizações, lançamentos e ativações de marca." },
 ];
 
-export const blogPosts = [
-  {
-    slug: "como-comecar-carreira-de-bartender",
-    title: "Como começar uma carreira de bartender em São Paulo",
-    category: "Carreira",
-    date: "[DATA A DEFINIR]",
-    author: "Equipe LuxBar",
-    excerpt:
-      "O que é preciso para dar os primeiros passos na profissão: formação, prática, portfólio e as portas de entrada do mercado.",
-    body: [
-      "Conteúdo editorial provisório. O texto final será desenvolvido em conjunto com a LuxBar.",
-      "A ideia deste artigo é apresentar, de forma objetiva, o caminho de quem quer entrar na profissão: formação técnica, prática constante, entendimento da operação de bar e as principais portas de entrada — bares, restaurantes, hotéis, eventos e trabalho freelancer.",
-    ],
-  },
-  {
-    slug: "coquetelaria-classica-e-contemporanea",
-    title: "Coquetelaria clássica e contemporânea: quais as diferenças",
-    category: "Coquetelaria",
-    date: "[DATA A DEFINIR]",
-    author: "Equipe LuxBar",
-    excerpt:
-      "Entenda como os clássicos formam a base técnica do bartender e de que maneira a coquetelaria contemporânea reinterpreta esses códigos.",
-    body: [
-      "Conteúdo editorial provisório. O texto final será desenvolvido em conjunto com a LuxBar.",
-      "O artigo apresenta a construção dos coquetéis clássicos, suas proporções e a lógica de equilíbrio, e mostra como a coquetelaria contemporânea trabalha novos insumos, técnicas e apresentações.",
-    ],
-  },
-  {
-    slug: "o-que-e-mixologia-molecular",
-    title: "O que é mixologia molecular e quando aplicá-la",
-    category: "Mixologia",
-    date: "[DATA A DEFINIR]",
-    author: "Equipe LuxBar",
-    excerpt:
-      "Clarificação, espumas, ares, gelificação e esferificação: o que cada técnica faz e em que contexto ela faz sentido em um bar.",
-    body: [
-      "Conteúdo editorial provisório. O texto final será desenvolvido em conjunto com a LuxBar.",
-      "Cada técnica é apresentada com sua função técnica e sensorial, evitando o uso decorativo e priorizando aplicação real em serviço.",
-    ],
-  },
-  {
-    slug: "como-montar-carta-de-drinks",
-    title: "Como montar uma carta de drinks lucrativa",
-    category: "Mercado",
-    date: "[DATA A DEFINIR]",
-    author: "Equipe LuxBar",
-    excerpt:
-      "Da escolha dos insumos ao custo por drink: os critérios que definem uma carta viável para a operação.",
-    body: [
-      "Conteúdo editorial provisório. O texto final será desenvolvido em conjunto com a LuxBar.",
-      "O artigo cobre curadoria de receitas, padronização por ficha técnica, controle de estoque, levantamento de custos e precificação.",
-    ],
-  },
-  {
-    slug: "equipamentos-essenciais-do-bartender",
-    title: "Equipamentos essenciais do bartender profissional",
-    category: "Técnicas",
-    date: "[DATA A DEFINIR]",
-    author: "Equipe LuxBar",
-    excerpt:
-      "Coqueteleiras, mixing glass, dosadores, strainers e a função real de cada item na bancada.",
-    body: [
-      "Conteúdo editorial provisório. O texto final será desenvolvido em conjunto com a LuxBar.",
-      "Uma leitura prática sobre o que realmente é necessário para montar uma estação eficiente.",
-    ],
-  },
-  {
-    slug: "trabalhar-como-bartender-fora-do-brasil",
-    title: "Trabalhar como bartender fora do Brasil: por onde começar",
-    category: "Carreira",
-    date: "[DATA A DEFINIR]",
-    author: "Equipe LuxBar",
-    excerpt:
-      "Certificação, vocabulário técnico e experiência prática: o que costuma ser exigido em oportunidades internacionais.",
-    body: [
-      "Conteúdo editorial provisório. O texto final será desenvolvido em conjunto com a LuxBar.",
-      "O texto trata de preparação profissional, documentação e diferenças de mercado, sem prometer colocação ou renda.",
-    ],
-  },
-];
-
-export const blogCategories = [
-  "Bartender",
-  "Coquetelaria",
-  "Mixologia",
-  "Drinks",
-  "Técnicas",
-  "Mercado",
-  "Carreira",
-  "Eventos",
-  "Cursos",
-];
-
 export const team = [
   {
     name: "Steeven Wells",
@@ -359,3 +238,19 @@ export const team = [
     bio: "[DESCRIÇÃO A DEFINIR COM O CLIENTE]",
   },
 ];
+/** Texto institucional definitivo da LuxBar (fornecido pela escola). */
+export const aboutStory = {
+  title: "Uma escola construída dentro do bar",
+  paragraphs: [
+    "A história da LuxBar começou muito antes de a escola abrir suas portas.",
+    "Seu fundador, Steeven Wells, construiu sua trajetória profissional trabalhando em diferentes áreas de bares, restaurantes e eventos. Ao longo de mais de 20 anos de experiência, passou pela operação, atendimento, gestão e coquetelaria, acumulando uma visão que vai além do preparo de drinks: entender o funcionamento de um bar e o que realmente é exigido de um bartender no mercado de trabalho.",
+    "Foi dessa experiência que nasceu a LuxBar, em 2017, em São Paulo.",
+    "A escola foi criada com um propósito claro: formar bartenders de verdade. Não apenas ensinar receitas, mas transmitir conhecimento técnico, desenvolver habilidades práticas e preparar o aluno para entender a profissão e atuar com segurança e autonomia.",
+    "Desde então, a LuxBar vem formando alunos que chegam com objetivos muito diferentes. Alguns nunca tiveram contato com uma coqueteleira e procuram a primeira oportunidade profissional. Outros já trabalham em bares e querem aperfeiçoar suas técnicas. Há também quem busque uma nova fonte de renda, queira trabalhar em eventos, se preparar para atuar fora do Brasil ou simplesmente aprender coquetelaria por paixão.",
+    "Por isso, a metodologia da escola une teoria e prática. O aluno aprende sobre bebidas, utensílios, técnicas, organização de bar, preparo e equilíbrio de coquetéis, além de colocar esse conhecimento em prática em uma estrutura preparada para simular a realidade da profissão.",
+    "Outro ponto importante da LuxBar são as turmas reduzidas, com no máximo 10 alunos. Isso permite acompanhar de perto a evolução de cada pessoa, corrigir técnicas e criar uma relação muito mais próxima entre professor e aluno.",
+    "Ao longo dessa trajetória, a LuxBar recebeu alunos de diferentes estados brasileiros e também de diversos países. Pessoas com histórias, idades e objetivos diferentes passaram pela mesma bancada com algo em comum: a vontade de aprender coquetelaria.",
+    "Mais do que ensinar a preparar bons drinks, a LuxBar acredita que formar um bartender significa ensinar uma profissão.",
+    "É essa experiência construída ao longo de mais de duas décadas atrás do balcão que hoje é compartilhada com cada nova turma.",
+  ],
+};
