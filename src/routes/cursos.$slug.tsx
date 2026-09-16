@@ -108,12 +108,12 @@ function Page() {
               <div className="mt-9 flex flex-col gap-3 sm:flex-row">
                 <LuxButton asChild size="lg">
                   <a
-                    href={waCourse}
+                    href={enrollUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => trackEvent("enroll_click", { course: course.title, origin: "hero_curso" })}
                   >
-                    Quero me inscrever
+                    {enrollLabel}
                   </a>
                 </LuxButton>
                 <LuxButton asChild variant="outline" size="lg">
@@ -234,14 +234,27 @@ function Page() {
       <Section>
         <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-16">
           <div>
-            <SectionHeader eyebrow="Agenda" title="Próximas turmas" />
-            <div className="mt-8">
-              <UpcomingClasses classes={course.upcomingClasses} courseName={course.title} />
-            </div>
-            <p className="mt-4 text-xs text-muted-foreground">
-              Datas e horários são atualizados a cada turma. Confirme a disponibilidade com a
-              equipe antes da matrícula.
-            </p>
+            {course.availability ? (
+              <>
+                <SectionHeader eyebrow="Agenda" title="Próximas turmas" />
+                <div className="mt-8">
+                  <AvailabilityCard availability={course.availability} courseName={course.title} />
+                </div>
+                <p className="mt-4 text-xs text-muted-foreground">
+                  As turmas são abertas periodicamente. Fale com a equipe para confirmar a
+                  disponibilidade da próxima turma antes da matrícula.
+                </p>
+              </>
+            ) : (
+              <>
+                <SectionHeader eyebrow="Agenda" title="Estude no seu ritmo" />
+                <p className="mt-8 max-w-xl leading-relaxed text-muted-foreground">
+                  O curso é 100% online, com acesso liberado imediatamente após a compra. Não há
+                  turmas nem datas: você assiste às aulas quando e onde quiser e recebe a mentoria
+                  ao concluir a formação.
+                </p>
+              </>
+            )}
           </div>
           <aside className="border border-border bg-card p-7 lg:sticky lg:top-28 lg:self-start">
             <span className="eyebrow">Investimento</span>
@@ -258,14 +271,25 @@ function Page() {
             ) : null}
             <LuxButton asChild size="lg" className="mt-7 w-full">
               <a
-                href={waCourse}
+                href={enrollUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => trackEvent("enroll_click", { course: course.title, origin: "investimento" })}
               >
-                Falar sobre matrícula
+                {course.external?.url ? "Comprar o curso online" : "Falar sobre matrícula"}
               </a>
             </LuxButton>
+            {course.external?.url ? (
+              <a
+                href={waCourse}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent("whatsapp_click", { course: course.title, origin: "investimento" })}
+                className="mt-4 block text-center text-xs text-muted-foreground underline hover:text-accent"
+              >
+                Tirar dúvidas pelo WhatsApp
+              </a>
+            ) : null}
           </aside>
         </div>
       </Section>
@@ -290,7 +314,7 @@ function Page() {
         title={`Pronto para começar o ${course.title}?`}
         text="Fale com a equipe para confirmar datas, vagas e formas de pagamento."
         primaryLabel="Ver outros cursos"
-        whatsappMessage={whatsappMessages.course(course.title)}
+        whatsappMessage={courseMessage}
         origin={`curso_${course.slug}`}
       />
     </>
