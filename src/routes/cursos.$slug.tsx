@@ -7,7 +7,7 @@ import { Faq } from "@/components/lux/Faq";
 import { LuxImage } from "@/components/lux/Media";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { TestimonialGrid } from "@/components/lux/Testimonials";
-import { UpcomingClasses } from "@/components/lux/UpcomingClasses";
+import { AvailabilityCard } from "@/components/lux/UpcomingClasses";
 import {
   Accordion,
   AccordionContent,
@@ -15,7 +15,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { getCourse } from "@/data/courses";
-import { whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
+import { whatsappLink, courseWhatsappMessage, trackEvent } from "@/data/site";
 
 export const Route = createFileRoute("/cursos/$slug")({
   loader: ({ params }) => {

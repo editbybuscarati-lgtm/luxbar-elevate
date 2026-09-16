@@ -13,13 +13,10 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as ALuxbarRouteImport } from './routes/a-luxbar'
 import { Route as ConsultoriaRouteImport } from './routes/consultoria'
 import { Route as ContatoRouteImport } from './routes/contato'
-import { Route as DepoimentosRouteImport } from './routes/depoimentos'
 import { Route as EventosRouteImport } from './routes/eventos'
 import { Route as PoliticaDeCookiesRouteImport } from './routes/politica-de-cookies'
 import { Route as PoliticaDePrivacidadeRouteImport } from './routes/politica-de-privacidade'
 import { Route as TermosDeUsoRouteImport } from './routes/termos-de-uso'
-import { Route as BlogIndexRouteImport } from './routes/blog.index'
-import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as CursosIndexRouteImport } from './routes/cursos.index'
 import { Route as CursosSlugRouteImport } from './routes/cursos.$slug'
 
@@ -43,11 +40,6 @@ const ContatoRoute = ContatoRouteImport.update({
   path: '/contato',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DepoimentosRoute = DepoimentosRouteImport.update({
-  id: '/depoimentos',
-  path: '/depoimentos',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const EventosRoute = EventosRouteImport.update({
   id: '/eventos',
   path: '/eventos',
@@ -68,16 +60,6 @@ const TermosDeUsoRoute = TermosDeUsoRouteImport.update({
   path: '/termos-de-uso',
   getParentRoute: () => rootRouteImport,
 } as any)
-const BlogIndexRoute = BlogIndexRouteImport.update({
-  id: '/blog/',
-  path: '/blog/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const BlogSlugRoute = BlogSlugRouteImport.update({
-  id: '/blog/$slug',
-  path: '/blog/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const CursosIndexRoute = CursosIndexRouteImport.update({
   id: '/cursos/',
   path: '/cursos/',
@@ -94,14 +76,11 @@ export interface FileRoutesByFullPath {
   '/a-luxbar': typeof ALuxbarRoute
   '/consultoria': typeof ConsultoriaRoute
   '/contato': typeof ContatoRoute
-  '/depoimentos': typeof DepoimentosRoute
   '/eventos': typeof EventosRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
-  '/blog/$slug': typeof BlogSlugRoute
   '/cursos/$slug': typeof CursosSlugRoute
-  '/blog/': typeof BlogIndexRoute
   '/cursos/': typeof CursosIndexRoute
 }
 export interface FileRoutesByTo {
@@ -109,14 +88,11 @@ export interface FileRoutesByTo {
   '/a-luxbar': typeof ALuxbarRoute
   '/consultoria': typeof ConsultoriaRoute
   '/contato': typeof ContatoRoute
-  '/depoimentos': typeof DepoimentosRoute
   '/eventos': typeof EventosRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
-  '/blog/$slug': typeof BlogSlugRoute
   '/cursos/$slug': typeof CursosSlugRoute
-  '/blog': typeof BlogIndexRoute
   '/cursos': typeof CursosIndexRoute
 }
 export interface FileRoutesById {
@@ -125,14 +101,11 @@ export interface FileRoutesById {
   '/a-luxbar': typeof ALuxbarRoute
   '/consultoria': typeof ConsultoriaRoute
   '/contato': typeof ContatoRoute
-  '/depoimentos': typeof DepoimentosRoute
   '/eventos': typeof EventosRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
-  '/blog/$slug': typeof BlogSlugRoute
   '/cursos/$slug': typeof CursosSlugRoute
-  '/blog/': typeof BlogIndexRoute
   '/cursos/': typeof CursosIndexRoute
 }
 export interface FileRouteTypes {
@@ -142,14 +115,11 @@ export interface FileRouteTypes {
     | '/a-luxbar'
     | '/consultoria'
     | '/contato'
-    | '/depoimentos'
     | '/eventos'
     | '/politica-de-cookies'
     | '/politica-de-privacidade'
     | '/termos-de-uso'
-    | '/blog/$slug'
     | '/cursos/$slug'
-    | '/blog/'
     | '/cursos/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -157,14 +127,11 @@ export interface FileRouteTypes {
     | '/a-luxbar'
     | '/consultoria'
     | '/contato'
-    | '/depoimentos'
     | '/eventos'
     | '/politica-de-cookies'
     | '/politica-de-privacidade'
     | '/termos-de-uso'
-    | '/blog/$slug'
     | '/cursos/$slug'
-    | '/blog'
     | '/cursos'
   id:
     | '__root__'
@@ -172,14 +139,11 @@ export interface FileRouteTypes {
     | '/a-luxbar'
     | '/consultoria'
     | '/contato'
-    | '/depoimentos'
     | '/eventos'
     | '/politica-de-cookies'
     | '/politica-de-privacidade'
     | '/termos-de-uso'
-    | '/blog/$slug'
     | '/cursos/$slug'
-    | '/blog/'
     | '/cursos/'
   fileRoutesById: FileRoutesById
 }
@@ -188,14 +152,11 @@ export interface RootRouteChildren {
   ALuxbarRoute: typeof ALuxbarRoute
   ConsultoriaRoute: typeof ConsultoriaRoute
   ContatoRoute: typeof ContatoRoute
-  DepoimentosRoute: typeof DepoimentosRoute
   EventosRoute: typeof EventosRoute
   PoliticaDeCookiesRoute: typeof PoliticaDeCookiesRoute
   PoliticaDePrivacidadeRoute: typeof PoliticaDePrivacidadeRoute
   TermosDeUsoRoute: typeof TermosDeUsoRoute
-  BlogSlugRoute: typeof BlogSlugRoute
   CursosSlugRoute: typeof CursosSlugRoute
-  BlogIndexRoute: typeof BlogIndexRoute
   CursosIndexRoute: typeof CursosIndexRoute
 }
 
@@ -229,13 +190,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContatoRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/depoimentos': {
-      id: '/depoimentos'
-      path: '/depoimentos'
-      fullPath: '/depoimentos'
-      preLoaderRoute: typeof DepoimentosRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/eventos': {
       id: '/eventos'
       path: '/eventos'
@@ -264,20 +218,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermosDeUsoRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/blog/': {
-      id: '/blog/'
-      path: '/blog'
-      fullPath: '/blog/'
-      preLoaderRoute: typeof BlogIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/blog/$slug': {
-      id: '/blog/$slug'
-      path: '/blog/$slug'
-      fullPath: '/blog/$slug'
-      preLoaderRoute: typeof BlogSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/cursos/': {
       id: '/cursos/'
       path: '/cursos'
@@ -300,14 +240,11 @@ const rootRouteChildren: RootRouteChildren = {
   ALuxbarRoute: ALuxbarRoute,
   ConsultoriaRoute: ConsultoriaRoute,
   ContatoRoute: ContatoRoute,
-  DepoimentosRoute: DepoimentosRoute,
   EventosRoute: EventosRoute,
   PoliticaDeCookiesRoute: PoliticaDeCookiesRoute,
   PoliticaDePrivacidadeRoute: PoliticaDePrivacidadeRoute,
   TermosDeUsoRoute: TermosDeUsoRoute,
-  BlogSlugRoute: BlogSlugRoute,
   CursosSlugRoute: CursosSlugRoute,
-  BlogIndexRoute: BlogIndexRoute,
   CursosIndexRoute: CursosIndexRoute,
 }
 export const routeTree = rootRouteImport

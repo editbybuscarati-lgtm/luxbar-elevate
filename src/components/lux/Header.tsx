@@ -13,8 +13,6 @@ const nav = [
   { label: "Cursos", to: "/cursos", children: true },
   { label: "Consultoria", to: "/consultoria" },
   { label: "Eventos", to: "/eventos" },
-  { label: "Depoimentos", to: "/depoimentos" },
-  { label: "Blog", to: "/blog" },
   { label: "Contato", to: "/contato" },
 ] as const;
 
