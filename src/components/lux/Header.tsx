@@ -141,6 +141,15 @@ export function Header() {
                 ) : null}
               </div>
             ))}
+            <a
+              href={site.blogUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setOpen(false)}
+              className="block border-b border-border py-4 font-display text-lg"
+            >
+              Blog
+            </a>
             <div className="mt-6 flex flex-col gap-3 pb-10">
               <LuxButton asChild size="lg">
                 <Link to="/cursos" onClick={() => setOpen(false)}>
