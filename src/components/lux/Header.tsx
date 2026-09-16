@@ -87,6 +87,16 @@ export function Header() {
           ))}
         </nav>
 
+          <a
+            href={site.blogUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="py-2 text-sm font-medium text-ink-soft transition-colors hover:text-accent"
+          >
+            Blog
+          </a>
+        </nav>
+
         <div className="hidden items-center gap-3 lg:flex">
           <LuxButton asChild variant="solid" size="sm">
             <Link to="/cursos">Conheça os cursos</Link>
