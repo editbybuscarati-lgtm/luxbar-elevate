@@ -71,7 +71,10 @@ export const Route = createFileRoute("/cursos/$slug")({
 
 function Page() {
   const { course } = Route.useLoaderData();
-  const waCourse = whatsappLink(whatsappMessages.course(course.title));
+  const courseMessage = courseWhatsappMessage(course.slug, course.title);
+  const waCourse = whatsappLink(courseMessage);
+  const enrollUrl = course.external?.url ?? waCourse;
+  const enrollLabel = course.external?.url ? "Quero me inscrever" : "Quero me inscrever";
 
   return (
     <>
