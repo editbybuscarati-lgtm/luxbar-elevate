@@ -221,23 +221,8 @@ export const eventTypes = [
   { title: "Outros eventos", text: "Confraternizações, lançamentos e ativações de marca." },
 ];
 
-export const team = [
-  {
-    name: "Steeven Wells",
-    role: "Fundador e professor",
-    bio: "[BIOGRAFIA OFICIAL A DEFINIR COM O CLIENTE] — Responsável pela metodologia da LuxBar e pelas formações presenciais.",
-  },
-  {
-    name: "[PROFESSOR A DEFINIR]",
-    role: "Professor",
-    bio: "[BIOGRAFIA A DEFINIR COM O CLIENTE]",
-  },
-  {
-    name: "[EQUIPE A DEFINIR]",
-    role: "Equipe de eventos",
-    bio: "[DESCRIÇÃO A DEFINIR COM O CLIENTE]",
-  },
-];
+
+
 /** Texto institucional definitivo da LuxBar (fornecido pela escola). */
 export const aboutStory = {
   title: "Uma escola construída dentro do bar",
