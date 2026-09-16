@@ -85,9 +85,7 @@ export function Header() {
               ) : null}
             </div>
           ))}
-        </nav>
-
-          <a
+          <
             href={site.blogUrl}
             target="_blank"
             rel="noopener noreferrer"
