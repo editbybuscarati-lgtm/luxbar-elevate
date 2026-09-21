@@ -1,0 +1,29 @@
+name: Package standalone source
+
+on:
+  push:
+    branches:
+      - chore/standalone-cloudflare
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate install and build
+        run: |
+          npm install
+          npm run build
+
+      - name: Package source
+        run: |
+          zip -r luxbar-standalone-source.zip . -x ".git/*" "node_modules/*" ".output/*"
+
+      - name: Upload source package
+        uses: actions/upload-artifact@v4
+        with:
+          name: luxbar-standalone-source
+          path: luxbar-standalone-source.zip
+          retention-days: 7
