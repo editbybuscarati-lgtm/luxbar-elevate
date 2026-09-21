@@ -588,7 +588,7 @@ export const courses: Course[] = [
       note: "A compra do curso online é concluída na plataforma Hotmart, com acesso imediato às aulas.",
       url: "https://hotmart.com/pt-br/marketplace/produtos/cursoonlinedebartenderprofissional/M28226768C",
     },
-    image: stockPhotos.cursoOnline,
+    image: photos.instructor,
     imageRatio: "16 / 9",
   },
   {
