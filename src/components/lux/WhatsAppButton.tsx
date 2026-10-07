@@ -24,11 +24,11 @@ export function WhatsAppButton({
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => trackEvent("whatsapp_click", { origin, path: pathname })}
-      aria-label="Falar com a LuxBar pelo WhatsApp"
-      className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3.5 font-display text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-white shadow-lg transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2"
+      aria-label="Está com dúvidas? Fale com a LuxBar pelo WhatsApp"
+      className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3.5 font-display text-[0.72rem] font-semibold tracking-wide text-white shadow-lg transition-transform hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2"
     >
       <WhatsAppIcon className="size-5" />
-      <span className="hidden sm:inline">WhatsApp</span>
+      <span className="whitespace-nowrap">Está com dúvidas?</span>
     </a>
   );
 }

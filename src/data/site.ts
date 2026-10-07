@@ -75,7 +75,7 @@ export function whatsappLink(message: string = whatsappMessages.general) {
  * GTM_ID / GA4_ID / META_PIXEL_ID
  */
 export const analyticsIds = {
-  gtm: "[GTM-ID A DEFINIR]",
+  gtm: "GTM-WDWWRNR8",
   ga4: "[GA4-ID A DEFINIR]",
   metaPixel: "[META-PIXEL-ID A DEFINIR]",
 };
