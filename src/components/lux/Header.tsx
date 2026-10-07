@@ -42,18 +42,18 @@ export function Header() {
       )}
     >
       <div className="container-lux flex h-16 items-center justify-between gap-4 md:h-20">
-        <Link to="/" className="flex items-center gap-3" aria-label={`${site.name} — página inicial`}>
+        <a href="/" onClick={() => setOpen(false)} className="flex items-center gap-3" aria-label={`${site.name} — página inicial`}>
           <img
             src="/assets/luxbar-logo-202610.png"
             alt="LuxBar — Luxo e inovação em eventos"
-            className="h-11 w-11 shrink-0 object-contain md:h-14 md:w-14"
+            className="h-11 w-11 shrink-0 object-contain mix-blend-multiply md:h-14 md:w-14"
             width={56}
             height={56}
           />
           <span className="hidden text-[0.6rem] uppercase tracking-[0.22em] text-muted-foreground sm:inline">
             O Espaço do Bartender
           </span>
-        </Link>
+        </a>
 
         <nav aria-label="Navegação principal" className="hidden items-center gap-6 lg:flex">
           {nav.map((item) => (
