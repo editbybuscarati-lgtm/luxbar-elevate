@@ -70,7 +70,7 @@ function Index() {
               </LuxButton>
             </div>
             <p className="mt-8 text-xs text-muted-foreground">
-              Aulas presenciais no Tatuapé e formação online. Turmas reduzidas.
+              Aulas presenciais no Tatuapé. Turmas reduzidas.
             </p>
           </div>
           <LuxImage
@@ -122,7 +122,7 @@ function Index() {
         <SectionHeader
           eyebrow="Cursos"
           title="Encontre o curso certo para o seu objetivo"
-          text="Cinco formações para perfis diferentes: quem começa do zero, quem já atua no mercado, quem quer empreender e quem quer estudar online."
+          text="Quatro formações presenciais para quem começa do zero, quer se aperfeiçoar na profissão ou empreender."
         />
         <div className="mt-12">
           <CourseGrid items={courses} />

@@ -5,7 +5,6 @@ import { LuxButton } from "./Button";
 import { courses } from "@/data/courses";
 import { site, whatsappLink, whatsappMessageForPath, trackEvent } from "@/data/site";
 import { cn } from "@/lib/utils";
-import logoAsset from "@/assets/luxbar-logo.png.asset.json";
 
 const nav = [
   { label: "Início", to: "/" },
@@ -45,7 +44,7 @@ export function Header() {
       <div className="container-lux flex h-16 items-center justify-between gap-4 md:h-20">
         <Link to="/" className="flex items-center gap-3" aria-label={`${site.name} — página inicial`}>
           <img
-            src={logoAsset.url}
+            src="/assets/luxbar-logo-202610.png"
             alt="LuxBar — Luxo e inovação em eventos"
             className="h-11 w-11 shrink-0 object-contain md:h-14 md:w-14"
             width={56}

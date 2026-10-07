@@ -131,7 +131,7 @@ function Page() {
                 </LuxButton>
               </div>
             </div>
-            <LuxImage src={course.image.src} alt={course.image.alt} ratio="4 / 3" />
+            <LuxImage src={course.image.src} alt={course.image.alt} ratio="3 / 4" className="object-contain bg-muted" />
           </div>
         </div>
       </section>

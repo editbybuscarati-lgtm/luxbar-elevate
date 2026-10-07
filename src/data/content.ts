@@ -158,8 +158,8 @@ export const homeFaq = [
     a: "Não. Os cursos de entrada foram estruturados para quem está começando do zero. Para quem já atua na área, há formações de aprofundamento.",
   },
   {
-    q: "As aulas são presenciais ou online?",
-    a: "A LuxBar oferece cursos presenciais no Tatuapé, em São Paulo, e um curso na modalidade online.",
+    q: "Onde acontecem as aulas?",
+    a: "Os quatro cursos apresentados neste site são presenciais, no Tatuapé, em São Paulo.",
   },
   {
     q: "As bebidas e materiais estão inclusos?",

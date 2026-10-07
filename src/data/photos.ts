@@ -1,113 +1,87 @@
-import instructor from "@/assets/20260625_125819.jpg.asset.json";
-import turmaJunho from "@/assets/20260626_120727.jpg.asset.json";
-import turmaJulho1 from "@/assets/20260720_125433.jpg.asset.json";
-import turmaJulho2 from "@/assets/20260720_125457.jpg.asset.json";
-import turmaJulho3 from "@/assets/20260731_120833.jpg.asset.json";
-import turmaJulho4 from "@/assets/20260731_120843.jpg.asset.json";
-import turmaAgosto from "@/assets/20260731_221540.jpg.asset.json";
-import balcao1 from "@/assets/20260814_224900.jpg.asset.json";
-import balcao2 from "@/assets/20260814_224919.jpg.asset.json";
-import cursoIniciante from "@/assets/curso-iniciante.jpg.asset.json";
-import cursoIntensivo from "@/assets/curso-intensivo.jpg.asset.json";
-import cursoMixologia from "@/assets/curso-mixologia.jpg.asset.json";
-import cursoFlair from "@/assets/curso-flair.jpg.asset.json";
-import cursoOnline from "@/assets/curso-online.jpg.asset.json";
-import eventoCasamento from "@/assets/evento-casamento.jpg.asset.json";
-import eventoCorporativo from "@/assets/evento-corporativo.jpg.asset.json";
-import eventoBarMontado from "@/assets/evento-bar-montado.jpg.asset.json";
-import eventoDrinks from "@/assets/evento-drinks-autorais.jpg.asset.json";
-import consultoriaCarta from "@/assets/consultoria-carta.jpg.asset.json";
-import consultoriaTreinamento from "@/assets/consultoria-treinamento.jpg.asset.json";
-
 export type LuxPhoto = { src: string; alt: string };
-
 
 export const photos = {
   instructor: {
-    src: instructor.url,
+    src: "/assets/20260625_125819.jpg",
     alt: "Instrutor da LuxBar atrás do balcão com um drink finalizado em taça",
   },
   turmaJunho: {
-    src: turmaJunho.url,
+    src: "/assets/20260626_120727.jpg",
     alt: "Turma de bartender da LuxBar exibindo os certificados no bar-escola",
   },
   turmaJulho1: {
-    src: turmaJulho1.url,
+    src: "/assets/20260720_125433.jpg",
     alt: "Alunos de coquetelaria e mixologia com certificados após a formação",
   },
   turmaJulho2: {
-    src: turmaJulho2.url,
+    src: "/assets/20260720_125457.jpg",
     alt: "Formandos do curso de coquetelaria e mixologia da LuxBar",
   },
   turmaJulho3: {
-    src: turmaJulho3.url,
+    src: "/assets/20260731_120833.jpg",
     alt: "Turma de bartender profissional iniciante com os certificados LuxBar",
   },
   turmaJulho4: {
-    src: turmaJulho4.url,
+    src: "/assets/20260731_120843.jpg",
     alt: "Instrutor comemorando com a turma certificada da LuxBar",
   },
   turmaAgosto: {
-    src: turmaAgosto.url,
+    src: "/assets/20260731_221540.jpg",
     alt: "Turma cheia de alunos certificados no bar-escola da LuxBar",
   },
   balcao1: {
-    src: balcao1.url,
+    src: "/assets/20260814_224900.jpg",
     alt: "Alunos em aula prática atrás da bancada de bar da LuxBar",
   },
   balcao2: {
-    src: balcao2.url,
+    src: "/assets/20260814_224919.jpg",
     alt: "Alunos e instrutor durante aula prática com garrafas e utensílios de bar",
   },
 } satisfies Record<string, LuxPhoto>;
 
-/**
- * Imagens ilustrativas de banco de imagens (Pexels) usadas em cursos, eventos
- * e consultoria. Podem ser substituídas por fotos reais da LuxBar a qualquer momento.
- */
 export const stockPhotos = {
   cursoIniciante: {
-    src: cursoIniciante.url,
-    alt: "Bartender jovem preparando um coquetel com a coqueteleira em um bar elegante",
+    src: "/assets/curso-iniciante-202610.jpg",
+    alt: "Aluna finalizando um coquetel com orientação do instrutor na LuxBar",
   },
   cursoIntensivo: {
-    src: cursoIntensivo.url,
-    alt: "Bartender preparando vários drinks em um bar movimentado",
+    src: "/assets/curso-intensivo-202610.png",
+    alt: "Aluno preparando drinks durante o curso intensivo da LuxBar",
   },
   cursoMixologia: {
-    src: cursoMixologia.url,
-    alt: "Bartender de colete misturando um coquetel em um ambiente sofisticado",
+    src: "/assets/curso-mixologia-202610.jpg",
+    alt: "Aluno preparando um coquetel em camadas na aula de coquetelaria e mixologia",
   },
   cursoFlair: {
-    src: cursoFlair.url,
-    alt: "Bartender demonstrando técnica de despejo com garrafa e coqueteleira",
+    src: "/assets/curso-flair-202610.png",
+    alt: "Turma da LuxBar com certificados no bar-escola",
   },
   cursoOnline: {
-    src: cursoOnline.url,
+    src: "/assets/curso-online.jpg",
     alt: "Bancada com ingredientes e utensílios organizados para o preparo de coquetéis",
   },
   eventoCasamento: {
-    src: eventoCasamento.url,
+    src: "/assets/evento-casamento.jpg",
     alt: "Bar decorado em recepção de casamento com iluminação ambiente e folhagens",
   },
   eventoCorporativo: {
-    src: eventoCorporativo.url,
+    src: "/assets/evento-corporativo.jpg",
     alt: "Convidados confraternizando durante um evento social com serviço de bebidas",
   },
   eventoBarMontado: {
-    src: eventoBarMontado.url,
+    src: "/assets/evento-bar-montado.jpg",
     alt: "Estrutura de bar montada ao ar livre com garrafas e copos de cristal",
   },
   eventoDrinks: {
-    src: eventoDrinks.url,
+    src: "/assets/evento-drinks-autorais.jpg",
     alt: "Coquetéis coloridos com guarnições frescas dispostos sobre o balcão",
   },
   consultoriaCarta: {
-    src: consultoriaCarta.url,
+    src: "/assets/consultoria-carta.jpg",
     alt: "Cardápio de bebidas aberto sobre a mesa de um bar",
   },
   consultoriaTreinamento: {
-    src: consultoriaTreinamento.url,
+    src: "/assets/consultoria-treinamento.jpg",
     alt: "Bartender preparando um coquetel em um bar, demonstrando técnica de mixologia",
   },
 } satisfies Record<string, LuxPhoto>;
@@ -121,17 +95,17 @@ export const eventGalleryPhotos: LuxPhoto[] = [
 ];
 
 export const galleryPhotos: LuxPhoto[] = [
-  photos.balcao1,
-  photos.turmaJulho1,
-  photos.turmaJulho3,
-  photos.balcao2,
+  { src: "/assets/galeria-aula-01.png", alt: "Aluna apresentando o drink preparado em aula" },
+  { src: "/assets/galeria-aula-02.png", alt: "Aluno com coquetel e coqueteleiras na bancada" },
+  { src: "/assets/galeria-aula-03.png", alt: "Aluno praticando o serviço de bar" },
+  { src: "/assets/galeria-aula-04.png", alt: "Coquetéis preparados durante a aula prática" },
 ];
 
 export const structurePhotos: LuxPhoto[] = [
-  photos.balcao2,
-  photos.turmaJunho,
-  photos.turmaJulho2,
-  photos.turmaJulho4,
-  photos.turmaAgosto,
-  photos.instructor,
+  { src: "/assets/galeria-turma-01.jpg", alt: "Turma reunida com certificados na LuxBar" },
+  { src: "/assets/galeria-turma-02.png", alt: "Alunos certificados no bar-escola" },
+  { src: "/assets/galeria-pratica-01.png", alt: "Alunos acompanhando a aula na bancada" },
+  { src: "/assets/galeria-pratica-02.png", alt: "Aula prática de corte e preparo de frutas" },
+  { src: "/assets/galeria-pratica-03.jpg", alt: "Turma durante a formação presencial" },
+  { src: "/assets/galeria-pratica-04.jpg", alt: "Preparação de drinks em aula prática" },
 ];

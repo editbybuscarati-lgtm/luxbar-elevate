@@ -10,7 +10,7 @@ import { differentials, homeFaq } from "@/data/content";
 
 const title = "Cursos de Bartender, Coquetelaria e Mixologia | LuxBar";
 const description =
-  "Conheça os cursos da LuxBar: Bartender Profissional Iniciante, Intensivo, Coquetelaria e Mixologia, Working Flair e Bartender Profissional Online.";
+  "Conheça os cursos da LuxBar: Bartender Profissional Iniciante, Coquetelaria e Mixologia, Curso Intensivo de Bartender e Working Flair.";
 
 export const Route = createFileRoute("/cursos/")({
   head: () => ({
@@ -42,8 +42,8 @@ function Page() {
             Formação profissional em bartender, coquetelaria e mixologia
           </h1>
           <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">
-            Cinco cursos com objetivos distintos: iniciar na profissão, aprender de forma
-            intensiva, aprofundar em mixologia, dominar o Working Flair ou estudar online.
+            Quatro cursos presenciais com objetivos distintos: iniciar na profissão, aprofundar
+            em coquetelaria e mixologia, aprender de forma intensiva ou dominar o Working Flair.
           </p>
         </div>
       </section>

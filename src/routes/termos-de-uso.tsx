@@ -25,7 +25,7 @@ const sections = [
   { t: 'Cursos e matrículas', d: 'Datas, valores, cargas horárias e condições de pagamento podem ser alterados. As condições vigentes são confirmadas no momento da matrícula.' },
   { t: 'Serviços', d: 'Propostas de eventos e consultoria são personalizadas e formalizadas por contrato específico.' },
   { t: 'Limitação de responsabilidade', d: 'A LuxBar não garante colocação profissional ou resultados financeiros decorrentes da formação.' },
-  { t: 'Cancelamento e reagendamento', d: 'Pedidos de cancelamento, transferência de turma ou reagendamento devem ser tratados diretamente com a equipe da LuxBar, conforme as condições informadas na matrícula. O curso online segue as regras da plataforma Hotmart, onde a compra é realizada.' },
+  { t: 'Cancelamento e reagendamento', d: 'Pedidos de cancelamento, transferência de turma ou reagendamento devem ser tratados diretamente com a equipe da LuxBar, conforme as condições informadas na matrícula.' },
   { t: 'Disposições gerais', d: 'Estes termos são regidos pela legislação brasileira. Fica eleito o foro da Comarca de São Paulo/SP para a solução de eventuais controvérsias. Última atualização: setembro de 2026.' },
 ];
 

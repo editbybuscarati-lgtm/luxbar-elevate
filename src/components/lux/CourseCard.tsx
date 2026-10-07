@@ -9,8 +9,8 @@ export function CourseCard({ course }: { course: Course }) {
       <LuxImage
         src={course.image.src}
         alt={course.image.alt}
-        ratio="4 / 3"
-        className="rounded-none"
+        ratio="3 / 4"
+        className="rounded-none object-contain bg-muted"
       />
 
       <div className="flex flex-1 flex-col p-6">

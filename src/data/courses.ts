@@ -81,10 +81,10 @@ const paymentOptions = [
   "Valores, parcelamento e disponibilidade confirmados no atendimento",
 ];
 
-export const courses: Course[] = [
+const allCourses: Course[] = [
   {
     slug: "bartender-intensivo",
-    title: "Bartender Intensivo",
+    title: "Curso Intensivo de Bartender",
     subtitle: "Formação concentrada em um único sábado",
     modality: "Presencial",
     duration: "8 horas — 1 sábado",
@@ -588,7 +588,7 @@ export const courses: Course[] = [
       note: "A compra do curso online é concluída na plataforma Hotmart, com acesso imediato às aulas.",
       url: "https://hotmart.com/pt-br/marketplace/produtos/cursoonlinedebartenderprofissional/M28226768C",
     },
-    image: stockPhotos.cursoOnline,
+    image: photos.instructor,
     imageRatio: "16 / 9",
   },
   {
@@ -689,6 +689,10 @@ export const courses: Course[] = [
   },
 ];
 
+// O curso online fica preservado, mas desativado neste site institucional.
+const presencialOrder = ["bartender-profissional-iniciante", "coquetelaria-e-mixologia", "bartender-intensivo", "working-flair"];
+export const courses: Course[] = presencialOrder.map((slug) => allCourses.find((course) => course.slug === slug)!);
+
 export function getCourse(slug: string) {
   return courses.find((c) => c.slug === slug);
 }
@@ -703,11 +707,6 @@ export const courseSelectorOptions: { goal: string; slug: string; note: string }
     goal: "Quero uma formação intensiva",
     slug: "bartender-intensivo",
     note: "8 horas em um único sábado, das 09h às 18h.",
-  },
-  {
-    goal: "Quero estudar online",
-    slug: "bartender-profissional-online",
-    note: "38 aulas em vídeo, no seu ritmo, com mentoria ao final.",
   },
   {
     goal: "Quero me aprofundar em coquetelaria e mixologia",
