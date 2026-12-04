@@ -14,6 +14,7 @@ import { Route as ALuxbarRouteImport } from './routes/a-luxbar'
 import { Route as ConsultoriaRouteImport } from './routes/consultoria'
 import { Route as ContatoRouteImport } from './routes/contato'
 import { Route as EventosRouteImport } from './routes/eventos'
+import { Route as LinksRouteImport } from './routes/links'
 import { Route as PoliticaDeCookiesRouteImport } from './routes/politica-de-cookies'
 import { Route as PoliticaDePrivacidadeRouteImport } from './routes/politica-de-privacidade'
 import { Route as TermosDeUsoRouteImport } from './routes/termos-de-uso'
@@ -43,6 +44,11 @@ const ContatoRoute = ContatoRouteImport.update({
 const EventosRoute = EventosRouteImport.update({
   id: '/eventos',
   path: '/eventos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LinksRoute = LinksRouteImport.update({
+  id: '/links',
+  path: '/links',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PoliticaDeCookiesRoute = PoliticaDeCookiesRouteImport.update({
@@ -77,6 +83,7 @@ export interface FileRoutesByFullPath {
   '/consultoria': typeof ConsultoriaRoute
   '/contato': typeof ContatoRoute
   '/eventos': typeof EventosRoute
+  '/links': typeof LinksRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
@@ -89,6 +96,7 @@ export interface FileRoutesByTo {
   '/consultoria': typeof ConsultoriaRoute
   '/contato': typeof ContatoRoute
   '/eventos': typeof EventosRoute
+  '/links': typeof LinksRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
@@ -102,6 +110,7 @@ export interface FileRoutesById {
   '/consultoria': typeof ConsultoriaRoute
   '/contato': typeof ContatoRoute
   '/eventos': typeof EventosRoute
+  '/links': typeof LinksRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
@@ -116,6 +125,7 @@ export interface FileRouteTypes {
     | '/consultoria'
     | '/contato'
     | '/eventos'
+    | '/links'
     | '/politica-de-cookies'
     | '/politica-de-privacidade'
     | '/termos-de-uso'
@@ -128,6 +138,7 @@ export interface FileRouteTypes {
     | '/consultoria'
     | '/contato'
     | '/eventos'
+    | '/links'
     | '/politica-de-cookies'
     | '/politica-de-privacidade'
     | '/termos-de-uso'
@@ -140,6 +151,7 @@ export interface FileRouteTypes {
     | '/consultoria'
     | '/contato'
     | '/eventos'
+    | '/links'
     | '/politica-de-cookies'
     | '/politica-de-privacidade'
     | '/termos-de-uso'
@@ -153,6 +165,7 @@ export interface RootRouteChildren {
   ConsultoriaRoute: typeof ConsultoriaRoute
   ContatoRoute: typeof ContatoRoute
   EventosRoute: typeof EventosRoute
+  LinksRoute: typeof LinksRoute
   PoliticaDeCookiesRoute: typeof PoliticaDeCookiesRoute
   PoliticaDePrivacidadeRoute: typeof PoliticaDePrivacidadeRoute
   TermosDeUsoRoute: typeof TermosDeUsoRoute
@@ -195,6 +208,13 @@ declare module '@tanstack/react-router' {
       path: '/eventos'
       fullPath: '/eventos'
       preLoaderRoute: typeof EventosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/links': {
+      id: '/links'
+      path: '/links'
+      fullPath: '/links'
+      preLoaderRoute: typeof LinksRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/politica-de-cookies': {
@@ -241,6 +261,7 @@ const rootRouteChildren: RootRouteChildren = {
   ConsultoriaRoute: ConsultoriaRoute,
   ContatoRoute: ContatoRoute,
   EventosRoute: EventosRoute,
+  LinksRoute: LinksRoute,
   PoliticaDeCookiesRoute: PoliticaDeCookiesRoute,
   PoliticaDePrivacidadeRoute: PoliticaDePrivacidadeRoute,
   TermosDeUsoRoute: TermosDeUsoRoute,

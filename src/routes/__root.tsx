@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
@@ -160,17 +161,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const isLinksPage = useRouterState({
+    select: (state) => state.matches.some((match) => match.routeId === "/links"),
+  });
 
   return (
     <QueryClientProvider client={queryClient}>
       <div className="flex min-h-screen flex-col">
-        <Header />
+        {!isLinksPage && <Header />}
         <main className="flex-1">
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
           <Outlet />
         </main>
-        <Footer />
-        <WhatsAppButton />
+        {!isLinksPage && (
+          <>
+            <Footer />
+            <WhatsAppButton />
+          </>
+        )}
         <Toaster position="top-center" />
       </div>
     </QueryClientProvider>
