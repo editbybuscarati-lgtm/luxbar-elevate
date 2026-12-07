@@ -15,6 +15,7 @@ import { Route as ConsultoriaRouteImport } from './routes/consultoria'
 import { Route as ContatoRouteImport } from './routes/contato'
 import { Route as EventosRouteImport } from './routes/eventos'
 import { Route as LinksRouteImport } from './routes/links'
+import { Route as MentoriaBartenderConsultorRouteImport } from './routes/mentoria-bartender-consultor'
 import { Route as PoliticaDeCookiesRouteImport } from './routes/politica-de-cookies'
 import { Route as PoliticaDePrivacidadeRouteImport } from './routes/politica-de-privacidade'
 import { Route as TermosDeUsoRouteImport } from './routes/termos-de-uso'
@@ -51,6 +52,12 @@ const LinksRoute = LinksRouteImport.update({
   path: '/links',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MentoriaBartenderConsultorRoute =
+  MentoriaBartenderConsultorRouteImport.update({
+    id: '/mentoria-bartender-consultor',
+    path: '/mentoria-bartender-consultor',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const PoliticaDeCookiesRoute = PoliticaDeCookiesRouteImport.update({
   id: '/politica-de-cookies',
   path: '/politica-de-cookies',
@@ -84,6 +91,7 @@ export interface FileRoutesByFullPath {
   '/contato': typeof ContatoRoute
   '/eventos': typeof EventosRoute
   '/links': typeof LinksRoute
+  '/mentoria-bartender-consultor': typeof MentoriaBartenderConsultorRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
@@ -97,6 +105,7 @@ export interface FileRoutesByTo {
   '/contato': typeof ContatoRoute
   '/eventos': typeof EventosRoute
   '/links': typeof LinksRoute
+  '/mentoria-bartender-consultor': typeof MentoriaBartenderConsultorRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
@@ -111,6 +120,7 @@ export interface FileRoutesById {
   '/contato': typeof ContatoRoute
   '/eventos': typeof EventosRoute
   '/links': typeof LinksRoute
+  '/mentoria-bartender-consultor': typeof MentoriaBartenderConsultorRoute
   '/politica-de-cookies': typeof PoliticaDeCookiesRoute
   '/politica-de-privacidade': typeof PoliticaDePrivacidadeRoute
   '/termos-de-uso': typeof TermosDeUsoRoute
@@ -126,6 +136,7 @@ export interface FileRouteTypes {
     | '/contato'
     | '/eventos'
     | '/links'
+    | '/mentoria-bartender-consultor'
     | '/politica-de-cookies'
     | '/politica-de-privacidade'
     | '/termos-de-uso'
@@ -139,6 +150,7 @@ export interface FileRouteTypes {
     | '/contato'
     | '/eventos'
     | '/links'
+    | '/mentoria-bartender-consultor'
     | '/politica-de-cookies'
     | '/politica-de-privacidade'
     | '/termos-de-uso'
@@ -152,6 +164,7 @@ export interface FileRouteTypes {
     | '/contato'
     | '/eventos'
     | '/links'
+    | '/mentoria-bartender-consultor'
     | '/politica-de-cookies'
     | '/politica-de-privacidade'
     | '/termos-de-uso'
@@ -166,6 +179,7 @@ export interface RootRouteChildren {
   ContatoRoute: typeof ContatoRoute
   EventosRoute: typeof EventosRoute
   LinksRoute: typeof LinksRoute
+  MentoriaBartenderConsultorRoute: typeof MentoriaBartenderConsultorRoute
   PoliticaDeCookiesRoute: typeof PoliticaDeCookiesRoute
   PoliticaDePrivacidadeRoute: typeof PoliticaDePrivacidadeRoute
   TermosDeUsoRoute: typeof TermosDeUsoRoute
@@ -217,6 +231,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LinksRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/mentoria-bartender-consultor': {
+      id: '/mentoria-bartender-consultor'
+      path: '/mentoria-bartender-consultor'
+      fullPath: '/mentoria-bartender-consultor'
+      preLoaderRoute: typeof MentoriaBartenderConsultorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/politica-de-cookies': {
       id: '/politica-de-cookies'
       path: '/politica-de-cookies'
@@ -262,6 +283,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContatoRoute: ContatoRoute,
   EventosRoute: EventosRoute,
   LinksRoute: LinksRoute,
+  MentoriaBartenderConsultorRoute: MentoriaBartenderConsultorRoute,
   PoliticaDeCookiesRoute: PoliticaDeCookiesRoute,
   PoliticaDePrivacidadeRoute: PoliticaDePrivacidadeRoute,
   TermosDeUsoRoute: TermosDeUsoRoute,
