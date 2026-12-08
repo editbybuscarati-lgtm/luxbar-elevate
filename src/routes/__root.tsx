@@ -161,19 +161,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
-  const isLinksPage = useRouterState({
-    select: (state) => state.matches.some((match) => match.routeId === "/links"),
+  const isStandalonePage = useRouterState({
+    select: (state) =>
+      state.matches.some(
+        (match) => match.routeId === "/links" || match.routeId === "/mentoria-bartender-consultor",
+      ),
   });
 
   return (
     <QueryClientProvider client={queryClient}>
       <div className="flex min-h-screen flex-col">
-        {!isLinksPage && <Header />}
+        {!isStandalonePage && <Header />}
         <main className="flex-1">
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
           <Outlet />
         </main>
-        {!isLinksPage && (
+        {!isStandalonePage && (
           <>
             <Footer />
             <WhatsAppButton />
