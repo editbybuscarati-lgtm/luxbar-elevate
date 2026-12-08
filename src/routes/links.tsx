@@ -5,7 +5,6 @@ import { LuxButton } from "@/components/lux/Button";
 const title = "Cursos Presenciais e Mentoria | LuxBar";
 const description = "Conheça os cursos presenciais e a Mentoria Bartender Consultor da LuxBar.";
 
-const mentorshipHref = "https://form.respondi.app/aG5aRNoP";
 
 export const Route = createFileRoute("/links")({
   head: () => ({
@@ -46,10 +45,10 @@ function LinksPage() {
             size="lg"
             className="h-auto min-h-14 justify-between px-4 py-3 text-left whitespace-normal"
           >
-            <a href={mentorshipHref} target="_blank" rel="noopener noreferrer">
+            <Link to="/mentoria-bartender-consultor">
               Mentoria Bartender Consultor
               <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
-            </a>
+            </Link>
           </LuxButton>
           <LuxButton
             asChild
