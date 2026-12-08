@@ -41,7 +41,7 @@ export const Route = createFileRoute("/mentoria-bartender-consultor")({
       { property: "og:url", content: pageUrl },
       {
         property: "og:image",
-        content: `https://luxbar.com.br${assets}/fotos/aula-pratica-luxbar-original.jpeg`,
+        content: `https://luxbar.com.br${assets}/fotos/03-aula-pratica.webp`,
       },
       { property: "og:image:alt", content: "Aula prática de coquetelaria na LuxBar" },
     ],
@@ -133,7 +133,7 @@ function MentoriaPage() {
   return (
     <article className="bg-bone text-ink">
       <section aria-labelledby="mentoria-capa" className="overflow-hidden bg-[#171714] text-bone">
-        <div className={`${section} grid items-center gap-10 lg:grid-cols-[1.5fr_1fr] lg:gap-15`}>
+        <div className={`${section} grid items-center gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-10`}>
           <div>
             <p className={`mb-5 text-xs font-bold tracking-[0.2em] ${gold}`}>{hero.eyebrow}</p>
             <h1
@@ -154,20 +154,14 @@ function MentoriaPage() {
               <ApplicationButton />
             </div>
           </div>
-          <div className="relative mx-auto grid aspect-[5/3] w-full max-w-sm place-items-center rounded-sm border border-[#f5cc68]/35 bg-[radial-gradient(ellipse_at_center,#423618,#1a1914_70%)] p-8 lg:aspect-[4/5]">
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-3 rounded-sm border border-[#f5cc68]/20"
-            />
-            <img
-              src="/assets/luxbar-logo-transparent.png"
-              alt="LuxBar"
-              width={180}
-              height={180}
-              fetchPriority="high"
-              className="relative h-auto w-28 object-contain brightness-0 invert lg:w-44"
-            />
-          </div>
+          <img
+            src={`${assets}/fotos/01-capa-retrato.webp`}
+            alt="Steeven Wells de camiseta preta e braços cruzados"
+            width={864}
+            height={1536}
+            fetchPriority="high"
+            className="mx-auto aspect-[3/4] w-full max-w-lg rounded-sm object-cover object-[center_34%] lg:max-w-none"
+          />
         </div>
       </section>
 
@@ -190,10 +184,10 @@ function MentoriaPage() {
         </div>
         <figure>
           <img
-            src={`${assets}/fotos/aula-pratica-luxbar-original.jpeg`}
+            src={`${assets}/fotos/03-aula-pratica.webp`}
             alt="Demonstração de coquetelaria durante uma aula prática na LuxBar"
-            width={1600}
-            height={702}
+            width={1122}
+            height={1402}
             loading="lazy"
             decoding="async"
             className="h-auto w-full rounded-sm"
@@ -261,16 +255,16 @@ function MentoriaPage() {
           </div>
           <figure>
             <img
-              src={`${assets}/fotos/turma-luxbar-certificados.webp`}
-              alt="Turma da LuxBar reunida com seus certificados"
-              width={1086}
-              height={1448}
+              src={`${assets}/fotos/04-apresentacao-aula.webp`}
+              alt="Steeven Wells apresenta uma aula na LuxBar"
+              width={1122}
+              height={1402}
               loading="lazy"
               decoding="async"
-              className="h-auto w-full max-w-md rounded-sm"
+              className="h-auto w-full rounded-sm"
             />
             <figcaption className="mt-2 text-xs text-ink/70">
-              Turma da LuxBar com seus certificados
+              Apresentação em sala de aula na LuxBar
             </figcaption>
           </figure>
         </div>
@@ -281,6 +275,36 @@ function MentoriaPage() {
           <p className="mt-3 max-w-3xl leading-relaxed text-ink/80">
             {mentor.experienceDescription}
           </p>
+          <div className="mt-7 grid items-start gap-6 lg:grid-cols-[1fr_1.55fr]">
+            <figure>
+              <img
+                src={`${assets}/fotos/02-treinamento-grupo.webp`}
+                alt="Steeven Wells orienta participantes em uma atividade prática em grupo"
+                width={1122}
+                height={1402}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full rounded-sm"
+              />
+              <figcaption className="mt-2 text-xs text-ink/70">
+                Treinamento prático em grupo
+              </figcaption>
+            </figure>
+            <figure>
+              <img
+                src={`${assets}/fotos/05-workshop-versao-aprovada.webp`}
+                alt="Imagem editada de Steeven Wells de blazer azul conduzindo um workshop de coquetelaria"
+                width={1672}
+                height={941}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full rounded-sm"
+              />
+              <figcaption className="mt-2 text-xs text-ink/70">
+                Workshop corporativo de coquetelaria · imagem editada
+              </figcaption>
+            </figure>
+          </div>
           <ul className="mt-5 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
             {mentor.establishments.map((name) => (
               <li
