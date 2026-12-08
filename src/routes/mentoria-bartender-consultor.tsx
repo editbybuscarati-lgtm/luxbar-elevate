@@ -29,7 +29,7 @@ const description = mentoria.hero.subtitle;
 const gold = "text-[#f5cc68]";
 const section = "mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-22 lg:px-10";
 const heading =
-  "text-balance text-3xl font-semibold leading-[1.1] tracking-tight sm:text-4xl lg:text-5xl";
+  "text-balance text-[2rem] font-semibold leading-[1.12] tracking-tight sm:text-[2.625rem] lg:text-[3.125rem]";
 
 export const Route = createFileRoute("/mentoria-bartender-consultor")({
   head: () => ({
@@ -96,7 +96,7 @@ function ReviewCarousel() {
                 draggable={false}
                 className="h-auto w-full"
               />
-              <figcaption className="border-t border-ink/10 px-4 py-4 text-sm leading-relaxed sm:px-5">
+              <figcaption className="border-t border-ink/10 px-4 py-4 text-base leading-relaxed sm:px-5">
                 <details>
                   <summary className="cursor-pointer font-semibold focus-visible:outline-2 focus-visible:outline-offset-2">
                     Ler avaliação de {review.name}
@@ -131,23 +131,23 @@ function MentoriaPage() {
   const [goalStart, goalEnd] = hero.title.split("R$ 5 mil ou mais");
 
   return (
-    <article className="bg-bone text-ink">
+    <article className="bg-bone text-[1.0625rem] leading-relaxed text-ink sm:text-lg">
       <section aria-labelledby="mentoria-capa" className="overflow-hidden bg-[#171714] text-bone">
         <div className={`${section} grid items-center gap-10 lg:grid-cols-[1.2fr_1fr] lg:gap-10`}>
           <div>
-            <p className={`mb-5 text-xs font-bold tracking-[0.2em] ${gold}`}>{hero.eyebrow}</p>
+            <p className={`mb-5 text-sm font-bold tracking-[0.2em] ${gold}`}>{hero.eyebrow}</p>
             <h1
               id="mentoria-capa"
-              className="text-balance text-[2.15rem] font-semibold leading-[1.07] tracking-tight sm:text-5xl xl:text-[3.65rem]"
+              className="text-balance text-[2.25rem] font-semibold leading-[1.1] tracking-tight sm:text-5xl xl:text-[3.75rem]"
             >
               {goalStart}
               <span className={gold}>R$ 5 mil ou mais</span>
               {goalEnd}
             </h1>
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-bone/80 sm:text-lg">
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-bone/80 sm:text-xl">
               {hero.subtitle}
             </p>
-            <p className="mt-4 max-w-xl border-l-2 border-[#f5cc68] pl-3 text-sm font-semibold leading-relaxed text-bone/90">
+            <p className="mt-4 max-w-xl border-l-2 border-[#f5cc68] pl-3 text-base font-semibold leading-relaxed text-bone/90">
               {hero.note}
             </p>
             <div className="mt-7">
@@ -173,7 +173,7 @@ function MentoriaPage() {
           <h2 id="mentoria-publico" className={heading}>
             {audience.title}
           </h2>
-          <div className="mt-6 space-y-4 leading-relaxed text-ink/80">
+          <div className="mt-6 space-y-5 leading-relaxed text-ink/80">
             {audience.paragraphs.slice(0, -1).map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
@@ -192,7 +192,7 @@ function MentoriaPage() {
             decoding="async"
             className="h-auto w-full rounded-sm"
           />
-          <figcaption className="mt-2 text-xs text-ink/70">
+          <figcaption className="mt-2 text-sm leading-relaxed text-ink/70">
             Aula prática de coquetelaria na LuxBar
           </figcaption>
         </figure>
@@ -214,7 +214,7 @@ function MentoriaPage() {
                 >
                   <Icon aria-hidden="true" className={`mb-4 size-6 ${gold}`} />
                   <h3 className="text-xl font-semibold">{card.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-bone/80">{card.description}</p>
+                  <p className="mt-2 text-base leading-relaxed text-bone/80">{card.description}</p>
                 </li>
               );
             })}
@@ -222,7 +222,7 @@ function MentoriaPage() {
           <ul className="mt-10 grid gap-x-10 gap-y-6 sm:grid-cols-2">
             {curriculum.pillars.map((pillar) => (
               <li key={pillar.title} className="border-t border-bone/25 pt-4">
-                <h3 className={`text-lg font-semibold ${gold}`}>{pillar.title}</h3>
+                <h3 className={`text-xl font-semibold ${gold}`}>{pillar.title}</h3>
                 <p className="mt-2 leading-relaxed text-bone/80">{pillar.description}</p>
               </li>
             ))}
@@ -236,8 +236,10 @@ function MentoriaPage() {
             <h2 id="mentoria-mentor" className={heading}>
               {mentor.title}
             </h2>
-            <p className="mt-5 text-lg font-bold leading-relaxed">{mentor.highlight}</p>
-            <div className="mt-6 space-y-4 leading-relaxed text-ink/80">
+            <p className="mt-5 text-xl font-bold leading-relaxed sm:text-[1.375rem]">
+              {mentor.highlight}
+            </p>
+            <div className="mt-6 space-y-5 leading-relaxed text-ink/80">
               {mentor.biography.map((paragraph) => (
                 <p key={paragraph}>
                   {paragraph.split("**").map((piece, index) =>
@@ -263,13 +265,13 @@ function MentoriaPage() {
               decoding="async"
               className="h-auto w-full rounded-sm"
             />
-            <figcaption className="mt-2 text-xs text-ink/70">
+            <figcaption className="mt-2 text-sm leading-relaxed text-ink/70">
               Apresentação em sala de aula na LuxBar
             </figcaption>
           </figure>
         </div>
         <div className="mt-12 border-t border-ink/15 pt-9">
-          <h3 className="text-balance text-2xl font-semibold sm:text-3xl">
+          <h3 className="text-balance text-[1.75rem] font-semibold leading-tight sm:text-[2.125rem]">
             {mentor.experienceTitle}
           </h3>
           <p className="mt-3 max-w-3xl leading-relaxed text-ink/80">
@@ -286,7 +288,7 @@ function MentoriaPage() {
                 decoding="async"
                 className="h-auto w-full rounded-sm"
               />
-              <figcaption className="mt-2 text-xs text-ink/70">
+              <figcaption className="mt-2 text-sm leading-relaxed text-ink/70">
                 Treinamento prático em grupo
               </figcaption>
             </figure>
@@ -300,7 +302,7 @@ function MentoriaPage() {
                 decoding="async"
                 className="h-auto w-full rounded-sm"
               />
-              <figcaption className="mt-2 text-xs text-ink/70">
+              <figcaption className="mt-2 text-sm leading-relaxed text-ink/70">
                 Workshop corporativo de coquetelaria · imagem editada
               </figcaption>
             </figure>
@@ -344,7 +346,7 @@ function MentoriaPage() {
             return (
               <li key={card.title} className="rounded-sm border border-ink/15 bg-white/60 p-5">
                 <Icon aria-hidden="true" className="mb-4 size-6 text-[#77530f]" />
-                <h3 className="text-lg font-semibold">{card.title}</h3>
+                <h3 className="text-xl font-semibold">{card.title}</h3>
                 <p className="mt-2 leading-relaxed text-ink/80">{card.description}</p>
               </li>
             );
@@ -360,11 +362,11 @@ function MentoriaPage() {
           <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-bone/80">
             {invitation.description}
           </p>
-          <p className="mx-auto mt-4 max-w-2xl leading-relaxed text-bone/80">{invitation.note}</p>
+          <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-bone/80">{invitation.note}</p>
           <div className="mt-7">
             <ApplicationButton />
           </div>
-          <p className="mt-5 text-sm text-bone/75">{invitation.footer}</p>
+          <p className="mt-5 text-base leading-relaxed text-bone/75">{invitation.footer}</p>
         </div>
       </section>
     </article>
