@@ -5,14 +5,14 @@ export const mentoria = {
       "Aprenda a criar e vender projetos de consultoria para bares e restaurantes por R$ 5 mil ou mais.",
     subtitle:
       "Transforme sua experiência profissional em um negócio próprio. Aprenda a estruturar, executar, divulgar e comercializar seus serviços de consultoria, mesmo que ainda não tenha experiência como consultor.",
-    note: "Exclusiva para bartenders e profissionais de bar com pelo menos 3 anos de experiência.",
+    note: "Exclusiva para bartenders e profissionais de bar que já trabalham na área e têm experiência prática em coquetelaria.",
     cta: "QUERO ME CANDIDATAR À MENTORIA",
   },
   audience: {
     title:
       "Você já domina a coquetelaria. Agora é hora de aprender a transformar seu conhecimento em um negócio.",
     paragraphs: [
-      "A Mentoria Bartender Consultor foi desenvolvida para bartenders e profissionais de bar com pelo menos 3 anos de experiência que desejam dar um novo passo na carreira.",
+      "A Mentoria Bartender Consultor foi desenvolvida para bartenders e profissionais de bar que já atuam na área, têm experiência prática em coquetelaria e desejam dar um novo passo na carreira, independentemente do tempo de atuação.",
       "É para quem já possui conhecimento técnico, mas ainda não sabe como transformar essa experiência em um serviço de consultoria para bares e restaurantes.",
       "Durante a mentoria, você aprenderá a organizar seus conhecimentos, desenvolver propostas profissionais, estruturar seus serviços, conquistar oportunidades comerciais e apresentar seus projetos a potenciais clientes.",
       "**Você não precisa ter experiência anterior como consultor. Precisa ter experiência na área e disposição para construir seu próprio negócio.**",
@@ -133,7 +133,7 @@ export const mentoria = {
   invitation: {
     title: "Você está pronto para transformar sua experiência em um negócio de consultoria?",
     description:
-      "Se você trabalha profissionalmente na área de bares e coquetelaria há pelo menos 3 anos e deseja aprender a criar e comercializar seus próprios serviços de consultoria, candidate-se à Mentoria Bartender Consultor.",
+      "Se você já trabalha profissionalmente na área de bares, tem experiência prática em coquetelaria e deseja aprender a criar e comercializar seus próprios serviços de consultoria, candidate-se à Mentoria Bartender Consultor.",
     note: "As aplicações serão analisadas para identificar profissionais com perfil alinhado ao programa.",
     footer: "O preenchimento do formulário não garante a participação na mentoria.",
   },
