@@ -39,7 +39,7 @@ function LinksPage() {
           Do balcão ao seu próprio negócio.
         </h1>
 
-        <nav aria-label="Mentoria e cursos" className="mt-8 grid gap-3">
+        <nav aria-label="Mentoria, consultoria e cursos" className="mt-8 grid gap-3">
           <LuxButton
             asChild
             size="lg"
@@ -56,8 +56,19 @@ function LinksPage() {
             size="lg"
             className="h-auto min-h-14 justify-between px-4 py-3 text-left whitespace-normal"
           >
+            <a href="https://luxbar-consultoria-treinamento.observantsequoia32.chatgpt.site">
+              Consultoria de Bar
+              <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
+            </a>
+          </LuxButton>
+          <LuxButton
+            asChild
+            variant="outline"
+            size="lg"
+            className="h-auto min-h-14 justify-between px-4 py-3 text-left whitespace-normal"
+          >
             <Link to="/cursos">
-              Conheça nossos cursos presenciais
+              Cursos Presenciais
               <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
             </Link>
           </LuxButton>
