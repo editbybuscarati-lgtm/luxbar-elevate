@@ -56,7 +56,7 @@ export function LeadForm({
       const res = await submitLead({
         data: { nome: nome.trim(), whatsapp: digitos, curso, origem },
       });
-      if (!res?.ok) { setErro(`Diagnóstico: e-mail=${res?.email ?? "sem resposta"}, kommo=${res?.kommo ?? "sem resposta"}`); setEstado("erro"); return; }
+      if (!res?.ok) { setEstado("erro"); return; }
       setEstado("ok");
       trackEvent("form_submit", { curso, origem });
       trackEvent("generate_lead", { curso, origem });
