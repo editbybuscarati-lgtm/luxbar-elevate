@@ -6,6 +6,7 @@ import { LuxButton } from "@/components/lux/Button";
 import { VerticalVideo } from "@/components/lux/VerticalVideo";
 import { LeadForm } from "@/components/lux/LeadForm";
 import { TestimonialGrid } from "@/components/lux/Testimonials";
+import { photos } from "@/data/photos";
 import { site, trackEvent, whatsappLink } from "@/data/site";
 /** Landing /cursos-de-bartender — mesmo layout/identidade da mentoria:
  * fundo preto, dourado #f5cc68, botões amarelos/dourados, Archivo + Manrope,
@@ -26,9 +27,9 @@ type Curso = { id: string; nome: string; carga: string; turma?: string; resumo: 
 const CURSOS: Curso[] = [
   { id: "bartender-iniciante", nome: "Bartender Iniciante", carga: "15h", turma: "Turmas reduzidas", resumo: "Para quem está começando do zero ou quer entrar no mercado: base completa de bar, com prática desde a primeira aula.", itens: ["História e fundamentos da coquetelaria", "Utensílios, dosagem e técnicas de preparo", "Coquetéis clássicos mais pedidos", "Postura, atendimento e rotina de bar"], youtubeId: "cqQEq13GYWI", videoTitulo: "Curso Bartender Iniciante — LuxBar" },
   { id: "mixologia", nome: "Mixologia", carga: "40h", turma: "Turma de até 10 alunos", resumo: "Formação completa para quem quer dominar a criação de drinks e trabalhar com carta autoral, com acompanhamento próximo em turma pequena.", itens: ["Destilados, licores e construção de sabor", "Xaropes, infusões e preparos autorais", "Criação e precificação de carta de drinks", "Prática intensiva atrás do balcão"], youtubeId: "bkDtsVTPURE", videoTitulo: "Curso de Mixologia — LuxBar" },
-  { id: "bartender-intensivo", nome: "Bartender Intensivo", carga: "8h", turma: "Imersão prática", resumo: "Um dia de imersão para quem já tem noção de bar e quer acelerar técnica, velocidade e repertório.", itens: ["Técnicas avançadas de preparo", "Velocidade e organização da estação", "Clássicos e variações contemporâneas", "Correção individual de execução"], videoSrc: "/assets/video-009.mp4", poster: "/assets/galeria-pratica-04.jpg", videoTitulo: "Bartender Intensivo — LuxBar" },
+  { id: "bartender-intensivo", nome: "Bartender Intensivo", carga: "8h", turma: "Imersão prática", resumo: "Um dia de imersão para quem já tem noção de bar e quer acelerar técnica, velocidade e repertório.", itens: ["Técnicas avançadas de preparo", "Velocidade e organização da estação", "Clássicos e variações contemporâneas", "Correção individual de execução"], videoSrc: "/assets/video-009.mp4", poster: photos.balcao1.src, videoTitulo: "Bartender Intensivo — LuxBar" },
   { id: "curso-particular", nome: "Curso Particular", carga: "Sob medida", turma: "Individual ou dupla", resumo: "Conteúdo montado para o seu objetivo: entrar no mercado, montar o bar em casa ou se preparar para uma vaga específica.", itens: ["Roteiro personalizado", "Horários combinados com você", "Atenção total do instrutor", "Prática nos drinks que você escolher"], youtubeId: "nXD34PuVfXM", videoTitulo: "Curso Particular — LuxBar" },
-  { id: "working-flair", nome: "Working Flair", carga: "Prática de balcão", turma: "Turmas reduzidas", resumo: "Os movimentos de flair que funcionam no trabalho real: show para o cliente sem perder velocidade nem quebrar garrafa.", itens: ["Movimentos básicos e intermediários", "Flair aplicado ao serviço", "Segurança e controle de garrafa", "Sequências para o balcão"], videoSrc: "/assets/video-006.mp4", poster: "/assets/galeria-aula-03.jpg", videoTitulo: "Working Flair — LuxBar" },
+  { id: "working-flair", nome: "Working Flair", carga: "Prática de balcão", turma: "Turmas reduzidas", resumo: "Os movimentos de flair que funcionam no trabalho real: show para o cliente sem perder velocidade nem quebrar garrafa.", itens: ["Movimentos básicos e intermediários", "Flair aplicado ao serviço", "Segurança e controle de garrafa", "Sequências para o balcão"], videoSrc: "/assets/video-006.mp4", poster: photos.balcao2.src, videoTitulo: "Working Flair — LuxBar" },
 ];
 function BotaoWhats({ curso, children }: { curso: string; children: string }) {
   return (<LuxButton asChild variant="copper" size="lg"><a href={whatsappLink(`Olá! Tenho interesse no curso ${curso}. Pode me passar datas, valores e como funciona?`)} target="_blank" rel="noreferrer" onClick={() => trackEvent("whatsapp_click", { curso, pagina: "landing-cursos" })}><MessageCircle className="h-5 w-5" aria-hidden /> {children}</a></LuxButton>);
@@ -43,7 +44,7 @@ function LandingCursos() {
         <p className="mt-4 max-w-xl text-lg leading-relaxed text-bone/80">Aprenda atrás de um bar de verdade, em turmas pequenas, com quem forma bartenders desde 2017. Do primeiro drink à carta autoral.</p>
         <div className="mt-5 flex flex-wrap gap-3"><BotaoWhats curso="de Bartender">Chamar no WhatsApp</BotaoWhats><LuxButton asChild variant="outline" size="lg"><a href="#formulario">Prefiro deixar meu contato</a></LuxButton></div>
         <p className="mt-3 flex items-center gap-2 text-sm text-bone/70"><Star className="h-4 w-4 shrink-0 fill-accent text-accent" aria-hidden /> Avaliações de alunos no Google · {ENDERECO}</p>
-      </div><VerticalVideo src="/assets/video-004.mp4" poster="/assets/galeria-aula-01.jpg" title="Conheça a LuxBar" /></div></Section>
+      </div><VerticalVideo src="/assets/video-004.mp4" poster={photos.instructor.src} title="Conheça a LuxBar" /></div></Section>
       <Section tone="dark" className={`bg-black ${SEC}`}><SectionHeader eyebrow="Cursos" title="Escolha o seu próximo passo" />
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {CURSOS.map((c) => (<a key={c.id} href={`#${c.id}`} className="rounded-2xl border border-accent/40 bg-ink p-5 transition hover:border-accent"><p className="flex items-center gap-2 font-display text-sm font-bold uppercase tracking-wide text-accent"><Clock className="h-4 w-4" aria-hidden /> {c.carga}{c.turma ? ` · ${c.turma}` : ""}</p><h2 className="mt-2 font-display text-2xl font-extrabold text-bone">{c.nome}</h2><p className="mt-2 text-sm leading-relaxed text-bone/75">{c.resumo}</p><span className="mt-3 inline-block font-display text-sm font-bold text-accent">Ver o curso ↓</span></a>))}
@@ -68,8 +69,8 @@ function LandingCursos() {
             <ul className="mt-4 space-y-2.5 text-bone/85">{["Turmas pequenas, com prática em todas as aulas", "Bar completo para treino real de serviço", "Certificado ao concluir o curso", "Orientação para entrar no mercado de trabalho"].map((t) => (<li key={t} className="flex gap-3"><span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-accent text-accent-foreground"><Check className="h-4 w-4" aria-hidden /></span>{t}</li>))}</ul>
           </div>
           <div className="grid grid-cols-2 gap-3">
-            <img src="/assets/galeria-aula-02.jpg" alt="Turma em aula prática na LuxBar" loading="lazy" className="aspect-[4/5] w-full rounded-2xl border border-accent/40 object-cover" />
-            <img src="/assets/galeria-pratica-01.jpg" alt="Aluno praticando atrás do balcão da LuxBar" loading="lazy" className="mt-6 aspect-[4/5] w-full rounded-2xl border border-accent/40 object-cover" />
+            <img src={photos.turmaJulho1.src} alt={photos.turmaJulho1.alt} loading="lazy" className="aspect-[4/5] w-full rounded-2xl border border-accent/40 object-cover" />
+            <img src={photos.turmaAgosto.src} alt={photos.turmaAgosto.alt} loading="lazy" className="mt-6 aspect-[4/5] w-full rounded-2xl border border-accent/40 object-cover" />
           </div>
         </div>
         <div className="mt-8">
