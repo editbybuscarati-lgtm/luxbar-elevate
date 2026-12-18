@@ -4,14 +4,15 @@ import { ArrowRight, Check, TrendingDown } from "lucide-react";
 import { LuxButton } from "@/components/lux/Button";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { trackEvent } from "@/data/site";
-
 /** Consultoria — conteúdo fechado com o Steeven em 17/12/2026.
  * Mesmo layout/identidade da mentoria: fundo preto, dourado #f5cc68,
- * botões amarelos/dourados, fontes Archivo (títulos) e Manrope. */
+ * botões amarelos/dourados, fontes Archivo (títulos) e Manrope,
+ * sem o botão verde flutuante do site. */
 const FORM_URL = "https://form.respondi.app/8zSFkTrf";
 const title = "Consultoria para Bares: menos custo, mais lucro | LuxBar";
 const description = "Consultoria de bar da LuxBar: padronização de doses e preparos para reduzir custo e desperdício e, com isso, aumentar o lucro da operação.";
 const GOLD = { "--accent": "#f5cc68", "--accent-foreground": "#000000" } as CSSProperties;
+const SEC = "!py-9 sm:!py-16";
 export const Route = createFileRoute("/consultoria")({
   head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:url", content: "/consultoria" }], links: [{ rel: "canonical", href: "/consultoria" }] }),
   component: ConsultoriaPage,
@@ -30,21 +31,22 @@ const RECEBE = ["Diagnóstico da operação do bar: onde o custo está vazando",
 function ConsultoriaPage() {
   return (
     <main style={GOLD} className="bg-black font-sans text-bone">
-      <Section tone="dark" className="bg-black pt-12 sm:pt-20">
+      <style>{`a[href*="wa.me"].fixed{display:none!important}`}</style>
+      <Section tone="dark" className={`bg-black ${SEC} !pt-8 sm:!pt-20`}>
         <p className="font-display text-xs font-bold uppercase tracking-[0.3em] text-accent">Consultoria de bar · LuxBar</p>
         <h1 className="mt-4 max-w-3xl font-display text-4xl font-extrabold leading-[1.05] text-bone sm:text-5xl">Seu bar não precisa vender mais. Precisa <span className="text-accent">gastar menos</span> para lucrar mais.</h1>
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-bone/80">A consultoria da LuxBar reduz o custo da sua operação com padronização de doses, preparos e fichas técnicas. Com custo menor e padrão consistente, o lucro aumenta — sem promessa milagrosa, com conta feita drink a drink.</p>
-        <div className="mt-7"><Cta /></div>
+        <div className="mt-6"><Cta /></div>
         <p className="mt-4 text-sm text-bone/60">Mais de 20 anos de experiência em bares, eventos e formação de bartenders.</p>
       </Section>
-      <Section tone="dark" className="bg-ink">
+      <Section tone="dark" className={`bg-ink ${SEC}`}>
         <SectionHeader eyebrow="Você se reconhece?" title="Os erros que comem o lucro do bar" />
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {ERROS.map((e) => (<article key={e.titulo} className="rounded-2xl border border-accent/40 bg-black p-5"><h2 className="font-display text-xl font-extrabold text-accent">{e.titulo}</h2><p className="mt-2 text-sm leading-relaxed text-bone/80">{e.texto}</p></article>))}
           <article className="flex flex-col justify-center rounded-2xl border border-accent bg-accent/10 p-5"><p className="font-display text-xl font-extrabold text-bone">Reconheceu algum?</p><p className="mt-2 text-sm text-bone/80">É exatamente aí que a consultoria entra.</p><div className="mt-4"><Cta>Quero corrigir isso</Cta></div></article>
         </div>
       </Section>
-      <Section tone="dark" className="bg-black">
+      <Section tone="dark" className={`bg-black ${SEC}`}>
         <div className="rounded-3xl border border-accent/60 bg-ink p-6 text-center sm:p-10">
           <TrendingDown className="mx-auto h-10 w-10 text-accent" aria-hidden />
           <p className="mt-4 font-display text-sm font-bold uppercase tracking-[0.25em] text-accent">Exemplo do que o desperdício custa</p>
@@ -53,15 +55,15 @@ function ConsultoriaPage() {
           <div className="mt-6"><Cta>Quero fazer essa conta no meu bar</Cta></div>
         </div>
       </Section>
-      <Section tone="dark" className="bg-ink">
+      <Section tone="dark" className={`bg-ink ${SEC}`}>
         <SectionHeader eyebrow="O que você recebe" title="Padronização que aparece no caixa" />
-        <ul className="mt-8 grid gap-4 sm:grid-cols-2">{RECEBE.map((item) => (<li key={item} className="flex gap-3 rounded-2xl border border-accent/40 bg-black p-5 text-bone/90"><span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-accent text-accent-foreground"><Check className="h-5 w-5" aria-hidden /></span><span>{item}</span></li>))}</ul>
+        <ul className="mt-6 grid gap-4 sm:grid-cols-2">{RECEBE.map((item) => (<li key={item} className="flex gap-3 rounded-2xl border border-accent/40 bg-black p-5 text-bone/90"><span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-accent text-accent-foreground"><Check className="h-5 w-5" aria-hidden /></span><span>{item}</span></li>))}</ul>
         <p className="mt-6 max-w-3xl leading-relaxed text-bone/80">Xaropes e bitter autorais podem entrar no trabalho quando fizerem sentido para a sua casa e para a sua carta — como possibilidade avaliada caso a caso, nunca como pacote fechado.</p>
-        <div className="mt-7"><Cta /></div>
+        <div className="mt-6"><Cta /></div>
       </Section>
-      <Section tone="dark" className="bg-black pb-28 sm:pb-16">
+      <Section tone="dark" className={`bg-black ${SEC} !pb-24 sm:!pb-16`}>
         <SectionHeader eyebrow="Experiência" title="Quem já confiou na LuxBar" />
-        <div className="mt-6 grid gap-8 lg:grid-cols-2">
+        <div className="mt-6 grid gap-6 lg:grid-cols-2">
           <div className="space-y-4 leading-relaxed text-bone/80">
             <p>São mais de 20 anos de experiência atrás do balcão, em eventos e na formação de bartenders.</p>
             <p>Adidas, Kawasaki e Kaspersky contrataram o bar da LuxBar para os eventos delas, assim como a rede Accor e o escritório LBCA Advogados — com carta criada pela LuxBar e equipe levada para trabalhar no evento.</p>
