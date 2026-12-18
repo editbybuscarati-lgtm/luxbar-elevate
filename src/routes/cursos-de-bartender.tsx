@@ -115,7 +115,7 @@ const CURSOS: Curso[] = [
     waMsg: "Olá! Quero saber mais sobre o Curso de Bartender Profissional Iniciante da LuxBar.",
   },
   {
-    id: "coquetelaria-mixologia",
+    id: "mixologia",
     card: `${UP}/2026/09/Imagem-do-ChatGPT-25-de-set.-de-2026-21_32_02.png`,
     cardAlt: "Coquetelaria e Mixologia",
     titulo: "COQUETELARIA E MIXOLOGIA",
@@ -382,7 +382,7 @@ function SecaoCurso({ curso }: { curso: Curso }) {
           </p>
         ))}
         <div className="mt-7 flex justify-center">
-          <VerticalVideo videoId={curso.video} title={curso.videoTitulo} />
+          <VerticalVideo youtubeId={curso.video} title={curso.videoTitulo} />
         </div>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {curso.blocos.map((bloco) => (
@@ -447,7 +447,7 @@ function LandingCursos() {
         className="relative bg-cover bg-center"
         style={{ backgroundImage: `url(${BG_HERO})` }}
       >
-        <div className="absolute inset-0 bg-black/75" aria-hidden />
+        <div className="absolute inset-0 bg-black/55" aria-hidden />
         <div className="relative mx-auto max-w-6xl px-5 py-12 text-center sm:py-16">
           <p className="font-display text-sm font-bold uppercase tracking-[0.25em] text-[#f5cc68]">
             Escola de Bartenders
