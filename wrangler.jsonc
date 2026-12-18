@@ -2,8 +2,8 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "luxbar-elevate",
   "compatibility_date": "2026-09-08",
-  "compatibility_flags": ["nodejs_compat"],
-  "main": ".output/server/index.mjs",
+  "compatibility_flags": ["nodejs_compat", "nodejs_compat_populate_process_env"],
+  "main": ".output/server/index.mjs", "keep_vars": true, "vars": { "KOMMO_SUBDOMAIN": "luxbar", "LEAD_EMAIL_TO": "steevenluxbar@gmail.com", "LEAD_EMAIL_FROM": "LuxBar <onboarding@resend.dev>" },
   "assets": {
     "directory": ".output/public"
   },
