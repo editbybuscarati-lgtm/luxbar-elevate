@@ -164,7 +164,7 @@ function RootComponent() {
   const isStandalonePage = useRouterState({
     select: (state) =>
       state.matches.some(
-        (match) => match.routeId === "/links" || match.routeId === "/mentoria-bartender-consultor",
+        (match) => match.routeId === "/links" || match.routeId === "/mentoria-bartender-consultor", || match.routeId === "/cursos-de-bartender"
       ),
   });
 
