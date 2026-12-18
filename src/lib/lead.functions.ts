@@ -20,7 +20,7 @@ export type LeadResult = { ok: boolean; kommo: CanalStatus; email: CanalStatus }
 
 async function env(): Promise<Record<string, string | undefined>> {
   const proc = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process;
-  try { const cf = (await import(/* @vite-ignore */ "cloudflare:workers")) as { env: Record<string, string | undefined> }; return { ...(proc?.env ?? {}), ...cf.env }; } catch { return proc?.env ?? {}; }
+  try { const cf = (await import(/* @vite-ignore */ "cloudflare:workers")) as { env: Record<string, string | undefined> }; const bruto = { ...(proc?.env ?? {}), ...cf.env }; return Object.fromEntries(Object.entries(bruto).map(([k, v]) => [k, typeof v === "string" ? v.trim().replace(/^["']|["']$/g, "") : v])); } catch { return proc?.env ?? {}; }
 }
 async function postJson(url: string, body: unknown, headers: Record<string, string> = {}) {
   const res = await fetch(url, {
