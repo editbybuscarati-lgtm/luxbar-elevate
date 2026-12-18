@@ -180,3 +180,4 @@ export const submitLead = createServerFn({ method: "POST" })
     // Temporário no teste: sucesso só com os dois canais, para o diagnóstico mostrar o erro.
     return { ok: kommo === "sent" && email === "sent", kommo, email };
   });
+// Novo deploy da prévia após correção do token do Kommo.
