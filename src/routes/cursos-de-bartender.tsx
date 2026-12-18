@@ -590,7 +590,7 @@ function LandingCursos() {
             {GALERIA.map((foto) => (
               <a key={foto} href={`${UP}/2025/03/${foto}`} target="_blank" rel="noreferrer">
                 <img
-                  src={`${UP}/2025/03/${foto.replace(".jpeg", "-150x150.jpeg")}`}
+                  src={`${UP}/2025/03/${foto.replace(".jpeg", "-150x150.jpeg")}`} onError={(e) => { const i = e.currentTarget; if (!i.dataset.fallback) { i.dataset.fallback = "1"; i.src = `${UP}/2025/03/${foto}`; } }}
                   alt=""
                   loading="lazy"
                   className="aspect-square w-full rounded-xl border border-[#f5cc68]/30 object-cover"
