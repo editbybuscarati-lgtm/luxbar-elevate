@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { LuxButton } from "@/components/lux/Button";
 
@@ -45,10 +45,10 @@ function LinksPage() {
             size="lg"
             className="h-auto min-h-14 justify-between px-4 py-3 text-left whitespace-normal"
           >
-            <Link to="/mentoria-bartender-consultor">
+            <a href="https://luxbar.com.br/mentoria-bartender-consultor">
               Mentoria Bartender Consultor
               <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
-            </Link>
+            </a>
           </LuxButton>
           <LuxButton
             asChild
@@ -56,7 +56,7 @@ function LinksPage() {
             size="lg"
             className="h-auto min-h-14 justify-between px-4 py-3 text-left whitespace-normal"
           >
-            <a href="https://luxbar-consultoria-treinamento.observantsequoia32.chatgpt.site">
+            <a href="https://luxbar.com.br/consultoria-de-bar">
               Consultoria de Bar
               <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
             </a>
@@ -67,10 +67,10 @@ function LinksPage() {
             size="lg"
             className="h-auto min-h-14 justify-between px-4 py-3 text-left whitespace-normal"
           >
-            <Link to="/cursos">
+            <a href="https://luxbar.com.br/cursos">
               Cursos Presenciais
               <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
-            </Link>
+            </a>
           </LuxButton>
         </nav>
       </section>
