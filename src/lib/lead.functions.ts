@@ -1,4 +1,4 @@
-import { createServerFn } from "@tanstack/react-start"; import { env as cloudflareEnv } from "cloudflare:workers";
+import { createServerFn } from "@tanstack/react-start";
 
 /**
  * Envio do formulário curto da landing /cursos-de-bartender.
@@ -18,9 +18,9 @@ export type LeadInput = {
 type CanalStatus = "sent" | "not_configured" | "error";
 export type LeadResult = { ok: boolean; kommo: CanalStatus; email: CanalStatus };
 
-function env(): Record<string, string | undefined> {
+async function env(): Promise<Record<string, string | undefined>> {
   const proc = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process;
-  return { ...(proc?.env ?? {}), ...(cloudflareEnv as Record<string, string | undefined>) };
+  try { const cf = (await import(/* @vite-ignore */ "cloudflare:workers")) as { env: Record<string, string | undefined> }; return { ...(proc?.env ?? {}), ...cf.env }; } catch { return proc?.env ?? {}; }
 }
 async function postJson(url: string, body: unknown, headers: Record<string, string> = {}) {
   const res = await fetch(url, {
@@ -93,7 +93,7 @@ export const submitLead = createServerFn({ method: "POST" })
       return { ok: false, kommo: "error", email: "error" };
     }
     const lead: LeadInput = { nome, whatsapp, curso, pagina: data.pagina, utm: data.utm };
-    const e = env();
+    const e = await env();
     const [kommo, email] = await Promise.all([enviarKommo(lead, e), enviarEmail(lead, e)]);
     return { ok: kommo === "sent" || email === "sent", kommo, email };
   });
