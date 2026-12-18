@@ -15,7 +15,7 @@ export type LeadInput = {
   utm?: Record<string, string>;
   website?: string;
 };
-type CanalStatus = "sent" | "not_configured" | "error";
+type CanalStatus = string;
 export type LeadResult = { ok: boolean; kommo: CanalStatus; email: CanalStatus };
 
 async function env(): Promise<Record<string, string | undefined>> {
@@ -56,7 +56,7 @@ async function enviarKommo(lead: LeadInput, e: Record<string, string | undefined
       return "sent";
     }
     return "not_configured";
-  } catch { return "error"; }
+  } catch (err) { return `error:${err instanceof Error ? err.message : "desconhecido"}`; }
 }
 async function enviarEmail(lead: LeadInput, e: Record<string, string | undefined>): Promise<CanalStatus> {
   const texto = [
@@ -80,7 +80,7 @@ async function enviarEmail(lead: LeadInput, e: Record<string, string | undefined
       return "sent";
     }
     return "not_configured";
-  } catch { return "error"; }
+  } catch (err) { return `error:${err instanceof Error ? err.message : "desconhecido"}`; }
 }
 export const submitLead = createServerFn({ method: "POST" })
   .inputValidator((data: LeadInput) => data)
