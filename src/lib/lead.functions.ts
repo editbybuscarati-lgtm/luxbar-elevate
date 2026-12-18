@@ -97,3 +97,4 @@ export const submitLead = createServerFn({ method: "POST" })
     const [kommo, email] = await Promise.all([enviarKommo(lead, e), enviarEmail(lead, e)]);
     return { ok: kommo === "sent" || email === "sent", kommo, email };
   });
+// Novo deploy da prévia após correção da chave do Resend.
