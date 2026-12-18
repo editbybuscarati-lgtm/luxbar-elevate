@@ -1,4 +1,4 @@
-import { createServerFn } from "@tanstack/react-start";
+import { createServerFn } from "@tanstack/react-start"; import { env as cloudflareEnv } from "cloudflare:workers";
 
 /**
  * Envio do formulário curto da landing /cursos-de-bartender.
@@ -20,7 +20,7 @@ export type LeadResult = { ok: boolean; kommo: CanalStatus; email: CanalStatus }
 
 function env(): Record<string, string | undefined> {
   const proc = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process;
-  return proc?.env ?? {};
+  return { ...(proc?.env ?? {}), ...(cloudflareEnv as Record<string, string | undefined>) };
 }
 async function postJson(url: string, body: unknown, headers: Record<string, string> = {}) {
   const res = await fetch(url, {
