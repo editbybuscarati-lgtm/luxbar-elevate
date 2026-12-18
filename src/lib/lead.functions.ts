@@ -98,3 +98,4 @@ export const submitLead = createServerFn({ method: "POST" })
     return { ok: kommo === "sent" || email === "sent", kommo, email };
   });
 // Novo deploy da prévia após correção da chave do Resend.
+// Novo deploy da prévia após cadastro do token do Kommo.
