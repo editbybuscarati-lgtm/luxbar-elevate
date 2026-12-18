@@ -55,7 +55,7 @@ type Curso = {
   titulo: string;
   subtitulo: string;
   descricao: string;
-  video: string;
+  video: string; capa?: string;
   blocos: Bloco[];
   ctaTitulo: string;
   ctaTexto: string[];
@@ -70,7 +70,7 @@ const CURSOS: Curso[] = [
     subtitulo: "FORMAÇÃO PROFISSIONAL",
     descricao:
       "Formação presencial para quem quer aprender bartender do zero e começar a trabalhar com segurança, técnica e prática.",
-    video: "cqQEq13GYWI",
+    video: "cqQEq13GYWI", capa: "https://i.ytimg.com/vi/cqQEq13GYWI/oar3.jpg",
     blocos: [
       {
         titulo: "O que você vai aprender",
@@ -119,7 +119,7 @@ const CURSOS: Curso[] = [
     subtitulo: "FORMAÇÃO DE BARTENDER",
     descricao:
       "Uma formação completa para iniciantes e profissionais da área, que aborda desde os fundamentos do trabalho do bartender e as técnicas da coquetelaria clássica até técnicas avançadas de mixologia, mixologia molecular, criação de drinks e gestão de bar.",
-    video: "bkDtsVTPURE",
+    video: "bkDtsVTPURE", capa: "https://i.ytimg.com/vi/bkDtsVTPURE/oar1.jpg",
     blocos: [
       {
         titulo: "O QUE VOCÊ VAI APRENDER",
@@ -173,7 +173,7 @@ const CURSOS: Curso[] = [
     subtitulo: "FORMAÇÃO INTENSIVA",
     descricao:
       "Formação presencial e intensiva para quem quer aprender os fundamentos da profissão em um único dia, com uma experiência prática e objetiva. Ideal tanto para quem deseja começar na área quanto para quem busca aprender coquetelaria por hobby.",
-    video: "0-LKvVTg8Kw",
+    video: "0-LKvVTg8Kw", capa: "https://i.ytimg.com/vi/0-LKvVTg8Kw/oar3.jpg",
     blocos: [
       {
         titulo: "O QUE VOCÊ VAI APRENDER",
@@ -208,7 +208,7 @@ const CURSOS: Curso[] = [
     subtitulo: "TREINAMENTO PERSONALIZADO",
     descricao:
       "Um treinamento exclusivo e personalizado, desenvolvido de acordo com o objetivo e a necessidade de cada aluno ou empresa. O conteúdo, a carga horária e o formato do treinamento são definidos de forma personalizada, permitindo trabalhar desde fundamentos da coquetelaria até técnicas específicas e conteúdos avançados.",
-    video: "nXD34PuVfXM",
+    video: "nXD34PuVfXM", capa: "https://i.ytimg.com/vi/nXD34PuVfXM/oar3.jpg",
     blocos: [
       {
         titulo: "UM TREINAMENTO FEITO PARA O SEU OBJETIVO",
@@ -374,7 +374,7 @@ function SecaoCurso({ curso }: { curso: Curso }) {
           {curso.descricao}
         </p>
         <div className="mt-7 flex justify-center">
-          <VerticalVideo youtubeId={curso.video} title="" />
+          <VerticalVideo youtubeId={curso.video} poster={curso.capa} title="" />
         </div>
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {curso.blocos.map((bloco) => (
