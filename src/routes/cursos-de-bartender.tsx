@@ -455,7 +455,7 @@ function LandingCursos() {
             </div>
           </div>
           <div className="flex justify-center">
-            <VerticalVideo youtubeId="AlBxiyquSCg" title="" />
+            <VerticalVideo youtubeId="AlBxiyquSCg" poster="https://i.ytimg.com/vi/AlBxiyquSCg/oar1.jpg" title="" />
           </div>
         </div>
       </section>
