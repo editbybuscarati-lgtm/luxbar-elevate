@@ -101,7 +101,7 @@ const CURSOS: Curso[] = [
         titulo: "Como funciona",
         itens: [
           ["15 horas de formação", "Carga horária total do curso."],
-          ["Presencial em São Paulo", "Aulas na sede da LuxBar, na Vila Mariana."],
+          ["Presencial em São Paulo", "Aulas na sede da LuxBar, no Tatuapé, perto do metrô Tatuapé."],
           ["Turmas reduzidas", "Acompanhamento próximo de cada aluno."],
           ["Aulas práticas", "Você coloca a mão na massa desde a primeira aula."],
           ["Horários flexíveis", "Turmas em diferentes dias e horários."],
@@ -457,7 +457,7 @@ function LandingCursos() {
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-white/85">
             Aprenda com quem vive o bar: formação presencial, prática real em bar
-            profissional e turmas reduzidas na Vila Mariana, em São Paulo.
+            profissional e turmas reduzidas no Tatuapé, em São Paulo, perto do metrô Tatuapé.
           </p>
           <div className="mt-7">
             <BotaoWhats href={WA_GERAL}>Tire suas dúvidas</BotaoWhats>
@@ -664,14 +664,14 @@ function LandingCursos() {
               <MapPin className="mx-auto h-6 w-6 text-[#f5cc68]" aria-hidden />
               <span className="mt-2 block font-display font-bold uppercase">Endereço</span>
               <span className="mt-1 block text-white/75">
-                Rua Vergueiro, 2407 - Vila Mariana, São Paulo - SP
+                Rua Martin Soares, 135 - Tatuapé, São Paulo - SP · perto do metrô Tatuapé
               </span>
             </div>
           </div>
           <div className="mx-auto mt-6 max-w-4xl overflow-hidden rounded-2xl border border-[#f5cc68]/50">
             <iframe
-              src="https://www.google.com/maps?q=Rua+Vergueiro,+2407+-+Vila+Mariana,+S%C3%A3o+Paulo+-+SP&output=embed"
-              title="Mapa da LuxBar - Rua Vergueiro, 2407, Vila Mariana, São Paulo"
+              src="https://www.google.com/maps?q=Rua+Martin+Soares,+135+-+Tatuap%C3%A9,+S%C3%A3o+Paulo+-+SP&output=embed"
+              title="Mapa da LuxBar - Rua Martin Soares, 135, Tatuapé, São Paulo"
               className="h-72 w-full grayscale"
               loading="lazy"
             />
