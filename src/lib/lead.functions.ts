@@ -90,7 +90,7 @@ async function enviarKommo(
             form_name: "Formulário landing de cursos",
             form_page: lead.pagina || "landing-cursos",
             form_sent_at: agora,
-            form_origin: "luxbar.com.br/cursos-de-bartender",
+            
           },
           _embedded: {
             leads: [
