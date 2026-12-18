@@ -5,23 +5,23 @@ export const mentoria = {
       "Aprenda a criar e vender projetos de consultoria para bares e restaurantes por R$ 5 mil ou mais.",
     subtitle:
       "Transforme sua experiência profissional em um negócio próprio. Aprenda a estruturar, executar, divulgar e comercializar seus serviços de consultoria, mesmo que ainda não tenha experiência como consultor.",
-    note: "Exclusiva para bartenders e profissionais de bar que já trabalham na área e têm experiência prática em coquetelaria.",
+    note: "Para bartenders que querem oferecer consultoria a bares e restaurantes, independentemente do tempo de atuação.",
     cta: "QUERO ME CANDIDATAR À MENTORIA",
   },
   audience: {
     title:
       "Você já domina a coquetelaria. Agora é hora de aprender a transformar seu conhecimento em um negócio.",
     paragraphs: [
-      "A Mentoria Bartender Consultor foi desenvolvida para bartenders e profissionais de bar que já atuam na área, têm experiência prática em coquetelaria e desejam dar um novo passo na carreira, independentemente do tempo de atuação.",
-      "É para quem já possui conhecimento técnico, mas ainda não sabe como transformar essa experiência em um serviço de consultoria para bares e restaurantes.",
+      "A Mentoria Bartender Consultor foi desenvolvida para bartenders e profissionais de bar que desejam dar um novo passo na carreira, independentemente do tempo de atuação.",
+      "É para quem quer transformar o que aprende no bar em um serviço de consultoria para bares e restaurantes.",
       "Durante a mentoria, você aprenderá a organizar seus conhecimentos, desenvolver propostas profissionais, estruturar seus serviços, conquistar oportunidades comerciais e apresentar seus projetos a potenciais clientes.",
-      "**Você não precisa ter experiência anterior como consultor. Precisa ter experiência na área e disposição para construir seu próprio negócio.**",
+      "**Você pode começar na consultoria em qualquer fase da sua carreira de bartender.**",
     ],
   },
   curriculum: {
     title: "Da experiência no bar ao seu próprio negócio de consultoria",
     description:
-      "A Mentoria Bartender Consultor foi desenvolvida para ensinar profissionais experientes a transformar seu conhecimento em serviços de consultoria para bares e restaurantes. Durante o programa, você aprenderá a desenvolver seus projetos, executar os serviços, divulgar seu trabalho e apresentar propostas comerciais.",
+      "A Mentoria Bartender Consultor foi desenvolvida para ensinar bartenders a transformar seu conhecimento em serviços de consultoria para bares e restaurantes. Durante o programa, você aprenderá a desenvolver seus projetos, executar os serviços, divulgar seu trabalho e apresentar propostas comerciais.",
     summary: [
       {
         title: "Estruturar",
@@ -76,8 +76,8 @@ export const mentoria = {
       "Também percebi que muitos bartenders possuem excelente conhecimento técnico, mas não sabem como transformar essa experiência em um serviço de consultoria que possam oferecer ao mercado.",
       "Foi a partir dessa percepção que comecei a desenvolver a **Mentoria Bartender Consultor**.",
       "Meu objetivo é compartilhar os conhecimentos e as experiências que adquiri ao longo da minha trajetória, ensinando profissionais a estruturar, executar, divulgar e comercializar seus próprios projetos de consultoria para bares e restaurantes.",
-      "Quero ajudar bartenders experientes a ampliar suas possibilidades profissionais e aprender a construir seu próprio negócio de consultoria.",
-      "**Se você já possui experiência na área e deseja dar esse próximo passo na carreira, essa mentoria foi desenvolvida para você.**",
+      "Quero ajudar bartenders a ampliar suas possibilidades profissionais e aprender a construir seu próprio negócio de consultoria.",
+      "**Se você deseja dar esse próximo passo na carreira, essa mentoria foi desenvolvida para você.**",
     ],
     experienceTitle: "Experiência que vai além da sala de aula",
     experienceDescription:
@@ -100,7 +100,7 @@ export const mentoria = {
   format: {
     title: "12 meses de aprendizado, prática e acompanhamento",
     description:
-      "A Mentoria Bartender Consultor foi desenvolvida para ajudar profissionais experientes a transformar seu conhecimento em um negócio de consultoria para bares e restaurantes.",
+      "A Mentoria Bartender Consultor foi desenvolvida para ajudar bartenders a transformar seu conhecimento em um negócio de consultoria para bares e restaurantes.",
     cards: [
       {
         title: "12 meses de mentoria",
@@ -133,7 +133,7 @@ export const mentoria = {
   invitation: {
     title: "Você está pronto para transformar sua experiência em um negócio de consultoria?",
     description:
-      "Se você já trabalha profissionalmente na área de bares, tem experiência prática em coquetelaria e deseja aprender a criar e comercializar seus próprios serviços de consultoria, candidate-se à Mentoria Bartender Consultor.",
+      "Se você é bartender e deseja aprender a criar e comercializar seus próprios serviços de consultoria, candidate-se à Mentoria Bartender Consultor.",
     note: "As aplicações serão analisadas para identificar profissionais com perfil alinhado ao programa.",
     footer: "O preenchimento do formulário não garante a participação na mentoria.",
   },
