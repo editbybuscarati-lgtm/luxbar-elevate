@@ -176,9 +176,7 @@ export const submitLead = createServerFn({ method: "POST" })
       whatsapp: digitos.startsWith("55") ? `+${digitos}` : `+55${digitos}`,
     };
     const e = await env();
-    const [kommo, email] = await Promise.all([enviarKommo(lead, e), enviarEmail(lead, e)]);
-    // Temporário no teste: sucesso só com os dois canais, para o diagnóstico mostrar o erro.
-    return { ok: kommo === "sent" && email === "sent", kommo, email };
+    const [kommo, email] = await Promise.all([enviarKommo(lead, e), enviarEmail(lead, e)]);    return { ok: kommo === "sent" || email === "sent", kommo, email };
   });
 // Novo deploy da prévia após correção do token do Kommo.
 // Novo deploy da prévia após cadastro do token do Kommo.
