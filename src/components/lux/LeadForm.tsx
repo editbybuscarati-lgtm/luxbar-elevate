@@ -147,7 +147,7 @@ export function LeadForm({
       {erro ? <p className="text-sm font-semibold text-red-300">{erro}</p> : null}
       {estado === "erro" ? (
         <p className="text-sm font-semibold text-red-300">
-          Não conseguimos enviar agora. Tente de novo ou fale direto no WhatsApp.
+          Não conseguimos enviar agora. Tente de novo ou <a href={whatsappLink(`Olá! Sou ${nome}. Tenho interesse no curso ${curso} e gostaria de receber mais informações.`)} target="_blank" rel="noreferrer" className="font-bold text-[#f5cc68] underline">fale direto no WhatsApp</a>.
         </p>
       ) : null}
       <button
