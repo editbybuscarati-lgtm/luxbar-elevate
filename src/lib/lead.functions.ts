@@ -28,7 +28,7 @@ async function postJson(url: string, body: unknown, headers: Record<string, stri
     headers: { "Content-Type": "application/json", ...headers },
     body: JSON.stringify(body),
   });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  if (!res.ok) throw new Error(`HTTP ${res.status} ${(await res.text()).slice(0, 180)}`);
 }
 async function enviarKommo(lead: LeadInput, e: Record<string, string | undefined>): Promise<CanalStatus> {
   try {
