@@ -5,7 +5,7 @@ import { createServerFn } from "@tanstack/react-start";
  * Nenhuma credencial fica no código. Configurar nos secrets do ambiente:
  * Kommo: KOMMO_WEBHOOK_URL, ou KOMMO_SUBDOMAIN + KOMMO_ACCESS_TOKEN
  *        (opcionais: KOMMO_PIPELINE_ID, KOMMO_STATUS_ID).
- * E-mail: LEAD_EMAIL_WEBHOOK_URL, ou RESEND_API_KEY + LEAD_EMAIL_TO + LEAD_EMAIL_FROM. * Secrets no Cloudflare (Worker luxbar-elevate), Production e Previews.
+ * E-mail: LEAD_EMAIL_WEBHOOK_URL, ou RESEND_API_KEY + LEAD_EMAIL_TO + LEAD_EMAIL_FROM. * Secrets no Cloudflare (Worker luxbar-elevate), Production e Previews. Reteste após cadastro da chave do Resend.
  */
 export type LeadInput = {
   nome: string;
