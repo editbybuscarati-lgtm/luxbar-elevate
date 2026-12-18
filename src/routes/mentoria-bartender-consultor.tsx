@@ -74,6 +74,7 @@ function ReviewCarousel() {
       className="mt-8 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
       opts={{
         align: "start",
+        loop: true,
         breakpoints: { "(prefers-reduced-motion: reduce)": { duration: 0 } },
       }}
     >
@@ -97,13 +98,9 @@ function ReviewCarousel() {
                 className="h-auto w-full"
               />
               <figcaption className="border-t border-ink/10 px-4 py-4 text-base leading-relaxed sm:px-5">
-                <details>
-                  <summary className="cursor-pointer font-semibold focus-visible:outline-2 focus-visible:outline-offset-2">
-                    Ler avaliação de {review.name}
-                  </summary>
-                  <p className="mt-3 font-semibold">5 de 5 estrelas no Google</p>
-                  <blockquote className="mt-2">{review.text}</blockquote>
-                </details>
+                <p className="font-semibold">{review.name}</p>
+                <p>5 de 5 estrelas no Google</p>
+                <blockquote className="mt-2 break-words">{review.text}</blockquote>
               </figcaption>
             </figure>
           </CarouselItem>
@@ -160,7 +157,7 @@ function MentoriaPage() {
             width={864}
             height={1536}
             fetchPriority="high"
-            className="mx-auto aspect-[3/4] w-full max-w-lg rounded-sm object-cover object-[center_34%] lg:max-w-none"
+            className="mx-auto h-auto w-full max-w-lg rounded-sm object-contain lg:max-w-none"
           />
         </div>
       </section>
@@ -196,6 +193,7 @@ function MentoriaPage() {
             Aula prática de coquetelaria na LuxBar
           </figcaption>
         </figure>
+        <div className="lg:col-span-2"><ApplicationButton /></div>
       </section>
 
       <section aria-labelledby="mentoria-conteudo" className="bg-[#171714] text-bone">
@@ -227,6 +225,7 @@ function MentoriaPage() {
               </li>
             ))}
           </ul>
+          <div className="mt-7"><ApplicationButton /></div>
         </div>
       </section>
 
@@ -295,7 +294,7 @@ function MentoriaPage() {
             <figure>
               <img
                 src={`${assets}/fotos/05-workshop-versao-aprovada.webp`}
-                alt="Imagem editada de Steeven Wells de blazer azul conduzindo um workshop de coquetelaria"
+                alt="Steeven Wells de blazer azul conduzindo um workshop de coquetelaria"
                 width={1672}
                 height={941}
                 loading="lazy"
@@ -303,7 +302,7 @@ function MentoriaPage() {
                 className="h-auto w-full rounded-sm"
               />
               <figcaption className="mt-2 text-sm leading-relaxed text-ink/70">
-                Workshop corporativo de coquetelaria · imagem editada
+                Workshop corporativo de coquetelaria
               </figcaption>
             </figure>
           </div>
@@ -317,6 +316,7 @@ function MentoriaPage() {
               </li>
             ))}
           </ul>
+          <div className="mt-7"><ApplicationButton /></div>
         </div>
       </section>
 
@@ -332,6 +332,7 @@ function MentoriaPage() {
             {reviews.description}
           </p>
           <ReviewCarousel />
+          <div className="mt-7"><ApplicationButton /></div>
         </div>
       </section>
 
@@ -352,6 +353,7 @@ function MentoriaPage() {
             );
           })}
         </ul>
+        <div className="mt-7"><ApplicationButton /></div>
       </section>
 
       <section aria-labelledby="mentoria-candidatura" className="bg-[#171714] text-bone">
@@ -369,6 +371,16 @@ function MentoriaPage() {
           <p className="mt-5 text-base leading-relaxed text-bone/75">{invitation.footer}</p>
         </div>
       </section>
+      <footer className="bg-[#171714] px-5 py-8 pb-[calc(6rem+env(safe-area-inset-bottom))] text-bone md:pb-8">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-7 gap-y-3">
+          <strong>LuxBar</strong>
+          <a className="underline" href="https://wa.me/5511913603811">WhatsApp (11) 91360-3811</a>
+          <a className="underline" href="mailto:steevenluxbar@gmail.com">steevenluxbar@gmail.com</a>
+        </div>
+      </footer>
+      <div className="fixed inset-x-0 bottom-0 z-50 flex justify-center bg-[#171714] px-4 pt-2 pb-[calc(.5rem+env(safe-area-inset-bottom))] md:hidden [&_a]:w-full">
+        <ApplicationButton />
+      </div>
     </article>
   );
 }
