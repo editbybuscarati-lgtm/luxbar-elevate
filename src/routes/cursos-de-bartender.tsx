@@ -5,10 +5,11 @@ import { Section, SectionHeader } from "@/components/lux/Section";
 import { LuxButton } from "@/components/lux/Button";
 import { VerticalVideo } from "@/components/lux/VerticalVideo";
 import { LeadForm } from "@/components/lux/LeadForm";
+import { TestimonialGrid } from "@/components/lux/Testimonials";
 import { site, trackEvent, whatsappLink } from "@/data/site";
 /** Landing /cursos-de-bartender — mesmo layout/identidade da mentoria:
  * fundo preto, dourado #f5cc68, botões amarelos/dourados, Archivo + Manrope,
- * espaçamento vertical enxuto no celular, igual ao da mentoria.
+ * espaçamento enxuto no celular e sem o botão verde flutuante do site.
  * Âncoras: #bartender-iniciante #bartender-intensivo #mixologia
  * #curso-particular #aluxbar #working-flair
  * VÍDEO DA MIXOLOGIA — CONFIRMAÇÃO PENDENTE (não trocar ainda):
@@ -35,6 +36,7 @@ function BotaoWhats({ curso, children }: { curso: string; children: string }) {
 function LandingCursos() {
   return (
     <main style={GOLD} className="bg-black font-sans text-bone">
+      <style>{`a[href*="wa.me"].fixed{display:none!important}`}</style>
       <Section tone="dark" className={`bg-black ${SEC} !pt-6 sm:!pt-14`}><div className="grid items-center gap-6 lg:grid-cols-2 lg:gap-10"><div>
         <p className="font-display text-xs font-bold uppercase tracking-[0.3em] text-accent">Escola de Bartenders · Tatuapé, São Paulo</p>
         <h1 className="mt-3 font-display text-4xl font-extrabold leading-[1.05] text-bone sm:text-5xl">Cursos de Bartender e <span className="text-accent">Mixologia</span> presenciais</h1>
@@ -60,11 +62,21 @@ function LandingCursos() {
         </div></Section>
       ))}
       <Section id="aluxbar" tone="dark" className={`bg-black ${SEC}`}><SectionHeader eyebrow="A LuxBar" title="Desde 2017 formando bartenders" />
-        <div className="mt-5 grid gap-6 lg:grid-cols-2">
-          <p className="text-lg leading-relaxed text-bone/80">A LuxBar nasceu em 2017 como escola e bar de eventos no Tatuapé. Aqui você aprende com estrutura profissional, ingredientes de verdade e instrutores que vivem o mercado de bares e eventos — não só a teoria.</p>
-          <ul className="space-y-2.5 text-bone/85">{["Turmas pequenas, com prática em todas as aulas", "Bar completo para treino real de serviço", "Certificado ao concluir o curso", "Orientação para entrar no mercado de trabalho"].map((t) => (<li key={t} className="flex gap-3"><span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-accent text-accent-foreground"><Check className="h-4 w-4" aria-hidden /></span>{t}</li>))}</ul>
+        <div className="mt-5 grid items-center gap-6 lg:grid-cols-2">
+          <div>
+            <p className="text-lg leading-relaxed text-bone/80">A LuxBar nasceu em 2017 como escola e bar de eventos no Tatuapé. Aqui você aprende com estrutura profissional, ingredientes de verdade e instrutores que vivem o mercado de bares e eventos — não só a teoria.</p>
+            <ul className="mt-4 space-y-2.5 text-bone/85">{["Turmas pequenas, com prática em todas as aulas", "Bar completo para treino real de serviço", "Certificado ao concluir o curso", "Orientação para entrar no mercado de trabalho"].map((t) => (<li key={t} className="flex gap-3"><span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-accent text-accent-foreground"><Check className="h-4 w-4" aria-hidden /></span>{t}</li>))}</ul>
+          </div>
+          <div className="grid grid-cols-2 gap-3">
+            <img src="/assets/galeria-aula-02.jpg" alt="Turma em aula prática na LuxBar" loading="lazy" className="aspect-[4/5] w-full rounded-2xl border border-accent/40 object-cover" />
+            <img src="/assets/galeria-pratica-01.jpg" alt="Aluno praticando atrás do balcão da LuxBar" loading="lazy" className="mt-6 aspect-[4/5] w-full rounded-2xl border border-accent/40 object-cover" />
+          </div>
         </div>
-        <div className="mt-6 rounded-2xl border border-accent/50 bg-ink p-5 text-center"><p className="flex justify-center gap-1" aria-label="Avaliação cinco estrelas">{[1,2,3,4,5].map((n) => (<Star key={n} className="h-6 w-6 fill-accent text-accent" aria-hidden />))}</p><p className="mt-2 font-display text-xl font-bold text-bone">Alunos avaliam a LuxBar no Google</p><p className="mt-1 text-sm text-bone/70">Veja as avaliações de quem já fez os cursos antes de decidir.</p></div>
+        <div className="mt-8">
+          <p className="flex items-center gap-2 font-display text-xs font-bold uppercase tracking-[0.3em] text-accent"><Star className="h-4 w-4 fill-accent" aria-hidden /> Avaliações de alunos</p>
+          <h2 className="mt-2 font-display text-3xl font-extrabold text-bone">Quem fez, recomenda</h2>
+          <div className="mt-5"><TestimonialGrid limit={6} /></div>
+        </div>
       </Section>
       <Section tone="dark" className={`bg-ink ${SEC} !pb-24 sm:!pb-16`}><div className="grid gap-6 lg:grid-cols-2 lg:gap-10"><div>
         <SectionHeader eyebrow="Contato" title="Fale com a LuxBar" />
