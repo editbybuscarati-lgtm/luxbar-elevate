@@ -13,7 +13,7 @@ export function VerticalVideo({ youtubeId, src, poster, title }: { youtubeId?: s
         {youtubeId && playing ? (
           <iframe className="absolute inset-0 h-full w-full" src={`https://www.youtube-nocookie.com/embed/${youtubeId}?autoplay=1&rel=0&playsinline=1&modestbranding=1`} title={title} allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowFullScreen />
         ) : youtubeId ? (
-          <button type="button" onClick={() => setPlaying(true)} aria-label={`Assistir: ${title}`} className="group absolute inset-0 h-full w-full cursor-pointer"><img src={`https://i.ytimg.com/vi/${youtubeId}/oardefault.jpg`} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover" onError={(e) => { e.currentTarget.src = `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`; }} />{capa}</button>
+          <button type="button" onClick={() => setPlaying(true)} aria-label={`Assistir: ${title}`} className="group absolute inset-0 h-full w-full cursor-pointer"><img src={poster ?? `https://i.ytimg.com/vi/${youtubeId}/oardefault.jpg`} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover" onError={(e) => { e.currentTarget.src = `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`; }} />{capa}</button>
         ) : src && playing ? (
           <video className="absolute inset-0 h-full w-full object-cover" src={src} poster={poster} title={title} controls autoPlay playsInline />
         ) : src ? (
