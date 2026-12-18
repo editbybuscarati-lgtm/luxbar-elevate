@@ -95,7 +95,7 @@ async function enviarKommo(
           _embedded: {
             leads: [
               {
-                name: `Lead landing cursos — ${lead.curso} — ${lead.nome}`,
+                name: `${lead.nome} — ${lead.curso}`,
                 _embedded: {
                   tags: [{ name: "landing-cursos" }, { name: lead.pagina || "landing-cursos" }],
                 },
