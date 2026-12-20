@@ -58,6 +58,7 @@ export function Footer() {
               { to: "/consultoria", label: "Consultoria" },
               { to: "/eventos", label: "Eventos" },
               { to: "/contato", label: "Contato" },
+              { to: "/blog", label: "Blog" },
             ].map((l) => (
               <li key={l.to}>
                 <Link to={l.to} className="text-bone/75 transition-colors hover:text-copper-soft">
@@ -65,16 +66,6 @@ export function Footer() {
                 </Link>
               </li>
             ))}
-            <li>
-              <a
-                href={site.blogUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-bone/75 transition-colors hover:text-copper-soft"
-              >
-                Blog
-              </a>
-            </li>
           </ul>
         </nav>
 
