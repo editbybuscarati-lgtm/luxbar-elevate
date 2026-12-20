@@ -1,6 +1,6 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { GoogleMap } from "./GoogleMap";
-import { Instagram, Mail, MapPin, Phone } from "lucide-react";
+import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
 import { courses } from "@/data/courses";
 import { site, whatsappLink, whatsappMessageForPath, trackEvent } from "@/data/site";
 
@@ -26,6 +26,7 @@ export function Footer() {
             <Instagram className="size-4" aria-hidden />
             {site.instagram}
           </a>
+          <a href={site.facebookUrl} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm text-bone/70 transition-colors hover:text-copper-soft"><Facebook className="size-4" aria-hidden />{site.facebook}</a>
         </div>
 
         <nav aria-label="Cursos" className="text-sm">
