@@ -3,6 +3,7 @@ export const site = {
   fullName: "LuxBar — O Espaço do Bartender",
   instagram: "@luxbaroficial",
   instagramUrl: "https://instagram.com/luxbaroficial",
+  facebookUrl: "https://www.facebook.com/luxbarcursos",
   email: "contato@luxbar.com.br",
   phoneDisplay: "(11) 91360-3811",
   phoneE164: "5511913603811",
