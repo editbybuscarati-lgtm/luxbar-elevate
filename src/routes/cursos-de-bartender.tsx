@@ -2,6 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Check, Instagram, MapPin, MessageCircle, Star } from "lucide-react";
 import { VerticalVideo } from "@/components/lux/VerticalVideo";
 import { LeadForm } from "@/components/lux/LeadForm";
+import { WhatsAppButton } from "@/components/lux/WhatsAppButton";
+import { trackEvent } from "@/data/site";
 
 /**
  * Landing /cursos-de-bartender — conteúdo IDÊNTICO ao da página atual do
@@ -26,6 +28,16 @@ export const Route = createFileRoute("/cursos-de-bartender")({
         name: "description",
         content:
           "Cursos presenciais para quem deseja iniciar uma carreira como bartender ou se aperfeiçoar profissionalmente. Formação prática, do básico ao avançado, com diferentes opções de cursos em bartender, coquetelaria e mixologia.",
+      },
+    ],
+    scripts: [
+      {
+        src: "https://www.googletagmanager.com/gtag/js?id=AW-831110552",
+        async: true,
+      },
+      {
+        children:
+          "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-831110552');",
       },
     ],
   }),
@@ -351,9 +363,25 @@ const GALERIA = [
 const btnAmarelo =
   "inline-flex items-center justify-center gap-2 rounded-md bg-[#f5cc68] px-7 py-3.5 font-display text-base font-bold uppercase text-black transition hover:brightness-110";
 
+function dispararConversaoWhats() {
+  trackEvent("whatsapp_click", { origin: "landing-cursos" });
+  const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+  if (typeof w.gtag === "function") {
+    w.gtag("event", "conversion", {
+      send_to: "AW-831110552/VXo2CJrt3pQdEJj7powD",
+    });
+  }
+}
+
 function BotaoWhats({ href, children }: { href: string; children: string }) {
   return (
-    <a href={href} target="_blank" rel="noreferrer" className={btnAmarelo}>
+    <a
+      href={href}
+      target="_blank"
+      rel="noreferrer"
+      className={btnAmarelo}
+      onClick={dispararConversaoWhats}
+    >
       <MessageCircle className="h-5 w-5" aria-hidden />
       {children}
     </a>
@@ -494,24 +522,6 @@ function LandingCursos() {
         </div>
       </section>
 
-      <section id="formulario" className="scroll-mt-6 bg-black">
-        <div className="mx-auto max-w-3xl px-5 py-10 sm:py-12">
-          <div className="rounded-2xl border border-[#f5cc68] bg-[#0d0d0d] p-6 sm:p-8">
-            <h2 className="text-center font-display text-2xl font-bold sm:text-3xl">
-              Prefere que a LuxBar te chame?
-            </h2>
-            <p className="mx-auto mt-3 max-w-xl text-center leading-relaxed text-white/75">
-              Deixe seu nome, WhatsApp e o curso de interesse que nossa equipe entra
-              em contato com todas as informações. Se preferir, continue rolando para
-              ver os detalhes de cada curso ou fale direto no WhatsApp.
-            </p>
-            <div className="mt-6">
-              <LeadForm origem="Landing cursos — após os cards" />
-            </div>
-          </div>
-        </div>
-      </section>
-
       {CURSOS.map((curso) => (
         <SecaoCurso key={curso.id} curso={curso} />
       ))}
@@ -617,7 +627,7 @@ function LandingCursos() {
             </h2>
             <div className="mt-4 h-[3px] w-16 bg-[#f5cc68]" aria-hidden />
             <div className="mt-8 space-y-6">
-              <a href={WA_CONTATO} target="_blank" rel="noreferrer" className="flex items-start gap-4">
+              <a href={WA_CONTATO} target="_blank" rel="noreferrer" className="flex items-start gap-4" onClick={dispararConversaoWhats}>
                 <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#f5cc68] text-black">
                   <MessageCircle className="h-5 w-5" aria-hidden />
                 </span>
@@ -670,6 +680,28 @@ function LandingCursos() {
           </div>
         </div>
       </section>
+
+      <section id="formulario" className="scroll-mt-6 bg-black">
+        <div className="mx-auto max-w-3xl px-5 py-10 sm:py-12">
+          <div className="rounded-2xl border border-[#f5cc68] bg-[#0d0d0d] p-6 sm:p-8">
+            <h2 className="text-center font-display text-2xl font-bold sm:text-3xl">
+              Prefere que a LuxBar te chame?
+            </h2>
+            <p className="mx-auto mt-3 max-w-xl text-center leading-relaxed text-white/75">
+              Deixe seu nome, WhatsApp e o curso de interesse que nossa equipe entra
+              em contato com todas as informações. Se preferir, fale direto no
+              WhatsApp pelos botões da página.
+            </p>
+            <div className="mt-6">
+              <LeadForm origem="Landing cursos — fim da página" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div onClickCapture={dispararConversaoWhats}>
+        <WhatsAppButton origin="landing-cursos" />
+      </div>
 
       <footer className="border-t border-[#f5cc68]/25 bg-black px-5 py-6 text-center text-[13px] text-white/70">
         © 2026 LuxBar. Todos os direitos reservados.
