@@ -84,14 +84,13 @@ export function Header() {
               ) : null}
             </div>
           ))}
-          <a
-            href={site.blogUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to="/blog"
             className="py-2 text-sm font-medium text-ink-soft transition-colors hover:text-accent"
+            activeProps={{ className: "text-accent" }}
           >
             Blog
-          </a>
+          </Link>
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
@@ -140,15 +139,13 @@ export function Header() {
                 ) : null}
               </div>
             ))}
-            <a
-              href={site.blogUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              to="/blog"
               onClick={() => setOpen(false)}
               className="block border-b border-border py-4 font-display text-lg"
             >
               Blog
-            </a>
+            </Link>
             <div className="mt-6 flex flex-col gap-3 pb-10">
               <LuxButton asChild size="lg">
                 <Link to="/cursos" onClick={() => setOpen(false)}>
