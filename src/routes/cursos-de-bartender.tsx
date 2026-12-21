@@ -3,7 +3,7 @@ import { Check, Instagram, MapPin, MessageCircle, Star } from "lucide-react";
 import { VerticalVideo } from "@/components/lux/VerticalVideo";
 import { LeadForm } from "@/components/lux/LeadForm";
 import { WhatsAppButton } from "@/components/lux/WhatsAppButton";
-import { trackEvent } from "@/data/site";
+import { useEffect, useRef } from "react";import { trackEvent } from "@/data/site";
 
 /**
  * Landing /cursos-de-bartender — conteúdo IDÊNTICO ao da página atual do
@@ -363,7 +363,7 @@ const GALERIA = [
 const btnAmarelo =
   "inline-flex items-center justify-center gap-2 rounded-md bg-[#f5cc68] px-7 py-3.5 font-display text-base font-bold uppercase text-black transition hover:brightness-110";
 
-function dispararConversaoWhats() {
+function dispararConversaoContatoSite() { const w = window as unknown as { gtag?: (...args: unknown[]) => void }; if (typeof w.gtag === "function") { w.gtag("event", "conversion", { send_to: "AW-831110552/JcwwCP7v6KMZEJj7powD" }); } } function dispararConversaoWhats() {
   trackEvent("whatsapp_click", { origin: "landing-cursos" });
   const w = window as unknown as { gtag?: (...args: unknown[]) => void };
   if (typeof w.gtag === "function") {
@@ -448,7 +448,7 @@ function SecaoCurso({ curso }: { curso: Curso }) {
   );
 }
 
-function LandingCursos() {
+function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); const conversaoContatoDisparada = useRef(false); useEffect(() => { const el = formRef.current; if (!el || typeof MutationObserver === "undefined") return; const verificarSucessoForm = () => { if (conversaoContatoDisparada.current) return; if (el.textContent?.includes("Recebido,")) { conversaoContatoDisparada.current = true; dispararConversaoContatoSite(); } }; verificarSucessoForm(); const observer = new MutationObserver(verificarSucessoForm); observer.observe(el, { childList: true, subtree: true, characterData: true }); return () => observer.disconnect(); }, []);
   return (
     <div className="bg-black text-white">
       <header className="bg-black px-5 pb-2 pt-5 text-center">
@@ -693,7 +693,7 @@ function LandingCursos() {
               WhatsApp pelos botões da página.
             </p>
             <div className="mt-6">
-              <LeadForm origem="Landing cursos — fim da página" />
+              <div ref={formRef}><LeadForm origem="Landing cursos — fim da página" /></div>
             </div>
           </div>
         </div>
