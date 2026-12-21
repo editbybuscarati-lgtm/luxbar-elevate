@@ -45,7 +45,7 @@ export const Route = createFileRoute("/cursos-de-bartender")({
 });
 
 const UP = "https://luxbar.com.br/wp-content/uploads";
-const LOGO = `${UP}/2026/09/Imagem-do-ChatGPT-25-de-set.-de-2026-20_39_27.png`;
+const LOGO = `/imagens-cursos/logo-luxbar.webp`;
 const BG_03 = `${UP}/2025/03/img-banner-luxbar-03.jpg`;
 const BG_04 = `${UP}/2025/03/img-banner-luxbar-04.jpg`;
 const FOTO_LUXBAR = `${UP}/2026/09/foto-luxbar-site-otimizada.jpg`;
@@ -77,7 +77,7 @@ type Curso = {
 const CURSOS: Curso[] = [
   {
     id: "bartender-iniciante",
-    card: `${UP}/2026/09/Imagem-do-ChatGPT-25-de-set.-de-2026-21_17_23.png`,
+    card: `/imagens-cursos/card-iniciante.webp`,
     titulo: "BARTENDER PROFISSIONAL INICIANTE",
     subtitulo: "FORMAÇÃO PROFISSIONAL",
     descricao:
@@ -126,7 +126,7 @@ const CURSOS: Curso[] = [
   },
   {
     id: "mixologia",
-    card: `${UP}/2026/09/Imagem-do-ChatGPT-25-de-set.-de-2026-21_32_02.png`,
+    card: `/imagens-cursos/card-mixologia.webp`,
     titulo: "CURSO DE COQUETELARIA E MIXOLOGIA",
     subtitulo: "FORMAÇÃO DE BARTENDER",
     descricao:
@@ -180,7 +180,7 @@ const CURSOS: Curso[] = [
   },
   {
     id: "bartender-intensivo",
-    card: `${UP}/2026/09/Imagem-do-ChatGPT-25-de-set.-de-2026-21_34_27.png`,
+    card: `/imagens-cursos/card-intensivo.webp`,
     titulo: "CURSO INTENSIVO DE BARTENDER",
     subtitulo: "FORMAÇÃO INTENSIVA",
     descricao:
@@ -215,7 +215,7 @@ const CURSOS: Curso[] = [
   },
   {
     id: "curso-particular",
-    card: `${UP}/2026/09/Imagem-do-ChatGPT-25-de-set.-de-2026-21_36_51.png`,
+    card: `/imagens-cursos/card-particular.webp`,
     titulo: "CURSO PARTICULAR DE BARTENDER",
     subtitulo: "TREINAMENTO PERSONALIZADO",
     descricao:
@@ -251,7 +251,7 @@ const CURSOS: Curso[] = [
   },
   {
     id: "working-flair",
-    card: `${UP}/2026/09/Imagem-do-ChatGPT-25-de-set.-de-2026-21_38_34.png`,
+    card: `/imagens-cursos/card-flair.webp`,
     titulo: "CURSO DE WORKING FLAIR",
     subtitulo: "TÉCNICAS DE FLAIR BARTENDING",
     descricao:
