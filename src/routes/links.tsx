@@ -67,7 +67,7 @@ function LinksPage() {
             size="lg"
             className="h-auto min-h-14 justify-between px-4 py-3 text-left whitespace-normal"
           >
-            <a href="https://luxbar.com.br/cursos">
+            <a href="https://luxbar.com.br/cursos-de-bartender">
               Cursos Presenciais
               <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
             </a>
