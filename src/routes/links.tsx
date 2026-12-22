@@ -5,7 +5,6 @@ import { LuxButton } from "@/components/lux/Button";
 const title = "Cursos Presenciais e Mentoria | LuxBar";
 const description = "Conheça os cursos presenciais e a Mentoria Bartender Consultor da LuxBar.";
 
-
 export const Route = createFileRoute("/links")({
   head: () => ({
     meta: [
@@ -40,16 +39,6 @@ function LinksPage() {
         </h1>
 
         <nav aria-label="Mentoria, consultoria e cursos" className="mt-8 grid gap-3">
-          <LuxButton
-            asChild
-            size="lg"
-            className="h-auto min-h-14 justify-between px-4 py-3 text-left whitespace-normal"
-          >
-            <a href="https://luxbar.com.br/mentoria-bartender-consultor">
-              Mentoria Bartender Consultor
-              <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
-            </a>
-          </LuxButton>
           <LuxButton
             asChild
             variant="outline"
