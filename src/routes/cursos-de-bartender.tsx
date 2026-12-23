@@ -260,7 +260,7 @@ function SecaoCurso({ curso }: { curso: Curso }) {
         <div className="mt-7 flex justify-center">
           <VerticalVideo youtubeId={curso.video} poster={curso.capa} title="" />
         </div>
-        <div className="mt-8 grid gap-4 md:grid-cols-2">
+        <div className="mt-8">
           {curso.blocos.map((bloco) => (
             <div
               key={bloco.titulo}
@@ -320,7 +320,7 @@ function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); 
         style={{ backgroundImage: `url(${BG_03})` }}
       >
         <div className="absolute inset-0 bg-black/55" aria-hidden />
-        <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-5 py-10 sm:py-14 md:grid-cols-2">
+        <div className="relative mx-auto max-w-6xl px-5 py-10 sm:py-14">
           <div>
             <p className="font-display text-[22px] font-bold text-[#f5cc68]">
               Escola de Bartenders
