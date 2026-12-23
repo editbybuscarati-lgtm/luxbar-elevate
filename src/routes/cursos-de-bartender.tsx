@@ -338,9 +338,6 @@ function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); 
               <BotaoWhats href={WA_GERAL}>Chamar no WhatsApp</BotaoWhats>
             </div>
           </div>
-          <div className="flex justify-center">
-            <VerticalVideo youtubeId="AlBxiyquSCg" poster="https://i.ytimg.com/vi/AlBxiyquSCg/oar1.jpg" title="" />
-          </div>
         </div>
       </section>
 
