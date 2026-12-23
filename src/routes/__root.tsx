@@ -112,7 +112,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           description:
             "Escola de bartender, coquetelaria e mixologia em São Paulo, com formação prática e certificação.",
           telephone: "+55 11 91360-3811",
-          email: "contato@luxbar.com.br",
+          email: "steevenluxbar@gmail.com",
           address: {
             "@type": "PostalAddress",
             streetAddress: "Rua Martim Soares, 135",
