@@ -83,39 +83,7 @@ const CURSOS: Curso[] = [
     descricao:
       "Formação presencial para quem quer aprender bartender do zero e começar a trabalhar com segurança, técnica e prática.",
     video: "cqQEq13GYWI", capa: "https://i.ytimg.com/vi/cqQEq13GYWI/oar3.jpg",
-    blocos: [
-      {
-        titulo: "O que você vai aprender",
-        intro:
-          "Em 5 dias de treinamento prático, você aprende os fundamentos essenciais para começar na profissão, mesmo que nunca tenha trabalhado em um bar.",
-        itens: [
-          ["Técnicas fundamentais de coquetelaria", "Uso correto dos utensílios, montagem da estação de trabalho e principais métodos de preparo."],
-          ["Preparo de drinks clássicos e modernos", "Aprenda na prática receitas e técnicas que fazem parte da rotina profissional de um bartender."],
-          ["Destilados, licores e outros ingredientes", "Entenda as principais bebidas utilizadas no bar e como aplicá-las corretamente nos coquetéis."],
-          ["Organização e rotina profissional do bar", "Mise en place, agilidade, postura profissional e boas práticas para trabalhar com segurança e eficiência."],
-          ["Prática voltada para o mercado de trabalho", "Treinamento pensado para você sair do curso com uma base sólida para começar a trabalhar em bares, restaurantes e eventos."],
-        ],
-      },
-      {
-        titulo: "MATERIAIS E FERRAMENTAS INCLUÍDOS",
-        itens: [
-          ["Apostila impressa do curso", "Material de apoio para acompanhar as aulas e consultar os conteúdos após a formação."],
-          ["Certificado em português e inglês", "Certificação bilíngue para comprovação da formação no Brasil e no exterior."],
-          ["Degustação dos drinks preparados durante as aulas", "Os alunos podem degustar os coquetéis preparados durante as atividades práticas do curso."],
-        ],
-      },
-      {
-        titulo: "Como funciona o curso",
-        itens: [
-          ["15 horas de treinamento presencial", "5 dias de aula, com 3 horas de treinamento por dia."],
-          ["Turmas reduzidas", "Acompanhamento próximo durante as aulas e prática das técnicas ensinadas."],
-          ["Duas opções de horário", "Turmas no período da manhã, das 9h às 12h, ou à noite, das 19h às 22h."],
-          ["Certificado em português e inglês", "Certificado de conclusão que pode ser utilizado no Brasil e no exterior."],
-          ["Localização", "Curso presencial na LuxBar, no Tatuapé, São Paulo, próximo ao metrô."],
-          ["Suporte após o curso", "Acesso ao grupo de alunos e ex-alunos no WhatsApp, onde também compartilhamos oportunidades de trabalho."],
-        ],
-      },
-    ],
+    blocos: [       {         titulo: "O CURSO EM RESUMO",         itens: [           ["Próxima turma: 25 a 29 de janeiro de 2027", "5 dias de aula, 15 horas no total. Manhã, das 9h às 12h, ou noite, das 19h às 22h."],           ["Do zero à prática de bar", "Técnicas fundamentais, drinks clássicos e modernos, destilados, licores e rotina profissional do bar."],           ["Turmas reduzidas", "Prática desde a primeira aula, com acompanhamento próximo do instrutor."],           ["Tudo incluso no curso", "Apostila impressa, certificado em português e inglês e degustação dos drinks preparados nas aulas."],           ["Suporte após o curso", "Grupo de alunos e ex-alunos no WhatsApp, onde também compartilhamos oportunidades de trabalho."],           ["No Tatuapé, perto do metrô", "Curso presencial na LuxBar, em São Paulo."],           ["Investimento sob consulta", "Valores e formas de pagamento pelo WhatsApp, no botão abaixo."],         ],       },     ],
     ctaTitulo: "Pronto para começar sua formação como bartender?",
     ctaTexto: [
       "Fale com a nossa equipe pelo WhatsApp para consultar as próximas turmas, horários disponíveis, valores e formas de pagamento.",
@@ -130,47 +98,9 @@ const CURSOS: Curso[] = [
     titulo: "CURSO DE COQUETELARIA E MIXOLOGIA",
     subtitulo: "FORMAÇÃO DE BARTENDER",
     descricao:
-      "Uma formação completa para iniciantes e profissionais da área, que aborda desde os fundamentos do trabalho do bartender e as técnicas da coquetelaria clássica até técnicas avançadas de mixologia, mixologia molecular, criação de drinks e gestão de bar.",
+      "A formação mais completa da LuxBar, para iniciantes e profissionais: dos fundamentos da coquetelaria às técnicas avançadas de mixologia, mixologia molecular, criação de drinks e gestão de bar.",
     video: "bkDtsVTPURE", capa: "https://i.ytimg.com/vi/bkDtsVTPURE/oar1.jpg",
-    blocos: [
-      {
-        titulo: "O QUE VOCÊ VAI APRENDER",
-        intro:
-          "Durante 40 horas de treinamento prático, você desenvolve uma formação completa em coquetelaria, passando dos fundamentos essenciais do trabalho do bartender às técnicas avançadas de mixologia, criação de coquetéis e gestão de bar.",
-        itens: [
-          ["Fundamentos profissionais da coquetelaria", "Utensílios, organização da estação de trabalho, mise en place, métodos de preparo e técnicas essenciais para a rotina profissional do bartender."],
-          ["Coquetelaria clássica e contemporânea", "Preparo de coquetéis clássicos e modernos, aplicação correta das técnicas e compreensão da estrutura e equilíbrio dos drinks."],
-          ["Destilados, licores e ingredientes", "Características e aplicações das principais bebidas utilizadas na coquetelaria, além do uso de bitters, xaropes, infusões, tinturas e outros insumos."],
-          ["Produção de insumos para coquetelaria", "Preparo e aplicação de xaropes, infusões, tinturas e outros ingredientes utilizados na construção de coquetéis."],
-          ["Criação e desenvolvimento de coquetéis", "Princípios para desenvolver receitas autorais, equilibrar sabores, estruturar drinks e transformar uma ideia em um coquetel profissional."],
-          ["Mixologia molecular", "Introdução e prática de técnicas de mixologia molecular, explorando diferentes texturas, apresentações e possibilidades aplicadas à coquetelaria."],
-          ["Criação de carta de drinks", "Como estruturar uma carta de coquetéis, organizar as opções e desenvolver um menu adequado à proposta do estabelecimento."],
-          ["Ficha técnica, precificação e CMV", "Como montar fichas técnicas, calcular custos, definir preços de venda e compreender o CMV dos coquetéis."],
-          ["Organização e gestão de bar", "Rotinas de operação, organização, checklists, padronização de processos e ferramentas importantes para uma operação de bar mais eficiente."],
-        ],
-      },
-      {
-        titulo: "MATERIAIS E FERRAMENTAS INCLUÍDOS",
-        itens: [
-          ["Apostila impressa do curso", "Material de apoio para acompanhar as aulas e consultar os conteúdos após a formação."],
-          ["Certificado em português e inglês", "Certificação bilíngue para comprovação da formação no Brasil e no exterior."],
-          ["Degustação dos drinks preparados durante as aulas", "Os alunos podem degustar os coquetéis preparados durante as atividades práticas do curso."],
-          ["Planilhas de ficha técnica e precificação", "Ferramentas para calcular custos, CMV, definir preços de venda e criar suas próprias fichas técnicas."],
-          ["Modelos de checklists para operação de bar", "Planilhas para auxiliar na organização, padronização e controle das rotinas do bar."],
-          ["Material complementar de mixologia molecular", "Conteúdo em PDF para consulta das técnicas e aplicações trabalhadas durante a formação."],
-          ["Material para criação e precificação de carta de drinks", "Material em PDF para auxiliar no desenvolvimento, estruturação e precificação da sua própria carta de coquetéis."],
-        ],
-      },
-      {
-        titulo: "COMO FUNCIONA O CURSO",
-        itens: [
-          ["40 horas de formação presencial", "São 10 dias de treinamento, com 4 horas de aula por dia."],
-          ["Turmas com no máximo 10 alunos", "Turmas reduzidas para proporcionar maior acompanhamento durante as aulas e atividades práticas."],
-          ["Aulas práticas e presenciais", "A formação acontece presencialmente na LuxBar, no Tatuapé, em São Paulo."],
-          ["Opções de turmas em diferentes períodos", "Consulte as próximas turmas e os horários disponíveis para encontrar a opção que melhor se encaixa na sua rotina."],
-        ],
-      },
-    ],
+    blocos: [       {         titulo: "O CURSO EM RESUMO",         itens: [           ["Próximas turmas: 11 a 22 de janeiro e 1 a 18 de fevereiro de 2027", "Janeiro de manhã, das 9h às 13h. Fevereiro à noite, das 19h às 23h."],           ["40 horas em 10 dias", "4 horas de aula por dia, dos fundamentos às técnicas avançadas."],           ["Formação completa", "Coquetelaria clássica e contemporânea, criação de drinks e produção de xaropes, infusões e tinturas."],           ["Mixologia molecular", "Técnicas de texturas e apresentações aplicadas à coquetelaria."],           ["Carta de drinks e gestão de bar", "Criação de carta, ficha técnica, precificação e CMV."],           ["Turmas com no máximo 10 alunos", "Aulas práticas e presenciais na LuxBar, no Tatuapé, em São Paulo."],           ["Tudo incluso no curso", "Apostila, certificado em português e inglês, planilhas de ficha técnica e precificação e material complementar de mixologia molecular."],           ["Investimento sob consulta", "Valores e formas de pagamento pelo WhatsApp, no botão abaixo."],         ],       },     ],
     ctaTitulo: "Pronto para levar sua formação em coquetelaria para outro nível?",
     ctaTexto: [
       "Fale com a nossa equipe pelo WhatsApp para consultar as próximas turmas, horários, valores e formas de pagamento. Vamos entender o seu objetivo e tirar suas dúvidas sobre a formação.",
@@ -186,26 +116,7 @@ const CURSOS: Curso[] = [
     descricao:
       "Formação presencial e intensiva para quem quer aprender os fundamentos da profissão em um único dia, com uma experiência prática e objetiva. Ideal tanto para quem deseja começar na área quanto para quem busca aprender coquetelaria por hobby.",
     video: "0-LKvVTg8Kw", capa: "https://i.ytimg.com/vi/0-LKvVTg8Kw/oar3.jpg",
-    blocos: [
-      {
-        titulo: "O QUE VOCÊ VAI APRENDER",
-        itens: [
-          ["Fundamentos para trabalhar com os utensílios de bar", "Conheça os principais utensílios utilizados pelo bartender e aprenda como utilizá-los corretamente durante o preparo dos drinks."],
-          ["Copos e taças utilizados na coquetelaria", "Conheça os principais tipos de copos e taças e entenda sua utilização no serviço dos diferentes coquetéis."],
-          ["Técnicas básicas de preparo", "Aprenda os principais métodos utilizados pelo bartender para preparar e finalizar diferentes tipos de drinks."],
-          ["Aula prática com preparo de diversos coquetéis", "Coloque as técnicas em prática preparando diferentes coquetéis durante o treinamento, com acompanhamento do instrutor."],
-          ["8 horas de treinamento intensivo e prático", "Uma formação concentrada em um único dia, desenvolvida para quem busca aprender coquetelaria de forma prática e objetiva."],
-        ],
-      },
-      {
-        titulo: "MATERIAIS E FERRAMENTAS INCLUÍDOS",
-        itens: [
-          ["Apostila impressa do curso", "Material de apoio para acompanhar o treinamento e consultar os conteúdos após a aula."],
-          ["Certificado em português e inglês", "Certificação bilíngue para comprovação da participação no treinamento no Brasil e no exterior."],
-          ["Degustação dos drinks preparados durante a aula", "Durante a parte prática, os alunos podem degustar os coquetéis preparados no treinamento."],
-        ],
-      },
-    ],
+    blocos: [       {         titulo: "O CURSO EM RESUMO",         itens: [           ["Próxima turma: 30 de janeiro de 2027", "Um único dia, das 9h às 18h. Formação concentrada e prática, ideal para hobby ou primeiro contato com a coquetelaria."],           ["Aula prática do começo ao fim", "Utensílios de bar, copos e taças, técnicas de preparo e preparo de diversos coquetéis com o instrutor."],           ["Tudo incluso no curso", "Apostila, certificado em português e inglês e degustação dos drinks preparados na aula."],           ["Investimento sob consulta", "Valores e formas de pagamento pelo WhatsApp, no botão abaixo."],         ],       },     ],
     ctaTitulo: "Pronto para aprender coquetelaria de forma prática e intensiva?",
     ctaTexto: [
       "Fale com a nossa equipe pelo WhatsApp para consultar as próximas turmas, horários, valores e formas de pagamento. Vamos entender o seu objetivo e tirar suas dúvidas sobre o treinamento.",
@@ -221,27 +132,7 @@ const CURSOS: Curso[] = [
     descricao:
       "Um treinamento exclusivo e personalizado, desenvolvido de acordo com o objetivo e a necessidade de cada aluno ou empresa. O conteúdo, a carga horária e o formato do treinamento são definidos de forma personalizada, permitindo trabalhar desde fundamentos da coquetelaria até técnicas específicas e conteúdos avançados.",
     video: "nXD34PuVfXM", capa: "https://i.ytimg.com/vi/nXD34PuVfXM/oar3.jpg",
-    blocos: [
-      {
-        titulo: "UM TREINAMENTO FEITO PARA O SEU OBJETIVO",
-        itens: [
-          ["Conteúdo personalizado", "O treinamento é desenvolvido de acordo com o seu objetivo, nível de conhecimento e técnicas que deseja aprender ou aperfeiçoar."],
-          ["Carga horária personalizada", "A duração do treinamento é definida de acordo com o conteúdo e as necessidades de cada projeto."],
-          ["Treinamento individual ou para pequenos grupos", "Uma experiência mais exclusiva, com acompanhamento próximo e treinamento direcionado às necessidades dos participantes."],
-          ["Do básico às técnicas avançadas", "O conteúdo pode abordar fundamentos da profissão, coquetelaria, desenvolvimento de drinks, mixologia e técnicas específicas de acordo com o objetivo do treinamento."],
-          ["Treinamentos personalizados para empresas", "Também desenvolvemos treinamentos para bares, restaurantes, buffets e empresas que desejam capacitar suas equipes e padronizar técnicas e processos."],
-        ],
-      },
-      {
-        titulo: "MATERIAIS E FERRAMENTAS INCLUÍDOS",
-        itens: [
-          ["Utensílios e equipamentos de bar", "Todos os utensílios e equipamentos necessários para a realização das atividades práticas são disponibilizados durante o treinamento."],
-          ["Bebidas e ingredientes utilizados nas aulas", "Destilados, licores, frutas, insumos e demais ingredientes necessários para os preparos definidos no treinamento estão incluídos."],
-          ["Materiais necessários para as atividades práticas", "A estrutura e os materiais utilizados durante o treinamento são definidos de acordo com o conteúdo personalizado de cada formação."],
-          ["Treinamentos realizados fora da LuxBar", "Para treinamentos realizados em empresas ou outros locais, condições de deslocamento, logística e eventuais necessidades adicionais são definidas previamente na proposta."],
-        ],
-      },
-    ],
+    blocos: [       {         titulo: "O CURSO EM RESUMO",         itens: [           ["Agendamento personalizado", "Datas definidas conforme o seu objetivo e a sua disponibilidade."],           ["Feito para o seu objetivo", "Conteúdo, carga horária e formato definidos de acordo com o que você quer aprender ou aperfeiçoar."],           ["Individual ou para pequenos grupos", "Também desenvolvemos treinamentos para bares, restaurantes, buffets e empresas."],           ["Do básico às técnicas avançadas", "Fundamentos, coquetelaria, desenvolvimento de drinks, mixologia e técnicas específicas."],           ["Tudo incluso no curso", "Utensílios, equipamentos, bebidas e ingredientes das aulas são fornecidos pela LuxBar."],           ["Investimento sob consulta", "Valores e formas de pagamento pelo WhatsApp, no botão abaixo."],         ],       },     ],
     ctaTitulo: "Pronto para fazer um treinamento desenvolvido para o seu objetivo?",
     ctaTexto: [
       "Fale com a nossa equipe pelo WhatsApp para montar um treinamento personalizado de acordo com o seu objetivo, nível de conhecimento e disponibilidade. Vamos entender o que você precisa e tirar suas dúvidas sobre o treinamento.",
@@ -253,40 +144,11 @@ const CURSOS: Curso[] = [
     id: "working-flair",
     card: `/imagens-cursos/card-flair.webp`,
     titulo: "CURSO DE WORKING FLAIR",
-    subtitulo: "TÉCNICAS DE FLAIR BARTENDING",
+    subtitulo: "TÉCNICAS DE FLAIR BARTENDING (PARTICULAR)",
     descricao:
       "Treinamento prático de Working Flair para bartenders que desejam desenvolver movimentos funcionais com garrafas e utensílios de bar, incorporando técnica, agilidade e estilo à rotina de trabalho.",
     video: "omttiD_19oU",
-    blocos: [
-      {
-        titulo: "O QUE VOU APRENDER",
-        itens: [
-          ["Dosagem e Free Pour", "Dosagem, contagem com o dosador, dosagem livre (free pour) e manuseio correto de dosadores e bicos dosadores."],
-          ["Cortes, servidas e técnicas de serviço", "Aprenda cortes, servidas e diferentes formas elegantes e funcionais de servir bebidas durante o trabalho."],
-          ["Flair funcional e Working Flair", "Desenvolva técnicas de Working Flair aplicáveis à rotina profissional do bartender, incorporando movimentos ao serviço de forma funcional."],
-          ["Postura, condução e floreio", "Trabalhe postura, condução e floreios para desenvolver maior controle, naturalidade e apresentação durante a execução dos movimentos."],
-          ["Contato, arremessos e equilíbrio", "Pratique técnicas de contato, arremessos e equilíbrio utilizadas no Working Flair, desenvolvendo coordenação e domínio dos movimentos."],
-          ["Produção de coquetéis com Working Flair", "Aprenda os processos de preparo de coquetéis batidos, mexidos e montados e como encaixar os movimentos de flair durante a produção dos drinks."],
-          ["Movimentos podem ser gravados para treino", "Durante o treinamento, os movimentos realizados pelo aluno poderão ser gravados com o próprio celular para continuar praticando após a conclusão do curso."],
-        ],
-      },
-      {
-        titulo: "COMO FUNCIONA O CURSO",
-        itens: [
-          ["12 horas de treinamento prático", "O curso é realizado em 2 dias de treinamento, com 6 horas de aula por dia."],
-          ["Treinamento focado na prática", "As técnicas e movimentos são desenvolvidos na prática durante as aulas, permitindo que o aluno treine e aperfeiçoe cada execução."],
-          ["Aplicação profissional", "O treinamento é voltado para a aplicação do Working Flair na rotina do bartender, integrando os movimentos ao preparo e serviço dos coquetéis."],
-        ],
-      },
-      {
-        titulo: "MATERIAIS E FERRAMENTAS INCLUÍDOS",
-        itens: [
-          ["Materiais e equipamentos para o treinamento", "Todos os materiais e equipamentos necessários para a realização das atividades práticas são disponibilizados durante o curso."],
-          ["Gravação das aulas práticas", "Durante o treinamento, as técnicas e os movimentos são gravados diretamente no celular do aluno, permitindo rever o conteúdo e continuar praticando após o curso."],
-          ["Certificado em português e inglês", "Certificação bilíngue para comprovação da formação no Brasil e no exterior."],
-        ],
-      },
-    ],
+    blocos: [       {         titulo: "O CURSO EM RESUMO",         itens: [           ["Turmas agendadas", "Datas marcadas sob consulta, por ser treinamento particular agendado."],           ["12 horas em 2 dias", "6 horas de treinamento prático por dia, com foco total na prática."],           ["Flair funcional para o trabalho", "Dosagem e free pour, cortes, servidas, postura, contato, arremessos e equilíbrio aplicados ao preparo de coquetéis."],           ["Treino gravado para você", "Os movimentos podem ser gravados no seu celular para continuar praticando depois do curso."],           ["Tudo incluso no curso", "Materiais e equipamentos fornecidos e certificado em português e inglês."],           ["Investimento sob consulta", "Valores e formas de pagamento pelo WhatsApp, no botão abaixo."],         ],       },     ],
     ctaTitulo: "Pronto para desenvolver suas habilidades com Working Flair?",
     ctaTexto: [
       "Fale com a nossa equipe pelo WhatsApp para consultar as próximas turmas, valores e formas de pagamento. Vamos entender o seu objetivo e tirar suas dúvidas sobre o treinamento.",
@@ -448,7 +310,7 @@ function SecaoCurso({ curso }: { curso: Curso }) {
   );
 }
 
-function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); const conversaoContatoDisparada = useRef(false); useEffect(() => { const el = formRef.current; if (!el || typeof MutationObserver === "undefined") return; const verificarSucessoForm = () => { if (conversaoContatoDisparada.current) return; if (el.textContent?.includes("Recebido,")) { conversaoContatoDisparada.current = true; dispararConversaoContatoSite(); } }; verificarSucessoForm(); const observer = new MutationObserver(verificarSucessoForm); observer.observe(el, { childList: true, subtree: true, characterData: true }); return () => observer.disconnect(); }, []);
+function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); const conversaoContatoDisparada = useRef(false); useEffect(() => { const el = formRef.current; if (!el || typeof MutationObserver === "undefined") return; const verificarSucessoForm = () => { if (conversaoContatoDisparada.current) return; if (el.textContent?.includes("Recebido,")) { conversaoContatoDisparada.current = true; dispararConversaoContatoSite(); } }; verificarSucessoForm(); const observer = new MutationObserver(verificarSucessoForm); observer.observe(el, { childList: true, subtree: true, characterData: true }); return () => observer.disconnect(); }, []); useEffect(() => { if (!window.location.hash) return; let tentativas = 0; const tentar = () => { const el = document.querySelector(window.location.hash); if (el) { el.scrollIntoView(); return; } tentativas += 1; if (tentativas < 10) setTimeout(tentar, 300); }; tentar(); }, []);
   return (
     <div className="bg-black text-white">
       <header className="bg-black px-5 pb-2 pt-5 text-center">
@@ -479,7 +341,7 @@ function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); 
               mixologia.
             </p>
             <div className="mt-7">
-              <BotaoWhats href={WA_GERAL}>Tire suas dúvidas</BotaoWhats>
+              <BotaoWhats href={WA_GERAL}>Chamar no WhatsApp</BotaoWhats>
             </div>
           </div>
           <div className="flex justify-center">
