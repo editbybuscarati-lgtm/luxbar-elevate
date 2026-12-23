@@ -63,7 +63,6 @@ type Item = [titulo: string, descricao: string];
 type Bloco = { titulo: string; intro?: string; itens: Item[] };
 type Curso = {
   id: string;
-  card: string;
   titulo: string;
   subtitulo: string;
   descricao: string;
@@ -77,7 +76,6 @@ type Curso = {
 const CURSOS: Curso[] = [
   {
     id: "bartender-iniciante",
-    card: `/imagens-cursos/card-iniciante.webp`,
     titulo: "BARTENDER PROFISSIONAL INICIANTE",
     subtitulo: "FORMAÇÃO PROFISSIONAL",
     descricao:
@@ -94,7 +92,6 @@ const CURSOS: Curso[] = [
   },
   {
     id: "mixologia",
-    card: `/imagens-cursos/card-mixologia.webp`,
     titulo: "CURSO DE COQUETELARIA E MIXOLOGIA",
     subtitulo: "FORMAÇÃO DE BARTENDER",
     descricao:
@@ -110,7 +107,6 @@ const CURSOS: Curso[] = [
   },
   {
     id: "bartender-intensivo",
-    card: `/imagens-cursos/card-intensivo.webp`,
     titulo: "CURSO INTENSIVO DE BARTENDER",
     subtitulo: "FORMAÇÃO INTENSIVA",
     descricao:
@@ -126,7 +122,6 @@ const CURSOS: Curso[] = [
   },
   {
     id: "curso-particular",
-    card: `/imagens-cursos/card-particular.webp`,
     titulo: "CURSO PARTICULAR DE BARTENDER",
     subtitulo: "TREINAMENTO PERSONALIZADO",
     descricao:
@@ -142,7 +137,6 @@ const CURSOS: Curso[] = [
   },
   {
     id: "working-flair",
-    card: `/imagens-cursos/card-flair.webp`,
     titulo: "CURSO DE WORKING FLAIR",
     subtitulo: "TÉCNICAS DE FLAIR BARTENDING (PARTICULAR)",
     descricao:
@@ -346,40 +340,6 @@ function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); 
           </div>
           <div className="flex justify-center">
             <VerticalVideo youtubeId="AlBxiyquSCg" poster="https://i.ytimg.com/vi/AlBxiyquSCg/oar1.jpg" title="" />
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="cursos-luxbar"
-        className="relative scroll-mt-6 bg-cover bg-center"
-        style={{ backgroundImage: `url(${BG_04})` }}
-      >
-        <div className="absolute inset-0 bg-black/70" aria-hidden />
-        <div className="relative mx-auto max-w-6xl px-5 py-10 sm:py-14">
-          <h2 className="text-center font-display text-3xl font-bold sm:text-4xl">
-            Conheça Nossos Cursos
-          </h2>
-          <div className="mx-auto mt-4 h-[3px] w-16 bg-[#f5cc68]" aria-hidden />
-          <p className="mx-auto mt-5 max-w-2xl text-center text-lg leading-relaxed text-white/85">
-            Escolha o curso que mais combina com o seu objetivo e clique para
-            conhecer todos os detalhes da formação.
-          </p>
-          <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
-            {CURSOS.map((curso) => (
-              <a
-                key={curso.id}
-                href={`#${curso.id}`}
-                className="group mx-auto block w-full max-w-sm overflow-hidden rounded-2xl border border-[#f5cc68]/50 transition hover:border-[#f5cc68] lg:max-w-none"
-              >
-                <img
-                  src={curso.card}
-                  alt=""
-                  loading="lazy"
-                  className="w-full transition duration-300 group-hover:scale-[1.03]"
-                />
-              </a>
-            ))}
           </div>
         </div>
       </section>
