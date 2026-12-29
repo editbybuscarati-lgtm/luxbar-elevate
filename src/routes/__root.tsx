@@ -8,12 +8,13 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { type ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { Header } from "@/components/lux/Header";
 import { Footer } from "@/components/lux/Footer";
 import { WhatsAppButton } from "@/components/lux/WhatsAppButton";
+import { capturarClickId } from "@/lib/click-id";
 import { Toaster } from "@/components/ui/sonner";
 
 function NotFoundComponent() {
@@ -161,6 +162,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const pathnameAtual = useRouterState({ select: (s) => s.location.pathname });
+  useEffect(() => {
+    capturarClickId();
+  }, [pathnameAtual]);
   const isStandalonePage = useRouterState({
     select: (state) =>
       state.matches.some(

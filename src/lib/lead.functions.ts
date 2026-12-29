@@ -20,9 +20,15 @@ export type LeadInput = {
   whatsapp: string;
   curso: string;
   pagina?: string;
+  origem?: string;
+  /** Identificador do clique de anúncio (gclid/gbraid/wbraid) capturado no site. */
+  gclid?: string;
   utm?: Record<string, string>;
   website?: string; // honeypot
 };
+
+/** Campo personalizado "GCLID" dos leads no Kommo (criado em 29/12/2026). */
+const KOMMO_GCLID_FIELD_ID = 4386617;
 
 type CanalStatus = string;
 export type LeadResult = { ok: boolean; kommo: CanalStatus; email: CanalStatus };
@@ -96,6 +102,16 @@ async function enviarKommo(
             leads: [
               {
                 name: `${lead.nome} — ${lead.curso}`,
+                ...(lead.gclid
+                  ? {
+                      custom_fields_values: [
+                        {
+                          field_id: KOMMO_GCLID_FIELD_ID,
+                          values: [{ value: lead.gclid }],
+                        },
+                      ],
+                    }
+                  : {}),
                 _embedded: {
                   tags: [{ name: "landing-cursos" }, { name: lead.pagina || "landing-cursos" }],
                 },
@@ -134,6 +150,7 @@ async function enviarEmail(
       `WhatsApp: ${lead.whatsapp}`,
       `Curso de interesse: ${lead.curso}`,
       `Página: ${lead.pagina ?? "landing-cursos"}`,
+      lead.gclid ? `GCLID: ${lead.gclid}` : "",
       lead.utm && Object.keys(lead.utm).length ? `UTM: ${JSON.stringify(lead.utm)}` : "",
     ]
       .filter(Boolean)

@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { CheckCircle2 } from "lucide-react";
 import { submitLead } from "@/lib/lead.functions";
+import { lerClickId, clickIdPrincipal } from "@/lib/click-id";
 import { trackEvent, whatsappLink } from "@/data/site";
 
 /** Nomes exatos dos cursos da landing atual do Steeven. */
@@ -53,8 +54,16 @@ export function LeadForm({
     setErro("");
     setEstado("enviando");
     try {
+      const click = lerClickId();
       const res = await submitLead({
-        data: { nome: nome.trim(), whatsapp: digitos, curso, origem },
+        data: {
+          nome: nome.trim(),
+          whatsapp: digitos,
+          curso,
+          origem,
+          gclid: clickIdPrincipal(click),
+          utm: click?.utm,
+        },
       });
       if (!res?.ok) { setEstado("erro"); return; }
       setEstado("ok");
