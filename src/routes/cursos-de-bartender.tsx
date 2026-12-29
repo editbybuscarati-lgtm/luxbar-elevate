@@ -30,16 +30,6 @@ export const Route = createFileRoute("/cursos-de-bartender")({
           "Cursos presenciais para quem deseja iniciar uma carreira como bartender ou se aperfeiçoar profissionalmente. Formação prática, do básico ao avançado, com diferentes opções de cursos em bartender, coquetelaria e mixologia.",
       },
     ],
-    scripts: [
-      {
-        src: "https://www.googletagmanager.com/gtag/js?id=AW-831110552",
-        async: true,
-      },
-      {
-        children:
-          "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-831110552');",
-      },
-    ],
   }),
   component: LandingCursos,
 });
@@ -219,14 +209,8 @@ const GALERIA = [
 const btnAmarelo =
   "inline-flex items-center justify-center gap-2 rounded-md bg-[#f5cc68] px-7 py-3.5 font-display text-base font-bold uppercase text-black transition hover:brightness-110";
 
-function dispararConversaoContatoSite() { const w = window as unknown as { gtag?: (...args: unknown[]) => void }; if (typeof w.gtag === "function") { w.gtag("event", "conversion", { send_to: "AW-831110552/JcwwCP7v6KMZEJj7powD" }); } } function dispararConversaoWhats() {
+function dispararConversaoWhats() {
   trackEvent("whatsapp_click", { origin: "landing-cursos" });
-  const w = window as unknown as { gtag?: (...args: unknown[]) => void };
-  if (typeof w.gtag === "function") {
-    w.gtag("event", "conversion", {
-      send_to: "AW-831110552/6SgaCPvv6KMZEJj7powD",
-    });
-  }
 }
 
 function BotaoWhats({ href, children }: { href: string; children: string }) {
@@ -304,7 +288,7 @@ function SecaoCurso({ curso }: { curso: Curso }) {
   );
 }
 
-function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); const conversaoContatoDisparada = useRef(false); useEffect(() => { const el = formRef.current; if (!el || typeof MutationObserver === "undefined") return; const verificarSucessoForm = () => { if (conversaoContatoDisparada.current) return; if (el.textContent?.includes("Recebido,")) { conversaoContatoDisparada.current = true; dispararConversaoContatoSite(); } }; verificarSucessoForm(); const observer = new MutationObserver(verificarSucessoForm); observer.observe(el, { childList: true, subtree: true, characterData: true }); return () => observer.disconnect(); }, []); useEffect(() => { if (!window.location.hash) return; let tentativas = 0; const tentar = () => { const el = document.querySelector(window.location.hash); if (el) { el.scrollIntoView(); return; } tentativas += 1; if (tentativas < 10) setTimeout(tentar, 300); }; tentar(); }, []);
+function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); useEffect(() => { if (!window.location.hash) return; let tentativas = 0; const tentar = () => { const el = document.querySelector(window.location.hash); if (el) { el.scrollIntoView(); return; } tentativas += 1; if (tentativas < 10) setTimeout(tentar, 300); }; tentar(); }, []);
   return (
     <div className="bg-black text-white">
       <header className="bg-black px-5 pb-2 pt-5 text-center">
