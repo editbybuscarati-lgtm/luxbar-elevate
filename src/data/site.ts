@@ -1,4 +1,5 @@
 export const site = {
+  url: "https://luxbar.com.br",
   name: "LuxBar",
   fullName: "LuxBar — O Espaço do Bartender",
   instagram: "@luxbaroficial",
