@@ -1,6 +1,7 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { getBlogPostList } from "@/lib/blog.functions";
 import { formatBlogDate } from "@/lib/blog-utils";
+import { responsiveProps } from "@/lib/responsive-image";
 import { site } from "@/data/site";
 
 export const Route = createFileRoute("/blog/")({
@@ -66,6 +67,10 @@ function BlogPage() {
                 <img
                   src={post.coverImage}
                   alt={post.title}
+                  {...responsiveProps(
+                    post.coverImage,
+                    "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw",
+                  )}
                   loading="lazy"
                   className="aspect-[16/9] w-full object-cover"
                 />

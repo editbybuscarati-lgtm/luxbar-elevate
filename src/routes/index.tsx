@@ -78,6 +78,7 @@ function Index() {
             alt={photos.turmaAgosto.alt}
             ratio="4 / 5"
             priority
+            sizes="(max-width: 1023px) 100vw, 50vw"
             className="lg:aspect-[4/5]"
           />
         </div>

@@ -32,7 +32,12 @@ export const Route = createFileRoute("/cursos-de-bartender")({
       { property: "og:url", content: `${site.url}/cursos-de-bartender` },
       { property: "og:type", content: "website" },
     ],
-    links: [{ rel: "canonical", href: `${site.url}/cursos-de-bartender` }],
+    links: [
+      { rel: "canonical", href: `${site.url}/cursos-de-bartender` },
+      // A imagem de fundo do topo (BG_03) é a maior imagem da primeira tela:
+      // preload com prioridade alta para o navegador buscá-la cedo.
+      { rel: "preload", as: "image", href: BG_03, fetchPriority: "high" },
+    ],
   }),
   component: LandingCursos,
 });
@@ -298,6 +303,8 @@ function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); 
         <img
           src={LOGO}
           alt=""
+          width={352}
+          height={352}
           className="mx-auto h-32 w-32 rounded-full object-cover sm:h-44 sm:w-44"
         />
       </header>
@@ -369,7 +376,12 @@ function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); 
           <img
             src={FOTO_LUXBAR}
             alt=""
-            loading="lazy"
+            width={1152}
+            height={1536}
+            srcSet={`${UP}/2026/09/foto-luxbar-site-otimizada-768x1024.jpg 768w, ${FOTO_LUXBAR} 1152w`}
+            sizes="(max-width: 767px) 100vw, 576px"
+            loading="eager"
+            fetchPriority="high"
             className="w-full rounded-[20px] border border-[#f5cc68] object-cover"
           />
         </div>

@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { responsiveProps } from "@/lib/responsive-image";
 
 /**
  * Placeholder premium para fotos/vídeos reais da LuxBar.
@@ -42,26 +43,33 @@ export function MediaPlaceholder({
   );
 }
 
-/** Foto real da LuxBar, com o mesmo enquadramento dos placeholders. */
+/** Foto real da LuxBar, com o mesmo enquadramento dos placeholders.
+ * Com srcset/sizes e dimensões declaradas quando a imagem tem variantes
+ * geradas (Correção 4 da auditoria); `priority` marca a imagem principal
+ * da página (carregamento imediato e prioridade alta, sem lazy). */
 export function LuxImage({
   src,
   alt,
   ratio = "16 / 9",
   className,
   priority,
+  sizes = "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw",
 }: {
   src: string;
   alt: string;
   ratio?: string;
   className?: string;
   priority?: boolean;
+  sizes?: string;
 }) {
   return (
     <img
       src={src}
       alt={alt}
+      {...responsiveProps(src, sizes)}
       style={{ aspectRatio: ratio }}
       loading={priority ? "eager" : "lazy"}
+      fetchPriority={priority ? "high" : undefined}
       decoding="async"
       className={cn("w-full rounded-xs object-cover", className)}
     />

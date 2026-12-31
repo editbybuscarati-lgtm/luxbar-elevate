@@ -3,6 +3,7 @@ import { MessageCircle } from "lucide-react";
 import type { BlogContentBlock } from "@/data/blog";
 import { getBlogPostBySlug } from "@/lib/blog.functions";
 import { formatBlogDate } from "@/lib/blog-utils";
+import { responsiveProps } from "@/lib/responsive-image";
 import { site, whatsappLink } from "@/data/site";
 import { LeadForm } from "@/components/lux/LeadForm";
 
@@ -93,6 +94,7 @@ function BlogArticlePage() {
         <img
           src={post.coverImage}
           alt={post.title}
+          {...responsiveProps(post.coverImage, "(max-width: 768px) 100vw, 768px")}
           className="mt-8 aspect-[16/9] w-full rounded-2xl object-cover"
         />
 
