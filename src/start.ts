@@ -27,6 +27,8 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   "/consultoria/precificacao": "/consultoria-de-bar",
   "/treinamento-de-equipe": "/consultoria-de-bar",
   "/sobre": "/a-luxbar",
+  "/bar-em-sao-paulo": "/cursos-de-bartender",
+  "/bar-em-casa": "/eventos",
 };
 
 // Endereço principal do site: https://luxbar.com.br. As variantes www e http
