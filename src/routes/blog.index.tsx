@@ -1,8 +1,10 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
-import { blogPosts, formatBlogDate } from "@/data/blog";
+import { getBlogPostList } from "@/lib/blog.functions";
+import { formatBlogDate } from "@/lib/blog-utils";
 import { site } from "@/data/site";
 
 export const Route = createFileRoute("/blog/")({
+  loader: async () => ({ posts: await getBlogPostList() }),
   head: () => ({
     meta: [
       { title: "LuxBar | Blog de Bartender, Barman, Mixologia e Carreira" },
@@ -34,6 +36,8 @@ export const Route = createFileRoute("/blog/")({
 });
 
 function BlogPage() {
+  const { posts } = Route.useLoaderData();
+
   return (
     <main className="bg-ink text-bone">
       <section className="container-lux py-16 md:py-20">
@@ -49,7 +53,7 @@ function BlogPage() {
         </p>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {blogPosts.map((post) => (
+          {posts.map((post) => (
             <article
               key={post.slug}
               className="group overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition-colors hover:border-copper/50"

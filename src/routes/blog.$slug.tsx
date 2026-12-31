@@ -1,13 +1,14 @@
 import { Link, createFileRoute, notFound } from "@tanstack/react-router";
 import { MessageCircle } from "lucide-react";
-import { formatBlogDate, getBlogPost } from "@/data/blog";
 import type { BlogContentBlock } from "@/data/blog";
+import { getBlogPostBySlug } from "@/lib/blog.functions";
+import { formatBlogDate } from "@/lib/blog-utils";
 import { site, whatsappLink } from "@/data/site";
 import { LeadForm } from "@/components/lux/LeadForm";
 
 export const Route = createFileRoute("/blog/$slug")({
-  loader: ({ params }) => {
-    const post = getBlogPost(params.slug);
+  loader: async ({ params }) => {
+    const post = await getBlogPostBySlug({ data: params.slug });
     if (!post) throw notFound();
     return { post };
   },

@@ -5821,11 +5821,6 @@ export function getBlogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
 }
 
-export function formatBlogDate(date: string): string {
-  const [year, month, day] = date.split("-").map(Number);
-  return new Date(year, month - 1, day).toLocaleDateString("pt-BR", {
-    day: "2-digit",
-    month: "long",
-    year: "numeric",
-  });
-}
+// `formatBlogDate` fica em `src/lib/blog-utils.ts` (arquivo leve, sem os
+// dados dos artigos) para as rotas poderem formatar a data sem importar
+// este arquivo inteiro no pacote do cliente.
