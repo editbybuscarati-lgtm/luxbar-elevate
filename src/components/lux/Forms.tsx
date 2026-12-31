@@ -1,7 +1,6 @@
 import { useState, type FormEvent, type ReactNode } from "react";
 import { toast } from "sonner";
 import { LuxButton } from "./Button";
-import { trackEvent } from "@/data/site";
 import { cn } from "@/lib/utils";
 
 function Field({
@@ -45,8 +44,9 @@ function useFormSubmit(formName: string) {
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setSending(true);
-    trackEvent("form_submit", { form: formName });
     // [INTEGRAÇÃO DE ENVIO A DEFINIR] — conectar a e-mail/CRM/Cloud do cliente.
+    // Sem evento de sucesso aqui: este formulário ainda não envia de verdade,
+    // então nenhum disparo de conversão pode sair do submit dele.
     setTimeout(() => {
       setSending(false);
       e.currentTarget?.reset?.();
