@@ -29,7 +29,7 @@ function LinksPage() {
         className="w-full max-w-lg border border-ink/15 bg-background px-5 py-8 text-center shadow-sm sm:px-10 sm:py-12"
       >
         <img
-          src="/assets/luxbar-logo-transparent.png"
+          src="/assets/luxbar-logo-transparent-192.png"
           alt="LuxBar"
           width={96}
           height={96}
