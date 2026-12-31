@@ -145,6 +145,18 @@ function BlogArticlePage() {
 }
 
 function BlogBlock({ block }: { block: BlogContentBlock }) {
+  if (block.type === "image") {
+    return (
+      <img
+        src={block.src}
+        alt={block.alt}
+        width={block.width}
+        height={block.height}
+        loading="lazy"
+        className="h-auto w-full rounded-2xl"
+      />
+    );
+  }
   if (block.type === "heading2") {
     return (
       <h2 className="pt-6 font-display text-2xl font-semibold text-bone md:text-3xl">
