@@ -36,7 +36,7 @@ export const Route = createFileRoute("/cursos-de-bartender")({
       { rel: "canonical", href: `${site.url}/cursos-de-bartender` },
       // A imagem de fundo do topo (BG_03) é a maior imagem da primeira tela:
       // preload com prioridade alta para o navegador buscá-la cedo.
-      { rel: "preload", as: "image", href: BG_03, fetchPriority: "high" },
+      { rel: "preload", as: "image", href: "/assets/bg-cursos-mobile-768.webp", media: "(max-width: 767px)", fetchPriority: "high" }, { rel: "preload", as: "image", href: BG_03, media: "(min-width: 768px)", fetchPriority: "high" },
     ],
   }),
   component: LandingCursos,
@@ -298,7 +298,7 @@ function SecaoCurso({ curso }: { curso: Curso }) {
 
 function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); useEffect(() => { if (!window.location.hash) return; let tentativas = 0; const tentar = () => { const el = document.querySelector(window.location.hash); if (el) { el.scrollIntoView(); return; } tentativas += 1; if (tentativas < 10) setTimeout(tentar, 300); }; tentar(); }, []);
   return (
-    <div className="bg-black text-white">
+    <div className="bg-black text-white"><style>{`@media (max-width: 767px) { .bg-cursos-hero { background-image: url(/assets/bg-cursos-mobile-768.webp) !important; } }`}</style>
       <header className="bg-black px-5 pb-2 pt-5 text-center">
         <img
           src={LOGO}
@@ -310,7 +310,7 @@ function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); 
       </header>
 
       <section
-        className="relative bg-cover bg-center"
+        className="relative bg-cover bg-center bg-cursos-hero"
         style={{ backgroundImage: `url(${BG_03})` }}
       >
         <div className="absolute inset-0 bg-black/55" aria-hidden />
@@ -341,7 +341,7 @@ function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); 
 
       <section
         id="aluxbar"
-        className="relative scroll-mt-6 bg-cover bg-center"
+        className="relative scroll-mt-6 bg-cover bg-center bg-cursos-hero"
         style={{ backgroundImage: `url(${BG_03})` }}
       >
         <div className="absolute inset-0 bg-black/70" aria-hidden />
