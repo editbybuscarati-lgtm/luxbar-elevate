@@ -689,12 +689,13 @@ const allCourses: Course[] = [
   },
 ];
 
-// O curso online fica preservado, mas desativado neste site institucional.
+// As listagens usam só os cursos presenciais (courses). O curso online fica fora
+// das listagens, mas a página dele abre normalmente: getCourse busca em allCourses.
 const presencialOrder = ["bartender-profissional-iniciante", "coquetelaria-e-mixologia", "bartender-intensivo", "working-flair"];
 export const courses: Course[] = presencialOrder.map((slug) => allCourses.find((course) => course.slug === slug)!);
 
 export function getCourse(slug: string) {
-  return courses.find((c) => c.slug === slug);
+  return allCourses.find((c) => c.slug === slug);
 }
 
 export const courseSelectorOptions: { goal: string; slug: string; note: string }[] = [
