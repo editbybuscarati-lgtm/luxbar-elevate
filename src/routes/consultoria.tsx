@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import type { CSSProperties } from "react";
+import { useEffect, type CSSProperties } from "react";
 import { ArrowRight, Check, TrendingDown } from "lucide-react";
 import { LuxButton } from "@/components/lux/Button";
 import { Section, SectionHeader } from "@/components/lux/Section";
-import { site, trackEvent } from "@/data/site";
+import { site, trackInterestEvent } from "@/data/site";
 /** Consultoria — conteúdo fechado com o Steeven em 17/12/2026.
  * Mesmo layout/identidade da mentoria: fundo preto, dourado #f5cc68,
  * botões amarelos/dourados, fontes Archivo (títulos) e Manrope,
@@ -17,8 +17,18 @@ export const Route = createFileRoute("/consultoria")({
   head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:url", content: `${site.url}/consultoria` }], links: [{ rel: "canonical", href: `${site.url}/consultoria` }] }),
   component: ConsultoriaPage,
 });
+// Evento de clique para a aplicação da consultoria (evento de interesse,
+// não é lead nem conversão): um único disparo por exibição de página,
+// mesmo com vários botões na página e cliques repetidos. A trava é zerada
+// a cada exibição da página (montagem do ConsultoriaPage, abaixo).
+let aplicacaoClickTracked = false;
+function handleAplicacaoClick() {
+  if (aplicacaoClickTracked) return;
+  aplicacaoClickTracked = true;
+  trackInterestEvent("clique_aplicacao_consultoria", { origin: "consultoria" });
+}
 function Cta({ children = "Quero reduzir o custo do meu bar" }: { children?: string }) {
-  return (<LuxButton asChild variant="copper" size="lg"><a href={FORM_URL} target="_blank" rel="noreferrer" onClick={() => trackEvent("form_submit", { form: "consultoria-respondi" })}>{children} <ArrowRight className="h-5 w-5" aria-hidden /></a></LuxButton>);
+  return (<LuxButton asChild variant="copper" size="lg"><a href={FORM_URL} target="_blank" rel="noreferrer" onClick={handleAplicacaoClick}>{children} <ArrowRight className="h-5 w-5" aria-hidden /></a></LuxButton>);
 }
 const ERROS = [
   { titulo: "Dose no olho, sem dosador", texto: "Cada bartender serve uma medida. No fim do mês, a garrafa acaba antes do que a ficha técnica previa — e ninguém sabe para onde foi." },
@@ -29,6 +39,10 @@ const ERROS = [
 ];
 const RECEBE = ["Diagnóstico da operação do bar: onde o custo está vazando", "Padronização de doses, medidas e preparos da carta", "Ficha técnica com custo real de cada drink, decoração incluída", "Reaproveitamento inteligente: suco de limão, cascas em oleo saccharum e frutas em purê congelado", "Treinamento da equipe para executar o padrão todos os dias", "Carta ajustada à realidade e ao público da sua casa"];
 function ConsultoriaPage() {
+  useEffect(() => {
+    aplicacaoClickTracked = false;
+  }, []);
+
   return (
     <main style={GOLD} className="bg-black font-sans text-bone">
       <style>{`a[href*="wa.me"].fixed{display:none!important}`}</style>
@@ -72,7 +86,7 @@ function ConsultoriaPage() {
           <div className="rounded-2xl border border-accent/50 bg-ink p-6"><p className="font-display text-2xl font-extrabold text-bone">Pronto para reduzir o custo do seu bar?</p><p className="mt-2 text-bone/80">Preencha o formulário e conte como é a sua operação. Respondemos com os próximos passos.</p><div className="mt-5"><Cta>Preencher o formulário</Cta></div></div>
         </div>
       </Section>
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-accent/50 bg-black/95 p-3 backdrop-blur sm:hidden"><a href={FORM_URL} target="_blank" rel="noreferrer" className="flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-3.5 font-display text-base font-extrabold uppercase tracking-wide text-accent-foreground">Quero reduzir meu custo <ArrowRight className="h-5 w-5" aria-hidden /></a></div>
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-accent/50 bg-black/95 p-3 backdrop-blur sm:hidden"><a href={FORM_URL} target="_blank" rel="noreferrer" onClick={handleAplicacaoClick} className="flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-3.5 font-display text-base font-extrabold uppercase tracking-wide text-accent-foreground">Quero reduzir meu custo <ArrowRight className="h-5 w-5" aria-hidden /></a></div>
     </main>
   );
 }

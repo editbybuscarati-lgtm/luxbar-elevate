@@ -96,3 +96,19 @@ export function trackEvent(event: ConversionEvent, params: Record<string, unknow
   w.dataLayer = w.dataLayer || [];
   w.dataLayer.push({ event, ...params });
 }
+
+type InterestEvent = "clique_aplicacao_consultoria";
+
+/**
+ * Eventos de interesse (cliques), separados dos eventos de conversão.
+ * `clique_aplicacao_consultoria` registra o clique que leva à aplicação da
+ * consultoria no Respondi: é um clique de interesse, NÃO é lead e NÃO é
+ * conversão. O evento de lead segue sendo só o `generate_lead`, disparado
+ * apenas em envio real de formulário confirmado pelo servidor.
+ */
+export function trackInterestEvent(event: InterestEvent, params: Record<string, unknown> = {}) {
+  if (typeof window === "undefined") return;
+  const w = window as unknown as { dataLayer?: unknown[] };
+  w.dataLayer = w.dataLayer || [];
+  w.dataLayer.push({ event, ...params });
+}
