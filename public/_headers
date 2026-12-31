@@ -1,5 +1,9 @@
-/*
-  Strict-Transport-Security: max-age=31536000; includeSubDomains
-  X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=()
+# AVISO (auditoria 31/12/2026): este deploy (Nitro/Cloudflare via Lovable) NAO
+# respeita public/_headers — os cabecalhos abaixo foram testados no ar e nao
+# apareceram na resposta. Os cabecalhos de seguranca precisam ser criados no
+# painel da Cloudflare (Regras > Regras de resposta / Transform Rules) ou nas
+# configuracoes do Worker. Manter este arquivo so como registro.
+# Strict-Transport-Security: max-age=31536000; includeSubDomains
+# X-Content-Type-Options: nosniff
+# Referrer-Policy: strict-origin-when-cross-origin
+# Permissions-Policy: camera=(), microphone=(), geolocation=()
