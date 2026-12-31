@@ -85,6 +85,7 @@ export const analyticsIds = {
 type ConversionEvent =
   | "whatsapp_click"
   | "form_submit"
+  | "generate_lead"
   | "enroll_click"
   | "course_view";
 

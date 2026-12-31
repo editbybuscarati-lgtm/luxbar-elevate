@@ -67,7 +67,6 @@ export function LeadForm({
       });
       if (!res?.ok) { setEstado("erro"); return; }
       setEstado("ok");
-      trackEvent("form_submit", { curso, origem });
       trackEvent("generate_lead", { curso, origem });
     } catch {
       setEstado("erro");

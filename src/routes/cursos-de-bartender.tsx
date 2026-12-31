@@ -502,9 +502,7 @@ function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); 
         </div>
       </section>
 
-      <div onClickCapture={dispararConversaoWhats}>
-        <WhatsAppButton origin="landing-cursos" />
-      </div>
+      <WhatsAppButton origin="landing-cursos" />
 
       <footer className="border-t border-[#f5cc68]/25 bg-black px-5 py-6 text-center text-[13px] text-white/70">
         © 2026 LuxBar. Todos os direitos reservados.
