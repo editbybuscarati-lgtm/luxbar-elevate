@@ -10,6 +10,7 @@ export const Route = createFileRoute("/links")({
     meta: [
       { title },
       { name: "description", content: description },
+      { name: "robots", content: "noindex, follow" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:url", content: "/links" },
