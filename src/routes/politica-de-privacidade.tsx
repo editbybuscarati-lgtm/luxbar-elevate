@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Breadcrumbs } from "@/components/lux/Breadcrumb";
 import { Section } from "@/components/lux/Section";
+import { site } from "@/data/site";
 
 const title = 'Política de Privacidade | LuxBar';
 const description = 'Política de privacidade da LuxBar — O Espaço do Bartender: como coletamos, usamos e protegemos os dados pessoais dos usuários.';
@@ -12,9 +13,9 @@ export const Route = createFileRoute("/politica-de-privacidade")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/politica-de-privacidade" },
+      { property: "og:url", content: `${site.url}/politica-de-privacidade` },
     ],
-    links: [{ rel: "canonical", href: "/politica-de-privacidade" }],
+    links: [{ rel: "canonical", href: `${site.url}/politica-de-privacidade` }],
   }),
   component: Page,
 });

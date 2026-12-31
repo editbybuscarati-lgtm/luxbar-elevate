@@ -6,6 +6,7 @@ import { CourseSelector } from "@/components/lux/CourseSelector";
 import { Faq } from "@/components/lux/Faq";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { courses } from "@/data/courses";
+import { site } from "@/data/site";
 import { differentials, homeFaq } from "@/data/content";
 
 const title = "Cursos de Bartender, Coquetelaria e Mixologia | LuxBar";
@@ -19,9 +20,9 @@ export const Route = createFileRoute("/cursos/")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/cursos" },
+      { property: "og:url", content: `${site.url}/cursos` },
     ],
-    links: [{ rel: "canonical", href: "/cursos" }],
+    links: [{ rel: "canonical", href: `${site.url}/cursos` }],
     scripts: [
       {
         type: "application/ld+json",

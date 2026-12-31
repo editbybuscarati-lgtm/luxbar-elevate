@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Breadcrumbs } from "@/components/lux/Breadcrumb";
 import { Section } from "@/components/lux/Section";
+import { site } from "@/data/site";
 
 const title = 'Termos de Uso | LuxBar';
 const description = 'Termos de uso do site da LuxBar — O Espaço do Bartender: condições de navegação, matrícula em cursos e contratação de serviços.';
@@ -12,9 +13,9 @@ export const Route = createFileRoute("/termos-de-uso")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/termos-de-uso" },
+      { property: "og:url", content: `${site.url}/termos-de-uso` },
     ],
-    links: [{ rel: "canonical", href: "/termos-de-uso" }],
+    links: [{ rel: "canonical", href: `${site.url}/termos-de-uso` }],
   }),
   component: Page,
 });

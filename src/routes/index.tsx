@@ -18,7 +18,7 @@ import {
   homeFaq,
   methodology,
 } from "@/data/content";
-import { whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
+import { site, whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
 
 const title = "Curso de Bartender em São Paulo | LuxBar — Coquetelaria e Mixologia";
 const description =
@@ -31,10 +31,10 @@ export const Route = createFileRoute("/")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: `${site.url}/` },
       { property: "og:type", content: "website" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: `${site.url}/` }],
   }),
   component: Index,
 });

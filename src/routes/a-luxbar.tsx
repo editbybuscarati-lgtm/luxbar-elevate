@@ -20,9 +20,9 @@ export const Route = createFileRoute("/a-luxbar")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/a-luxbar" },
+      { property: "og:url", content: `${site.url}/a-luxbar` },
     ],
-    links: [{ rel: "canonical", href: "/a-luxbar" }],
+    links: [{ rel: "canonical", href: `${site.url}/a-luxbar` }],
     scripts: [
       {
         type: "application/ld+json",

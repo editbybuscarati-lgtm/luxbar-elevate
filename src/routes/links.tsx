@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import { LuxButton } from "@/components/lux/Button";
+import { site } from "@/data/site";
 
 const title = "Cursos Presenciais e Mentoria | LuxBar";
 const description = "Conheça os cursos presenciais e a Mentoria Bartender Consultor da LuxBar.";
@@ -13,9 +14,9 @@ export const Route = createFileRoute("/links")({
       { name: "robots", content: "noindex, follow" },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/links" },
+      { property: "og:url", content: `${site.url}/links` },
     ],
-    links: [{ rel: "canonical", href: "/links" }],
+    links: [{ rel: "canonical", href: `${site.url}/links` }],
   }),
   component: LinksPage,
 });

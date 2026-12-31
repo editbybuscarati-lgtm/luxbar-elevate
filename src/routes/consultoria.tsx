@@ -3,7 +3,7 @@ import type { CSSProperties } from "react";
 import { ArrowRight, Check, TrendingDown } from "lucide-react";
 import { LuxButton } from "@/components/lux/Button";
 import { Section, SectionHeader } from "@/components/lux/Section";
-import { trackEvent } from "@/data/site";
+import { site, trackEvent } from "@/data/site";
 /** Consultoria — conteúdo fechado com o Steeven em 17/12/2026.
  * Mesmo layout/identidade da mentoria: fundo preto, dourado #f5cc68,
  * botões amarelos/dourados, fontes Archivo (títulos) e Manrope,
@@ -14,7 +14,7 @@ const description = "Consultoria de bar da LuxBar: padronização de doses e pre
 const GOLD = { "--accent": "#f5cc68", "--accent-foreground": "#000000" } as CSSProperties;
 const SEC = "!py-9 sm:!py-16";
 export const Route = createFileRoute("/consultoria")({
-  head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:url", content: "/consultoria" }], links: [{ rel: "canonical", href: "/consultoria" }] }),
+  head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:url", content: `${site.url}/consultoria` }], links: [{ rel: "canonical", href: `${site.url}/consultoria` }] }),
   component: ConsultoriaPage,
 });
 function Cta({ children = "Quero reduzir o custo do meu bar" }: { children?: string }) {

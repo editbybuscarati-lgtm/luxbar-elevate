@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Breadcrumbs } from "@/components/lux/Breadcrumb";
 import { Section } from "@/components/lux/Section";
+import { site } from "@/data/site";
 
 const title = 'Política de Cookies | LuxBar';
 const description = 'Política de cookies da LuxBar: quais cookies utilizamos, para quais finalidades e como o usuário pode gerenciá-los.';
@@ -12,9 +13,9 @@ export const Route = createFileRoute("/politica-de-cookies")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/politica-de-cookies" },
+      { property: "og:url", content: `${site.url}/politica-de-cookies` },
     ],
-    links: [{ rel: "canonical", href: "/politica-de-cookies" }],
+    links: [{ rel: "canonical", href: `${site.url}/politica-de-cookies` }],
   }),
   component: Page,
 });

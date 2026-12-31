@@ -17,9 +17,9 @@ export const Route = createFileRoute("/contato")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/contato" },
+      { property: "og:url", content: `${site.url}/contato` },
     ],
-    links: [{ rel: "canonical", href: "/contato" }],
+    links: [{ rel: "canonical", href: `${site.url}/contato` }],
     scripts: [
       {
         type: "application/ld+json",

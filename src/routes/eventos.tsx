@@ -7,7 +7,7 @@ import { LuxImage } from "@/components/lux/Media";
 import { eventGalleryPhotos, photos } from "@/data/photos";
 import { Section, SectionHeader } from "@/components/lux/Section";
 import { eventTypes } from "@/data/content";
-import { whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
+import { site, whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
 
 const title = "Bar para Eventos e Coquetelaria em São Paulo | LuxBar";
 const description =
@@ -20,9 +20,9 @@ export const Route = createFileRoute("/eventos")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: "/eventos" },
+      { property: "og:url", content: `${site.url}/eventos` },
     ],
-    links: [{ rel: "canonical", href: "/eventos" }],
+    links: [{ rel: "canonical", href: `${site.url}/eventos` }],
     scripts: [
       {
         type: "application/ld+json",

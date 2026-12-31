@@ -15,7 +15,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { getCourse, type Course } from "@/data/courses";
-import { whatsappLink, courseWhatsappMessage, trackEvent } from "@/data/site";
+import { site, whatsappLink, courseWhatsappMessage, trackEvent } from "@/data/site";
 
 export const Route = createFileRoute("/cursos/$slug")({
   loader: ({ params }) => {
@@ -37,9 +37,9 @@ export const Route = createFileRoute("/cursos/$slug")({
         { property: "og:title", content: title },
         { property: "og:description", content: description },
         { property: "og:type", content: "product" },
-        { property: "og:url", content: `/cursos/${params.slug}` },
+        { property: "og:url", content: `${site.url}/cursos/${params.slug}` },
       ],
-      links: [{ rel: "canonical", href: `/cursos/${params.slug}` }],
+      links: [{ rel: "canonical", href: `${site.url}/cursos/${params.slug}` }],
       scripts: [
         {
           type: "application/ld+json",

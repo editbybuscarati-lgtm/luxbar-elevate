@@ -3,7 +3,7 @@ import { Check, Instagram, MapPin, MessageCircle, Star } from "lucide-react";
 import { VerticalVideo } from "@/components/lux/VerticalVideo";
 import { LeadForm } from "@/components/lux/LeadForm";
 import { WhatsAppButton } from "@/components/lux/WhatsAppButton";
-import { useEffect, useRef } from "react";import { trackEvent } from "@/data/site";
+import { useEffect, useRef } from "react";import { site, trackEvent } from "@/data/site";
 
 /**
  * Landing /cursos-de-bartender — conteúdo IDÊNTICO ao da página atual do
@@ -29,7 +29,10 @@ export const Route = createFileRoute("/cursos-de-bartender")({
         content:
           "Cursos presenciais para quem deseja iniciar uma carreira como bartender ou se aperfeiçoar profissionalmente. Formação prática, do básico ao avançado, com diferentes opções de cursos em bartender, coquetelaria e mixologia.",
       },
+      { property: "og:url", content: `${site.url}/cursos-de-bartender` },
+      { property: "og:type", content: "website" },
     ],
+    links: [{ rel: "canonical", href: `${site.url}/cursos-de-bartender` }],
   }),
   component: LandingCursos,
 });
