@@ -1,5 +1,5 @@
 import { useState, type FormEvent, type ReactNode } from "react";
-import { toast } from "sonner";
+import { toast } from "sonner"; import { Toaster } from "@/components/ui/sonner";
 import { LuxButton } from "./Button";
 import { cn } from "@/lib/utils";
 
@@ -61,7 +61,7 @@ function useFormSubmit(formName: string) {
 export function ContactForm() {
   const { sending, onSubmit } = useFormSubmit("contato");
   return (
-    <form onSubmit={onSubmit} className="grid gap-5 sm:grid-cols-2">
+    <> <Toaster position="top-center" /> <form onSubmit={onSubmit} className="grid gap-5 sm:grid-cols-2">
       <Field label="Nome" id="c-nome">
         <input id="c-nome" name="nome" required className={inputClass} autoComplete="given-name" />
       </Field>
@@ -93,14 +93,14 @@ export function ContactForm() {
           {sending ? "Enviando..." : "Enviar mensagem"}
         </LuxButton>
       </div>
-    </form>
+    </form> </>
   );
 }
 
 export function EventQuoteForm() {
   const { sending, onSubmit } = useFormSubmit("orcamento_evento");
   return (
-    <form onSubmit={onSubmit} className="grid gap-5 sm:grid-cols-2">
+    <> <Toaster position="top-center" /> <form onSubmit={onSubmit} className="grid gap-5 sm:grid-cols-2">
       <Field label="Nome" id="e-nome">
         <input id="e-nome" name="nome" required className={inputClass} autoComplete="given-name" />
       </Field>
@@ -155,6 +155,6 @@ export function EventQuoteForm() {
           {sending ? "Enviando..." : "Solicitar orçamento"}
         </LuxButton>
       </div>
-    </form>
+    </form> </>
   );
 }
