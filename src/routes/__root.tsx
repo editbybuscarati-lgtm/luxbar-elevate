@@ -15,7 +15,7 @@ import { Header } from "@/components/lux/Header";
 import { Footer } from "@/components/lux/Footer";
 import { WhatsAppButton } from "@/components/lux/WhatsAppButton";
 import { capturarClickId } from "@/lib/click-id";
-import { Toaster } from "@/components/ui/sonner";
+ 
 
 function NotFoundComponent() {
   return (
@@ -181,7 +181,7 @@ function RootComponent() {
             <WhatsAppButton />
           </>
         )}
-        <Toaster position="top-center" />
+         
       </div>
     </QueryClientProvider>
   );
