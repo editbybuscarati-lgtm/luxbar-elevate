@@ -379,7 +379,7 @@ function LandingCursos() { const formRef = useRef<HTMLDivElement | null>(null); 
             width={1152}
             height={1536}
             srcSet={`${UP}/2026/09/foto-luxbar-site-otimizada-768x1024.jpg 768w, ${FOTO_LUXBAR} 1152w`}
-            sizes="(max-width: 767px) 100vw, 576px"           
+            sizes="(max-width: 767px) 100vw, 576px" loading="lazy"           
             
             className="w-full rounded-[20px] border border-[#f5cc68] object-cover"
           />
