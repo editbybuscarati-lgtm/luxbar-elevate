@@ -45,19 +45,6 @@ const IMG = [
 
 export const blogPosts: BlogPost[] = [
   {
-    slug: "artigo-de-teste-da-rotina-de-publicacao",
-    title: "Artigo de teste da rotina de publicação",
-    date: "2026-12-31",
-    category: "Teste",
-    excerpt: "Artigo temporário criado só para testar a rotina diária de publicação do blog. Será removido em seguida.",
-    coverImage: IMG[0],
-    content: [
-      { type: "paragraph", text: "Texto de teste da rotina de publicação do blog da LuxBar, criado na auditoria de 31 de dezembro de 2026 para provar que o fluxo de publicar e retirar um artigo continua funcionando depois da mudança no carregamento dos dados do blog." },
-      { type: "heading2", text: "Seção de teste" },
-      { type: "paragraph", text: "Se você está lendo esta página fora do contexto do teste, ela não deveria estar no ar: a remoção faz parte do mesmo teste." },
-    ],
-  },
-  {
     slug: "curva-abc-do-bar-estoque",
     title: "Curva ABC do bar: onde o dinheiro do estoque está parado",
     date: "2026-12-31",
