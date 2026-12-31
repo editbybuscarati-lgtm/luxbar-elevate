@@ -31,6 +31,36 @@ export const Route = createFileRoute("/blog/$slug")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: `${site.url}/blog/${loaderData?.post.slug}` }],
+    scripts: loaderData?.post
+      ? [
+          {
+            type: "application/ld+json",
+            children: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Article",
+              headline: loaderData.post.title,
+              description: loaderData.post.excerpt,
+              image: [
+                loaderData.post.coverImage.startsWith("http")
+                  ? loaderData.post.coverImage
+                  : `${site.url}${loaderData.post.coverImage}`,
+              ],
+              datePublished: loaderData.post.date,
+              author: {
+                "@type": "Organization",
+                name: "LuxBar — O Espaço do Bartender",
+                url: site.url,
+              },
+              publisher: {
+                "@type": "Organization",
+                name: "LuxBar — O Espaço do Bartender",
+                url: site.url,
+              },
+              mainEntityOfPage: `${site.url}/blog/${loaderData.post.slug}`,
+            }),
+          },
+        ]
+      : [],
   }),
   component: BlogArticlePage,
 });
