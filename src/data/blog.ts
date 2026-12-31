@@ -3387,7 +3387,6 @@ export const blogPosts: BlogPost[] = [
       { type: "paragraph", text: "O lucro médio de um bar varia bastante, mas a margem líquida geralmente fica entre 12% e 20% do faturamento. Bons controles de estoque, precificação adequada e gestão financeira são determinantes para manter o negócio saudável e competitivo a longo prazo." },
     ],
   },
-  { slug: "como-montar-uma-carta-de-drinks", title: "Como montar uma carta de drinks lucrativa", date: "2026-09-09", category: "Empreendedorismo", excerpt: "Aprenda a montar uma carta de drinks lucrativa, com precificação e giro.", coverImage: IMG[9], content: null },
   {
     slug: "mercado-de-trabalho-para-bartender-salarios-areas-oportunidades",
     title: "Mercado de trabalho para bartender: salários, áreas e oportunidades",
@@ -3463,7 +3462,6 @@ export const blogPosts: BlogPost[] = [
       { type: "paragraph", text: "Na minha visão, sim. O setor de bares, restaurantes e eventos segue em fase de expansão, e a busca por experiências diferenciadas mantém alta procura por bartenders capacitados. O profissional encontra variedade de atuação, boas perspectivas de crescimento, possibilidade de ganhos com gorjetas, eventos e trabalhos extras, além da chance de empreender e ser valorizado pela criatividade. É uma carreira que pode trazer satisfação financeira e pessoal, especialmente para quem buscar crescimento e formação de qualidade." },
     ],
   },
-  { slug: "bartender-para-eventos-guia-completo-contratar-trabalhar", title: "Bartender para eventos: guia completo para contratar e trabalhar", date: "2026-09-09", category: "Eventos", excerpt: "Guia completo para contratar ou trabalhar como bartender para eventos.", coverImage: IMG[11], content: null },
   {
     slug: "consultoria-para-bares-aumentar-lucros",
     title: "Consultoria para bares: guia completo para aumentar lucros",
@@ -4129,7 +4127,6 @@ export const blogPosts: BlogPost[] = [
       { type: "paragraph", text: "Entre os maiores motivos estão: porcionamento incorreto, erros em receitas, falta de controle no estoque, perdas por validade vencida, armazenamento inadequado, ausência de treinamento, uso abusivo de gelo, desperdício de guarnições e falta de auditoria constante. Corrigir cada um desses pontos é garantia de mais lucro e menos dor de cabeça no dia a dia do bar." },
     ],
   },
-  { slug: "menu-de-drinks-para-casamento-guia-completo", title: "Menu de drinks para casamento: guia completo", date: "2026-09-09", category: "Eventos", excerpt: "Guia completo de menu de drinks para casamento, do clássico ao autoral.", coverImage: IMG[5], content: null },
   {
     slug: "drinks-para-eventos-corporativos-guia-completo",
     title: "Drinks para eventos corporativos: guia completo",
@@ -4677,7 +4674,6 @@ export const blogPosts: BlogPost[] = [
       { type: "paragraph", text: "Basta ter acesso à internet e vontade de aprender. Não há pré-requisito técnico, e muitos cursos aceitam qualquer pessoa maior de 18 anos. Ter utensílios básicos de bar em casa potencializa o resultado prático dos treinamentos online." },
     ],
   },
-  { slug: "salario-de-bartender-2026-media-salarial-2", title: "Salário de bartender em 2026: média salarial e faixas", date: "2026-09-09", category: "Carreira", excerpt: "Confira a média salarial de bartender em 2026, quanto ganha um iniciante e um profissional experiente.", coverImage: IMG[12], content: null },
   {
     slug: "diferenca-entre-bartender-e-barman",
     title: "Bartender vs barman: diferenças, funções e perfil profissional",
