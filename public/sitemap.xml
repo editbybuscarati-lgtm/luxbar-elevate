@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Sitemap da LuxBar — gerado a partir das rotas públicas em src/routes/. -->
-<!-- A página /links não entra aqui porque o robots.txt a mantém fora do índice (Disallow: /links). -->
-<!-- As URLs /blog e /blog/<slug> vêm de src/data/blog.ts; ao publicar um artigo novo, adicione a URL aqui. -->
+<!-- Sitemap da LuxBar — GERADO por scripts/generate-sitemap.mjs a partir de src/data/blog.ts, src/data/courses.ts e das rotas fixas. Não edite à mão: rode o script. -->
+<!-- A página /links não entra aqui: ela não é página de índice do site. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://luxbar.com.br/</loc>
@@ -28,13 +27,13 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://luxbar.com.br/cursos/bartender-profissional-iniciante</loc>
+    <loc>https://luxbar.com.br/cursos/bartender-intensivo</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://luxbar.com.br/cursos/bartender-intensivo</loc>
+    <loc>https://luxbar.com.br/cursos/bartender-profissional-iniciante</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -46,13 +45,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://luxbar.com.br/cursos/working-flair</loc>
+    <loc>https://luxbar.com.br/cursos/bartender-profissional-online</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://luxbar.com.br/cursos/bartender-profissional-online</loc>
+    <loc>https://luxbar.com.br/cursos/working-flair</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -104,6 +103,72 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/curva-abc-do-bar-estoque</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/custo-por-ml-comparar-fornecedor-de-bebida</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/happy-hour-sem-perder-margem</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/drink-sem-alcool-da-margem</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/decoracao-e-fruta-entram-no-custo-do-drink</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/quanto-custa-a-dose-no-olho</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/engenharia-de-carta-de-drinks</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/margem-de-lucro-ou-markup-preco-do-drink</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/como-calcular-o-cmv-do-bar</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/quanto-custa-um-curso-de-bartender</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://luxbar.com.br/blog/quanto-tempo-dura-um-curso-de-bartender</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://luxbar.com.br/blog/xaropes-para-drinks-tipos-e-como-preparar</loc>
@@ -507,81 +572,4 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url>
-    <loc>https://luxbar.com.br/blog/quanto-tempo-dura-um-curso-de-bartender</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://luxbar.com.br/blog/quanto-custa-um-curso-de-bartender</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://luxbar.com.br/blog/como-calcular-o-cmv-do-bar</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://luxbar.com.br/blog/margem-de-lucro-ou-markup-preco-do-drink</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://luxbar.com.br/blog/engenharia-de-carta-de-drinks</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://luxbar.com.br/blog/quanto-custa-a-dose-no-olho</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://luxbar.com.br/blog/decoracao-e-fruta-entram-no-custo-do-drink</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://luxbar.com.br/blog/drink-sem-alcool-da-margem</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://luxbar.com.br/blog/happy-hour-sem-perder-margem</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://luxbar.com.br/blog/custo-por-ml-comparar-fornecedor-de-bebida</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://luxbar.com.br/blog/curva-abc-do-bar-estoque</loc>
-    <lastmod>2026-12-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
 </urlset>
