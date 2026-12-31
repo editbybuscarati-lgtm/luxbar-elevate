@@ -1923,7 +1923,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-montar-um-servico-de-open-bar",
     title: "Como montar um serviço de open bar",
-    date: "2026-09-09",
+    date: "2026-09-08",
     category: "Eventos",
     excerpt: "Passo a passo para montar um serviço de open bar, do planejamento à operação.",
     coverImage: "/blog/como-montar-um-servico-de-open-bar.webp",
@@ -2015,7 +2015,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-calcular-quantidade-de-bebidas-para-festa",
     title: "Como calcular quantidade de bebidas para festa",
-    date: "2026-09-09",
+    date: "2026-09-07",
     category: "Eventos",
     excerpt: "Aprenda a calcular a quantidade de bebidas para festa sem faltar e sem sobrar demais.",
     coverImage: "/blog/como-calcular-quantidade-de-bebidas-para-festa.webp",
@@ -2099,7 +2099,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-fazer-cordial-para-drinks",
     title: "Como fazer cordial para drinks",
-    date: "2026-09-09",
+    date: "2026-09-06",
     category: "Mixologia",
     excerpt: "Aprenda o que é cordial, como preparar e como usar em drinks clássicos e autorais.",
     coverImage: "/blog/como-fazer-cordial-para-drinks.webp",
@@ -2181,7 +2181,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-aumentar-o-lucro-de-um-bar-7-estrategias-praticas",
     title: "Como aumentar o lucro de um bar: 7 estratégias práticas",
-    date: "2026-09-09",
+    date: "2026-09-05",
     category: "Empreendedorismo",
     excerpt: "7 estratégias práticas para aumentar o lucro do seu bar sem complicar a operação.",
     coverImage: "/blog/como-aumentar-o-lucro-de-um-bar-7-estrategias-praticas.webp",
@@ -2260,7 +2260,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "mixologia-molecular-tecnicas-inovacoes-coquetelaria",
     title: "Mixologia molecular: técnicas e inovações na coquetelaria",
-    date: "2026-09-09",
+    date: "2026-09-04",
     category: "Mixologia",
     excerpt: "Técnicas e inovações da mixologia molecular aplicadas à coquetelaria.",
     coverImage: "/blog/mixologia-molecular-tecnicas-inovacoes-coquetelaria.webp",
@@ -2352,7 +2352,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "controle-estoque-para-bar-guia-pratico",
     title: "Como fazer o controle de estoque do bar: guia prático",
-    date: "2026-09-09",
+    date: "2026-09-03",
     category: "Consultoria",
     excerpt: "Passo a passo para controlar o estoque do bar e proteger o faturamento.",
     coverImage: "/blog/controle-estoque-para-bar-guia-pratico.webp",
@@ -2476,7 +2476,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-montar-um-bar-para-casamento",
     title: "Como montar um bar profissional para casamento",
-    date: "2026-09-09",
+    date: "2026-09-02",
     category: "Eventos",
     excerpt: "Guia prático para montar um bar de casamento: estrutura, carta de drinks e operação no dia.",
     coverImage: "/blog/como-montar-um-bar-para-casamento.webp",
@@ -2560,7 +2560,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-montar-uma-empresa-de-bartender-para-eventos",
     title: "Como montar sua empresa de bartender para eventos",
-    date: "2026-09-09",
+    date: "2026-09-01",
     category: "Empreendedorismo",
     excerpt: "Guia completo para montar sua empresa de bartender para eventos e começar a atender clientes.",
     coverImage: "/blog/como-montar-uma-empresa-de-bartender-para-eventos.webp",
@@ -2640,7 +2640,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "quanto-cobrar-como-bartender-freelancer",
     title: "Quanto Cobrar como Bartender Freelancer: Guia Completo de Precificação",
-    date: "2026-09-09",
+    date: "2026-08-31",
     category: "Empreendedorismo",
     excerpt: "Guia completo de precificação para bartender freelancer: como calcular seu valor por evento sem cobrar pouco nem espantar clientes.",
     coverImage: "/blog/quanto-cobrar-como-bartender-freelancer.webp",
@@ -2727,7 +2727,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-fazer-drinks-autorais",
     title: "Como fazer drinks autorais",
-    date: "2026-09-09",
+    date: "2026-08-30",
     category: "Mixologia",
     excerpt: "Aprenda a criar drinks autorais, do conceito à receita equilibrada.",
     coverImage: "/blog/como-fazer-drinks-autorais.webp",
@@ -2803,7 +2803,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-treinar-equipe-de-bar",
     title: "Como treinar equipe de bar: guia prático",
-    date: "2026-09-09",
+    date: "2026-08-29",
     category: "Consultoria",
     excerpt: "Guia prático para treinar e desenvolver a equipe do bar, do padrão de atendimento à técnica.",
     coverImage: "/blog/como-treinar-equipe-de-bar.webp",
@@ -2899,7 +2899,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-trabalhar-como-bartender-freelancer",
     title: "Como ser bartender freelancer: guia para trabalhar em eventos",
-    date: "2026-09-09",
+    date: "2026-08-28",
     category: "Eventos",
     excerpt: "Como trabalhar como bartender freelancer em eventos: clientes, agenda e organização.",
     coverImage: "/blog/como-trabalhar-como-bartender-freelancer.webp",
@@ -2994,7 +2994,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "quanto-custa-contratar-bartender-para-festa",
     title: "Quanto Custa Contratar Bartender para Festa: Guia Completo",
-    date: "2026-09-09",
+    date: "2026-08-27",
     category: "Eventos",
     excerpt: "Quanto custa contratar bartender para festa, o que entra no valor e como comparar serviços antes de fechar.",
     coverImage: "/blog/quanto-custa-contratar-bartender-para-festa.webp",
@@ -3076,7 +3076,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-ganhar-dinheiro-com-coquetelaria",
     title: "Como ganhar dinheiro com coquetelaria",
-    date: "2026-09-09",
+    date: "2026-08-26",
     category: "Empreendedorismo",
     excerpt: "Formas práticas de ganhar dinheiro com coquetelaria, além do balcão.",
     coverImage: "/blog/como-ganhar-dinheiro-com-coquetelaria.webp",
@@ -3116,7 +3116,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-conseguir-clientes-como-bartender",
     title: "Como conseguir clientes como bartender",
-    date: "2026-09-09",
+    date: "2026-08-25",
     category: "Carreira",
     excerpt: "Estratégias para conseguir clientes como bartender e manter a agenda cheia.",
     coverImage: "/blog/como-conseguir-clientes-como-bartender.webp",
@@ -3207,7 +3207,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "curso-de-mixologia-tecnicas-receitas-formacao-profissional",
     title: "Curso de mixologia: técnicas, receitas e formação profissional",
-    date: "2026-09-09",
+    date: "2026-08-10",
     category: "Mixologia",
     excerpt: "Técnicas, receitas e formação profissional no curso de mixologia, do básico ao avançado.",
     coverImage: "/blog/curso-de-mixologia-tecnicas-receitas-formacao-profissional.webp",
@@ -3296,7 +3296,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-abrir-um-bar-guia-completo",
     title: "Como abrir um bar: guia completo",
-    date: "2026-09-09",
+    date: "2026-08-09",
     category: "Empreendedorismo",
     excerpt: "O guia completo para abrir um bar, do planejamento financeiro à inauguração.",
     coverImage: "/blog/como-abrir-um-bar-guia-completo.webp",
@@ -3390,7 +3390,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "mercado-de-trabalho-para-bartender-salarios-areas-oportunidades",
     title: "Mercado de trabalho para bartender: salários, áreas e oportunidades",
-    date: "2026-09-09",
+    date: "2026-08-07",
     category: "Carreira",
     excerpt: "Salários, áreas de atuação e oportunidades no mercado de trabalho para bartender.",
     coverImage: "/blog/mercado-de-trabalho-para-bartender-salarios-areas-oportunidades.webp",
@@ -3465,7 +3465,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "consultoria-para-bares-aumentar-lucros",
     title: "Consultoria para bares: guia completo para aumentar lucros",
-    date: "2026-09-09",
+    date: "2026-08-05",
     category: "Consultoria",
     excerpt: "Como a consultoria para bares aumenta lucros com padrão, ficha técnica e gestão.",
     coverImage: "/blog/consultoria-para-bares-aumentar-lucros.webp",
@@ -3572,7 +3572,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "curso-de-caipirinha-guia-completo-aprender-trabalhar",
     title: "Curso de caipirinha: guia completo para aprender e trabalhar",
-    date: "2026-09-09",
+    date: "2026-08-04",
     category: "Mixologia",
     excerpt: "Como um curso de caipirinha transforma o hobby em profissão, da técnica ao trabalho.",
     coverImage: "/blog/curso-de-caipirinha-guia-completo-aprender-trabalhar.webp",
@@ -3663,7 +3663,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "gestao-de-bar-guia-completo-aumentar-lucros-reduzir-custos",
     title: "Gestão de bar: guia completo para aumentar lucros e reduzir custos",
-    date: "2026-09-09",
+    date: "2026-08-03",
     category: "Consultoria",
     excerpt: "Gestão de bar na prática para aumentar lucros e reduzir custos com padrão e controle.",
     coverImage: "/blog/gestao-de-bar-guia-completo-aumentar-lucros-reduzir-custos.webp",
@@ -3767,7 +3767,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "treinamento-para-bartender-guia-completo",
     title: "Treinamento para Bartender: Guia Completo para Iniciar na Carreira",
-    date: "2026-09-09",
+    date: "2026-08-02",
     category: "Carreira",
     excerpt: "Treinamento para bartender: guia completo para iniciar na carreira, do curso à prática no balcão.",
     coverImage: "/blog/treinamento-para-bartender-guia-completo.webp",
@@ -3870,7 +3870,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ficha-tecnica-de-drinks-guia-completo",
     title: "Ficha técnica de drinks: guia completo",
-    date: "2026-09-09",
+    date: "2026-08-01",
     category: "Consultoria",
     excerpt: "Guia completo para padronizar receitas com ficha técnica de drinks, custo e dose.",
     coverImage: "/blog/ficha-tecnica-de-drinks-guia-completo.webp",
@@ -3961,7 +3961,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-precificar-drinks-guia-completo",
     title: "Como precificar drinks: guia completo",
-    date: "2026-09-09",
+    date: "2026-07-31",
     category: "Consultoria",
     excerpt: "Custos, lucro e ficha técnica: aprenda a precificar drinks do jeito certo.",
     coverImage: "/blog/como-precificar-drinks-guia-completo.webp",
@@ -4041,7 +4041,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-reduzir-desperdicio-em-bar",
     title: "Como reduzir desperdício em bar",
-    date: "2026-09-09",
+    date: "2026-07-30",
     category: "Consultoria",
     excerpt: "Guia completo para reduzir o desperdício no bar e aumentar o lucro sem perder qualidade.",
     coverImage: "/blog/como-reduzir-desperdicio-em-bar.webp",
@@ -4130,7 +4130,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "drinks-para-eventos-corporativos-guia-completo",
     title: "Drinks para eventos corporativos: guia completo",
-    date: "2026-09-09",
+    date: "2026-07-28",
     category: "Eventos",
     excerpt: "Cardápios e tendências para drinks em eventos corporativos, do planejamento à operação.",
     coverImage: "/blog/drinks-para-eventos-corporativos-guia-completo.webp",
@@ -4215,7 +4215,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-montar-um-bar-para-eventos-guia-completo",
     title: "Como montar um bar para eventos: guia completo",
-    date: "2026-09-09",
+    date: "2026-07-27",
     category: "Eventos",
     excerpt: "Estrutura, equipamentos e drinks: o guia completo para montar um bar para eventos.",
     coverImage: "/blog/como-montar-um-bar-para-eventos-guia-completo.webp",
@@ -4295,7 +4295,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-trabalhar-em-cruzeiro-como-bartender-2026",
     title: "Como trabalhar em cruzeiro como bartender em 2026",
-    date: "2026-09-09",
+    date: "2026-07-16",
     category: "Carreira",
     excerpt: "Requisitos, preparação e rotina para trabalhar como bartender em cruzeiro em 2026.",
     coverImage: "/blog/como-trabalhar-em-cruzeiro-como-bartender-2026.webp",
@@ -4405,7 +4405,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-montar-curriculo-para-bartender",
     title: "Como montar um currículo profissional para bartender",
-    date: "2026-09-09",
+    date: "2026-07-12",
     category: "Carreira",
     excerpt: "Como montar um currículo de bartender que chama a atenção de bares, restaurantes e eventos.",
     coverImage: "/blog/como-montar-curriculo-para-bartender.webp",
@@ -4504,7 +4504,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "curso-de-mixologia-como-escolher-o-melhor-curso-2026",
     title: "Curso de mixologia: como escolher o melhor curso em 2026",
-    date: "2026-09-09",
+    date: "2026-07-11",
     category: "Mixologia",
     excerpt: "Critérios para escolher o melhor curso de mixologia em 2026 e não cair em promessa vazia.",
     coverImage: "/blog/curso-de-mixologia-como-escolher-o-melhor-curso-2026.webp",
@@ -4596,7 +4596,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "curso-de-bartender-online-vale-a-pena-2026",
     title: "Curso de bartender online: vale a pena em 2026?",
-    date: "2026-09-09",
+    date: "2026-07-10",
     category: "Carreira",
     excerpt: "Vale a pena fazer curso de bartender online em 2026? Para quem funciona e para quem não funciona.",
     coverImage: "/blog/curso-de-bartender-online-vale-a-pena-2026.webp",
@@ -4677,7 +4677,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "diferenca-entre-bartender-e-barman",
     title: "Bartender vs barman: diferenças, funções e perfil profissional",
-    date: "2026-09-09",
+    date: "2026-07-09",
     category: "Carreira",
     excerpt: "Existe diferença entre bartender e barman? Funções, perfil e mercado de cada um.",
     coverImage: "/blog/diferenca-entre-bartender-e-barman.webp",
@@ -4771,7 +4771,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "quanto-ganha-um-bartender-em-sao-paulo-2026",
     title: "Quanto Ganha um Bartender em São Paulo em 2026?",
-    date: "2026-09-09",
+    date: "2026-07-06",
     category: "Carreira",
     excerpt: "Quanto ganha um bartender em São Paulo em 2026: faixas salariais, áreas e o que faz a remuneração subir.",
     coverImage: "/blog/quanto-ganha-um-bartender-em-sao-paulo-2026.webp",
@@ -4853,7 +4853,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-se-tornar-bartender-em-2026-guia-completo",
     title: "Como se tornar bartender em 2026: guia completo",
-    date: "2026-09-09",
+    date: "2026-07-04",
     category: "Carreira",
     excerpt: "O guia completo para iniciar na profissão de bartender em 2026, do zero ao primeiro trabalho.",
     coverImage: "/blog/como-se-tornar-bartender-em-2026-guia-completo.webp",
@@ -4944,7 +4944,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "curso-de-bartender-profissional-guia-completo",
     title: "Curso de bartender profissional: guia completo",
-    date: "2026-09-09",
+    date: "2026-07-03",
     category: "Carreira",
     excerpt: "O guia completo do curso de bartender profissional: conteúdo, prática e mercado.",
     coverImage: "/blog/curso-de-bartender-profissional-guia-completo.webp",
@@ -5028,7 +5028,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "quanto-ganha-um-bartender-2026",
     title: "Quanto Ganha um Bartender em 2026? Salário, Carreira e Mercado",
-    date: "2026-09-09",
+    date: "2026-07-02",
     category: "Carreira",
     excerpt: "Salário, carreira e mercado do bartender em 2026: quanto ganha por área, experiência e tipo de atuação.",
     coverImage: "/blog/quanto-ganha-um-bartender-2026.webp",
@@ -5107,7 +5107,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-conseguir-emprego-como-bartender-sem-experiencia",
     title: "Como conseguir emprego como bartender sem experiência",
-    date: "2026-09-09",
+    date: "2026-07-01",
     category: "Carreira",
     excerpt: "Como conseguir emprego como bartender sem experiência: por onde começar.",
     coverImage: "/blog/como-conseguir-emprego-como-bartender-sem-experiencia.webp",
@@ -5188,7 +5188,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "salario-de-bartender-2026-media-salarial",
     title: "Vale a Pena Ser Bartender em 2026? Prós, Contras e Mercado",
-    date: "2026-09-09",
+    date: "2026-06-30",
     category: "Carreira",
     excerpt: "Vale a pena ser bartender em 2026? Prós, contras, salário e mercado, sem mistificação.",
     coverImage: "/blog/salario-de-bartender-2026-media-salarial.webp",
@@ -5276,7 +5276,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "bartender-ganha-bem-2026",
     title: "Bartender ganha bem em 2026?",
-    date: "2026-09-09",
+    date: "2026-06-28",
     category: "Carreira",
     excerpt: "Bartender ganha bem em 2026? Veja as médias salariais e os fatores que pesam no bolso.",
     coverImage: "/blog/bartender-ganha-bem-2026.webp",
@@ -5363,7 +5363,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "quanto-ganha-um-barman-2026",
     title: "Quanto Ganha um Barman em 2026? Salários, Mercado e Oportunidades",
-    date: "2026-09-09",
+    date: "2026-06-27",
     category: "Carreira",
     excerpt: "Salários, mercado e oportunidades para barman em 2026: faixas por tipo de trabalho e como ganhar mais.",
     coverImage: "/blog/quanto-ganha-um-barman-2026.webp",
@@ -5442,7 +5442,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "mercado-de-trabalho-para-bartender-2026",
     title: "Mercado de trabalho para bartender em 2026: salários e vagas",
-    date: "2026-09-09",
+    date: "2026-06-26",
     category: "Carreira",
     excerpt: "Salários, vagas e caminhos do mercado de trabalho para bartender em 2026.",
     coverImage: "/blog/mercado-de-trabalho-para-bartender-2026.webp",
@@ -5527,7 +5527,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "melhor-curso-bartender-sao-paulo-escola-coquetelaria",
     title: "Como escolher o melhor curso de bartender em São Paulo",
-    date: "2026-09-09",
+    date: "2026-06-25",
     category: "Carreira",
     excerpt: "Critérios para escolher o melhor curso de bartender e escola de coquetelaria em São Paulo.",
     coverImage: "/blog/melhor-curso-bartender-sao-paulo-escola-coquetelaria.webp",
@@ -5580,7 +5580,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "calcular-custo-drinks-eventos",
     title: "Calcular custo de drinks para eventos",
-    date: "2026-09-09",
+    date: "2026-06-23",
     category: "Eventos",
     excerpt: "Guia prático para calcular o custo de drinks em eventos e precificar com margem.",
     coverImage: "/blog/calcular-custo-drinks-eventos.webp",
@@ -5629,7 +5629,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "como-montar-bar-itinerante-festas-casamentos",
     title: "Como montar um bar itinerante para festas e casamentos",
-    date: "2026-09-09",
+    date: "2026-06-15",
     category: "Eventos",
     excerpt: "Passo a passo para montar um bar itinerante para festas e casamentos, do conceito aos equipamentos.",
     coverImage: "/blog/como-montar-bar-itinerante-festas-casamentos.webp",
@@ -5698,7 +5698,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "consultoria-para-bares-quando-buscar-beneficios",
     title: "Quando buscar consultoria para bares e quais os benefícios",
-    date: "2026-09-09",
+    date: "2026-06-15",
     category: "Consultoria",
     excerpt: "Os sinais de que seu bar precisa de consultoria e os benefícios práticos desse apoio.",
     coverImage: "/blog/consultoria-para-bares-quando-buscar-beneficios.webp",
@@ -5760,7 +5760,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sete-tendencias-de-coquetelaria-para-2026",
     title: "Sete tendências de coquetelaria para ficar de olho em 2026",
-    date: "2026-09-09",
+    date: "2026-06-24",
     category: "Mixologia",
     excerpt: "Sete tendências de coquetelaria para ficar de olho em 2026 e se preparar para o que vem nos balcões.",
     coverImage: "/blog/sete-tendencias-de-coquetelaria-para-2026.webp",
