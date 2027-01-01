@@ -88,7 +88,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "author", content: "LuxBar" },
       { property: "og:site_name", content: "LuxBar — O Espaço do Bartender" },
       { property: "og:type", content: "website" },
-      { property: "og:locale", content: "pt_BR" },
+      { property: "og:locale", content: "pt_BR" }, { property: "og:image", content: "https://luxbar.com.br/assets/20260814_224900.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
