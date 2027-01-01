@@ -358,7 +358,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "quanto-custa-a-dose-no-olho",
-    title: "Quanto custa a dose no olho? Como padronizar a dose e parar de perder garrafa sem perceber",
+    title: "Dose no olho: quanto custa servir sem medir e como padronizar",
     date: "2026-12-26",
     category: "Consultoria",
     excerpt: "Servir no olho parece agilidade, mas cobra em garrafa, em sabor e em margem. Veja a conta do excesso por dose e como padronizar com medidor, ficha técnica na bancada e treino da equipe.",
