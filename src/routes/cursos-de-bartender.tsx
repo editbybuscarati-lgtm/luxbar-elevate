@@ -30,7 +30,7 @@ export const Route = createFileRoute("/cursos-de-bartender")({
           "Cursos presenciais para quem deseja iniciar uma carreira como bartender ou se aperfeiçoar profissionalmente. Formação prática, do básico ao avançado, com diferentes opções de cursos em bartender, coquetelaria e mixologia.",
       },
       { property: "og:url", content: `${site.url}/cursos-de-bartender` },
-      { property: "og:type", content: "website" },
+      { property: "og:type", content: "website" },       { property: "og:title", content: "Cursos de Bartender - LuxBar - O Espaço do Bartender" },       { property: "og:description", content: "Cursos presenciais para quem deseja iniciar uma carreira como bartender ou se aperfeiçoar profissionalmente. Formação prática, do básico ao avançado, com diferentes opções de cursos em bartender, coquetelaria e mixologia." },       { property: "og:image", content: "https://luxbar.com.br/assets/20260814_224919.jpg" },
     ],
     links: [
       { rel: "canonical", href: `${site.url}/cursos-de-bartender` },
