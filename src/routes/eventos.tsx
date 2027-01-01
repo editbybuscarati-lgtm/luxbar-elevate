@@ -20,7 +20,7 @@ export const Route = createFileRoute("/eventos")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
-      { property: "og:url", content: `${site.url}/eventos` },
+      { property: "og:url", content: `${site.url}/eventos` }, { property: "og:image", content: "https://luxbar.com.br/assets/evento-casamento.jpg" },
     ],
     links: [{ rel: "canonical", href: `${site.url}/eventos` }],
     scripts: [
