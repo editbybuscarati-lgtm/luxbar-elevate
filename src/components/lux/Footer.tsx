@@ -55,7 +55,7 @@ export function Footer() {
           <ul className="mt-5 space-y-3">
             {[
               { to: "/a-luxbar", label: "A LuxBar" },
-              { to: "/consultoria", label: "Consultoria" },
+              { to: "/consultoria-de-bar", label: "Consultoria" },
               { to: "/eventos", label: "Eventos" },
               { to: "/contato", label: "Contato" },
               { to: "/blog", label: "Blog" },
