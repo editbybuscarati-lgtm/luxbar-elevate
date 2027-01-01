@@ -14,7 +14,7 @@ const description = "Consultoria de bar da LuxBar: padronização de doses e pre
 const GOLD = { "--accent": "#f5cc68", "--accent-foreground": "#000000" } as CSSProperties;
 const SEC = "!py-9 sm:!py-16";
 export const Route = createFileRoute("/consultoria")({
-  head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:url", content: `${site.url}/consultoria` }], links: [{ rel: "canonical", href: `${site.url}/consultoria` }] }),
+  head: () => ({ meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:url", content: `${site.url}/consultoria` }, { property: "og:image", content: "https://luxbar.com.br/assets/consultoria-carta.jpg" }], links: [{ rel: "canonical", href: `${site.url}/consultoria` }] }),
   component: ConsultoriaPage,
 });
 // Evento de clique para a aplicação da consultoria (evento de interesse,
