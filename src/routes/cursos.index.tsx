@@ -19,14 +19,14 @@ export const Route = createFileRoute("/cursos/")({
       { title },
       { name: "description", content: description },
       { property: "og:title", content: title },
-      { property: "og:description", content: description },
+      { property: "og:description", content: description }, { property: "og:image", content: "https://luxbar.com.br/assets/curso-mixologia-202610.jpg" },
       { property: "og:url", content: `${site.url}/cursos` },
     ],
     links: [{ rel: "canonical", href: `${site.url}/cursos` }],
     scripts: [
       {
         type: "application/ld+json",
-        children: JSON.stringify(breadcrumbJsonLd([{ name: "Cursos", item: "/cursos" }])),
+        children: JSON.stringify(breadcrumbJsonLd([{ name: "Cursos", item: "/cursos" }])), }, { type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", itemListElement: courses.map((course, index) => ({ "@type": "ListItem", position: index + 1, item: { "@type": "Course", name: course.title, description: course.shortDescription, provider: { "@type": "Organization", "@id": "https://luxbar.com.br/#organizacao", name: site.name }, }, })), })
       },
     ],
   }),
