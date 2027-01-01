@@ -37,7 +37,7 @@ export const Route = createFileRoute("/cursos/$slug")({
         { property: "og:title", content: title },
         { property: "og:description", content: description },
         { property: "og:type", content: "product" },
-        { property: "og:url", content: `${site.url}/cursos/${params.slug}` },
+        { property: "og:url", content: `${site.url}/cursos/${params.slug}` }, { property: "og:image", content: `${site.url}${course.image.src}` },
       ],
       links: [{ rel: "canonical", href: `${site.url}/cursos/${params.slug}` }],
       scripts: [
