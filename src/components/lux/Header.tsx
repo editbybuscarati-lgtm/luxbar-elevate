@@ -10,7 +10,7 @@ const nav = [
   { label: "Início", to: "/" },
   { label: "A LuxBar", to: "/a-luxbar" },
   { label: "Cursos", to: "/cursos", children: true },
-  { label: "Consultoria", to: "/consultoria" },
+  { label: "Consultoria", to: "/consultoria-de-bar" },
   { label: "Eventos", to: "/eventos" },
   { label: "Contato", to: "/contato" },
 ] as const;
