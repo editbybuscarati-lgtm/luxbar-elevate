@@ -12,7 +12,7 @@ export const Route = createFileRoute("/blog/")({
       {
         name: "description",
         content:
-          "Artigos sobre bartender, barman, mixologia, receitas de drinks, carreira, empreendedorismo e formação profissional para quem deseja trabalhar na área ou aprender por hobby.",
+          "Artigos sobre bartender, mixologia, receitas de drinks, carreira e formação profissional para quem quer trabalhar na área ou aprender por hobby.",
       },
       {
         property: "og:title",
