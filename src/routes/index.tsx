@@ -32,7 +32,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:url", content: `${site.url}/` },
-      { property: "og:type", content: "website" },
+      { property: "og:type", content: "website" }, { property: "og:image", content: "https://luxbar.com.br/assets/20260814_224900.jpg" },
     ],
     links: [{ rel: "canonical", href: `${site.url}/` }],
 scripts: [
