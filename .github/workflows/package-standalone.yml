@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - chore/standalone-cloudflare
+      - remocao-react-query-teste
 
 jobs:
   package:
