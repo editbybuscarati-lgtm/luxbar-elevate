@@ -23,6 +23,7 @@ const LEGACY_REDIRECTS: Record<string, string> = {
   "/eventos/festas": "/eventos",
   "/eventos/aniversarios": "/eventos",
   "/eventos/formaturas": "/eventos",
+    "/consultoria": "/consultoria-de-bar",
   "/consultoria/carta-de-drinks": "/consultoria-de-bar",
   "/consultoria/precificacao": "/consultoria-de-bar",
   "/treinamento-de-equipe": "/consultoria-de-bar",
