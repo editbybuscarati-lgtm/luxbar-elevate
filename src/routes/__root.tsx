@@ -15,6 +15,7 @@ import { Header } from "@/components/lux/Header";
 import { Footer } from "@/components/lux/Footer";
 import { WhatsAppButton } from "@/components/lux/WhatsAppButton";
 import { capturarClickId } from "@/lib/click-id";
+import { site } from "@/data/site";
  
 
 function NotFoundComponent() {
