@@ -20,9 +20,9 @@ import {
 } from "@/data/content";
 import { site, whatsappLink, whatsappMessages, trackEvent } from "@/data/site";
 
-const title = "Curso de Bartender em São Paulo | LuxBar — Coquetelaria e Mixologia";
+const title = "Curso de Bartender em São Paulo | LuxBar";
 const description =
-  "Escola de bartender no Tatuapé, São Paulo. Cursos práticos de bartender, coquetelaria e mixologia para iniciantes, profissionais e empreendedores. Certificação e turmas reduzidas.";
+  "Escola de bartender no Tatuapé, São Paulo. Cursos práticos de bartender, coquetelaria e mixologia para iniciantes e profissionais. Certificado e turmas reduzidas.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
