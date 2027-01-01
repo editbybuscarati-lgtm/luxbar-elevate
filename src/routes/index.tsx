@@ -252,7 +252,7 @@ function Index() {
               eyebrow: "Consultoria",
               title: "A melhor carta de drinks para o seu bar",
               text: "Briefing, criação da carta, indicação de materiais, custos, precificação e treinamento presencial da equipe.",
-              to: "/consultoria",
+              to: "/consultoria-de-bar",
               cta: "Ver consultoria",
               photo: stockPhotos.consultoriaTreinamento,
             },
