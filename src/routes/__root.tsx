@@ -1,4 +1,3 @@
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
   Link,
@@ -74,7 +73,7 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
   );
 }
 
-export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
+export const Route = createRootRouteWithContext<{}>()({
   head: () => ({
     meta: [
       { charSet: "utf-8" },
@@ -159,7 +158,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 }
 
 function RootComponent() {
-  const { queryClient } = Route.useRouteContext();
   const pathnameAtual = useRouterState({ select: (s) => s.location.pathname });
   useEffect(() => {
     capturarClickId();
@@ -172,7 +170,6 @@ function RootComponent() {
   });
 
   return (
-    <QueryClientProvider client={queryClient}>
       <div className="flex min-h-screen flex-col">
         {!isStandalonePage && <Header />}
         <main className="flex-1">
@@ -187,6 +184,5 @@ function RootComponent() {
         )}
          
       </div>
-    </QueryClientProvider>
   );
 }
