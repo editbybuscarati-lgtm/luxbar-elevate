@@ -95,7 +95,7 @@ export const blogPosts: BlogPost[] = [
     title: "Curva ABC do bar: onde o dinheiro do estoque está parado",
     date: "2026-12-31",
     category: "Consultoria",
-    excerpt: "A prateleira cheia pode estar escondendo dinheiro parado. Aprenda a aplicar a curva ABC no estoque do bar, separar o que gira todo dia do que fica parado, definir estoque mínimo dos itens certos e comprar pelo giro, e não pela promoção.",
+    excerpt: "A prateleira cheia pode esconder dinheiro parado. Aprenda a aplicar a curva ABC no estoque do bar, separar o que gira do que fica parado e comprar pelo giro.",
     coverImage: IMG[10],
     content: [
       { type: "paragraph", text: "Em consultoria de bar pela LuxBar, uma das primeiras coisas que eu faço é abrir a porta do estoque e olhar a prateleira com calma. Quase sempre encontro a mesma cena: garrafa cara encostada há meses, caixa comprada em promoção que ninguém pediu e, ao mesmo tempo, falta do item que mais vende justamente na sexta feira. A pergunta que eu respondo neste artigo aparece muito nas buscas de quem gere um bar: como organizar o estoque de bebidas do bar? Uma parte importante da resposta está numa leitura simples chamada curva ABC. Ela não organiza a prateleira pela beleza. Ela organiza pelo dinheiro." },
