@@ -103,6 +103,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "EducationalOrganization",
+          "@id": `${site.url}/#organizacao`,
+          url: site.url,
+          logo: `${site.url}/assets/luxbar-logo-transparent.png`,
           name: "LuxBar — O Espaço do Bartender",
           description:
             "Escola de bartender, coquetelaria e mixologia em São Paulo, com formação prática e certificação.",
