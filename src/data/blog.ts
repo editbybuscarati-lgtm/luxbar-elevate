@@ -598,7 +598,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "quanto-custa-um-curso-de-bartender",
-    title: "Quanto custa um curso de bartender? Valores, formatos e como avaliar o custo-benefício",
+    title: "Quanto custa um curso de bartender? Valores e formatos",
     date: "2026-12-22",
     category: "Carreira",
     excerpt:
