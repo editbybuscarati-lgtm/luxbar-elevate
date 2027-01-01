@@ -44,7 +44,7 @@ export const Route = createFileRoute("/cursos-de-bartender")({
 
 const UP = "https://luxbar.com.br/wp-content/uploads";
 const LOGO = `/imagens-cursos/logo-luxbar.webp`;
-const BG_03 = `${UP}/2025/03/img-banner-luxbar-03.jpg`;
+const BG_03 = `/assets/img-banner-luxbar-03-desktop.webp`;
 const BG_04 = `${UP}/2025/03/img-banner-luxbar-04.jpg`;
 const FOTO_LUXBAR = `${UP}/2026/09/foto-luxbar-site-otimizada.jpg`;
 const MAPA =
