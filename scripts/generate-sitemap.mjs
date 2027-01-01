@@ -20,7 +20,6 @@ const FIXED = [
   ["/cursos-de-bartender", "2026-12-20", "weekly", "0.9"],
   ["/cursos", "2026-12-20", "weekly", "0.9"],
   ["/blog", "2026-12-20", "weekly", "0.9"],
-  ["/consultoria", "2026-12-20", "monthly", "0.8"],
   ["/consultoria-de-bar", "2026-12-20", "monthly", "0.7"],
   ["/eventos", "2026-12-20", "monthly", "0.8"],
   ["/contato", "2026-12-20", "monthly", "0.8"],
