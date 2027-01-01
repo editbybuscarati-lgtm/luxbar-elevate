@@ -538,7 +538,7 @@ export const blogPosts: BlogPost[] = [
   },
     {
     slug: "como-calcular-o-cmv-do-bar",
-    title: "Como calcular o CMV do bar: fórmula, garrafa aberta e CMV teórico x real",
+    title: "Como calcular o CMV do bar: fórmula e CMV teórico x real",
     date: "2026-12-23",
     category: "Consultoria",
     excerpt:
